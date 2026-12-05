@@ -1,97 +1,5 @@
 {
   "hashesNotificados": [
-    "dandy::senior manager revenue operations customer success",
-    "supabase::software engineer branching",
-    "supabase::platform engineer compute capacity",
-    "canonical::distributed systems engineer",
-    "supabase::aws gaming gtm segment lead",
-    "supabase::senior data analyst marketing",
-    "supabase::software engineer storage",
-    "supabase::product manager realtime",
-    "supabase::technical account management tam leader",
-    "supabase::data api engineer",
-    "kong inc::product marketing manager ai governance emea",
-    "kong inc::senior technical product marketing manager agent identity auth emea",
-    "gt::devops engineer live entertainment company",
-    "acklen avenue::talent database sr ai engineer india only",
-    "capslock::finance director",
-    "6sense insights inc::sr manager gtm engineering",
-    "healthcare fraud shield::siu investigator",
-    "highlevel::product solution engineer",
-    "superchargeme::founding senior account executive",
-    "edgeq technologies private limited::junior data engineer",
-    "grafana labs::principal technical marketing engineer us remote",
-    "bybit::vip relationship manager korea",
-    "grafana labs::senior product marketing manager spain remote",
-    "welo global::financial accountant",
-    "cfra::technical research analyst temporary part time",
-    "dante::full stack engineer",
-    "cancernavigator::spanish speaking oncology nurse navigator",
-    "applaudo::senior data scientist temporary contract",
-    "sentinelone::sr director revenue operations amer",
-    "launchdarkly::revenue operations manager emea",
-    "opendorse::campaign coordinator part time temporary",
-    "aecom::senior instrumentation controls engineer",
-    "suppli::product manager",
-    "salesloft::people operations coordinator temp to fte opportunity",
-    "autodesk::senior manager gtm data science",
-    "coupa software inc::demand generation director 11940",
-    "start center for cancer research::senior director regional pharmacy operations europe",
-    "invicta software::remote customer service representative",
-    "bright vision technologies::sap security consultant",
-    "ci t::job 32323 mid ios mobile developer brazil",
-    "ziptalents::head of crm sports betting gaming",
-    "robusta::performance closed loop specialist 3 months remote octopus by rtg",
-    "dana incorporated::senior account manager home office oh us 43537",
-    "carlisle companies incorporated::territory sales representative",
-    "traveling with tasha::remote booking support coordinator",
-    "brunt::remote customer experience representative",
-    "bright vision technologies::firmware software engineer",
-    "autodesk::senior program manager m a finance",
-    "leapxpert::sr product marketing manager",
-    "acclaro::senior pre sales engineer",
-    "lanteris space llc::principal flight software engineer",
-    "newstel gmbh::kundenservice m w d e mail backoffice fashion teilzeit remote",
-    "mplc::enterprise architect",
-    "playson::people operations partner",
-    "klardaten::senior software engineer",
-    "maptiler::head of design maps platform remote in europe",
-    "reddit::frontend engineer ads",
-    "mercury::customer support manager risk",
-    "mercury::customer support specialist",
-    "brex::senior field marketing manager",
-    "cockroach labs::senior staff sales engineer australia",
-    "datadog::principal gsi partner manager accenture emea",
-    "cockroach labs::sales development representative singapore",
-    "ping identity::director partner operations",
-    "reddit::engineering manager knowledge graph platform",
-    "ping identity::director global alliances accenture",
-    "samsara::account executive mid market midwest",
-    "upstart::devops engineer ii cloud platform",
-    "datadog::key accounts executive",
-    "upstart::business development representative auto retail",
-    "t maxx international::ai voice recording contributor remote part time",
-    "agentify::chief marketing officer ukrainian speaking",
-    "ycp::my management service division analyst",
-    "made of storm::senior product manager retention",
-    "advantixxrcm::revenue cycle operations manager",
-    "cloudspot gmbh::team lead anaplan pigment m f d",
-    "gainwell technologies::principal medicaid pharmacy strategist pdl pricing contracting any city il",
-    "check point software::security engineer new york",
-    "pm consulting::ai software engineer",
-    "atomic hr::senior software engineer storage platform remote",
-    "american specialty health inc::reports coordinator",
-    "prometeo talent::customer support representative saas industry 100 remote",
-    "gpdq::remote gp",
-    "pm consulting::learning and development manager",
-    "fenix24::senior software engineer",
-    "nuix::sales executive big data intelligence software commercial sector canada",
-    "revolution space::systems engineer",
-    "seamless assist::gohighlevel ghl specialist automation customer support gym business co",
-    "made of storm::head of frontend engineering",
-    "inabia software consulting inc::oracle apex forms developer",
-    "rimini street inc::sr manager demand marketing emea",
-    "cresta::strategic account executive iberia",
     "elevenlabs::infrastructure security engineer",
     "elevenlabs::proposal manager",
     "cresta::emea marketing manager",
@@ -4999,263 +4907,199 @@
     "canonical::senior software engineer python mongodb",
     "canonical::software engineering manager container and virtualisation infrastructure",
     "canonical::marketing associate",
-    "canonical::gitops engineering manager"
+    "canonical::gitops engineering manager",
+    "healthy gamer::membership content producer",
+    "ruvixx::latam virtual events coordinator argentina listed for platform purposes",
+    "nagarro::senior staff engineer",
+    "miratech::technical product manager",
+    "lyra health::senior hr business partner",
+    "avery dennison::sr strategic account manager intelligent labels rfid na",
+    "termgrid::product designer remote",
+    "miratech::growth marketing director",
+    "experian::client executive healthcare saas sales us ne region de md pa",
+    "avery dennison::associate product manager media solutions",
+    "sibylline ltd::client development manager",
+    "avery dennison::product manager media solutions",
+    "hopper::senior technical account manager travel supply",
+    "everai::junior performance marketer remote ukraine",
+    "sardine::device fingerprint researcher",
+    "docker::principal software engineer runtime seattle preferred",
+    "clickhouse::public sector account executive",
+    "vultr::software engineer developer relations",
+    "spiralyze::recruitment associate",
+    "spiralyze::junior talent specialist",
+    "spiralyze::digital recruitment associate",
+    "zscaler::principal product specialist web security sse zero trust",
+    "zscaler::principal product specialist ai security",
+    "grafana labs::principal technical marketing engineer uk remote",
+    "ping identity::strategic account executive",
+    "ping identity::staff software engineer machine learning",
+    "grafana labs::principal technical marketing engineer sweden remote",
+    "tailscale::manager customer experience operations",
+    "stripe::marketing operations program manager",
+    "stripe::marketing operations manager amer events",
+    "asana::head of global campaigns",
+    "asana::enterprise account executive",
+    "samsara::director mid market sales canada",
+    "anthropic::research engineer knowledge team",
+    "dropbox::research operations lead",
+    "samsara::director gtm ai engineering",
+    "anthropic::product manager public sector",
+    "instacart::retail partner manager",
+    "mercury::senior product marketing manager lending",
+    "mercury::senior product manager fraud",
+    "glean::forward deployed product manager manufacturing",
+    "glean::forward deployed product manager life sciences",
+    "pinterest::sr staff software engineer notifications growth platform",
+    "gitlab::director of engineering database excellence",
+    "pinterest::sr staff software engineer data product platform",
+    "databricks::sr forward deployed engineer fde digital native business",
+    "databricks::sr forward deployed engineer",
+    "reddit::senior data scientist ads",
+    "twilio::principal machine learning engineer l5",
+    "keeper security::senior demo platform engineer",
+    "keeper security::senior compliance program manager grc",
+    "sezzle::senior payments engineer acquiring payment processing",
+    "upstart::senior manager home lending sales customer experience",
+    "affirm::licensing specialist i",
+    "affirm::licensing lead",
+    "vetsez::director of ai automation remote opportunitiy",
+    "solvative::data engineer immediate joining needed",
+    "jibble group::site reliability engineer devops",
+    "aecom::senior ict designer remote us",
+    "miratech::middle full stack engineer react java",
+    "aecom::senior civil engineer federal projects",
+    "trm labs::capture manger us national security",
+    "truelogic software::senior sdet real estate",
+    "knowledge factor inc::senior governance risk compliance manager",
+    "fullmind::virtual japanese language educator cert required",
+    "betternight::client service representative inbound phones",
+    "genpact::delivery manager data engineering 4d",
+    "acosta::jr project manager",
+    "genesys::director transformation intelligence",
+    "itential::solutions engineer",
+    "vfx financial::senior modern workplace engineer",
+    "accumulus technologies::head of partnerships",
+    "freedup::executive assistant eos implementer support full time two client coverage",
+    "dein einstieg bei der init ag::senior lead java developer all genders",
+    "naxcon gmbh::project manager group isms implementation",
+    "hunteed::consultant en recrutement freelance h f paris",
+    "thehivecareers::chief learning officer clo",
+    "thehivecareers::remote human resource manager",
+    "disabled veteran solutions::customer service agent full time",
+    "precision for medicine::copy of learning development manager clinical solutions",
+    "grid alternatives::corporate development officer i northern california central valley",
+    "lifelancer::clinical trial coordinator ii fsp",
+    "hr ways::appointment setter remote salary in pkr",
+    "lifelancer::content writer",
+    "public consulting group::manager information technology",
+    "lifelancer::information technology development program internship",
+    "nebius::senior backend software engineer build ecosystem team",
+    "neo4j::product marketing manager graphaware solutions",
+    "nabu casa::senior ict technician",
+    "amplemarket::growth marketing manager",
+    "amplemarket::fullstack software engineer",
+    "manifest law::regional immigration fulfillment manager emea"
   ],
   "ultimasOfertas": [
     {
-      "idFuente": "1138530",
+      "idFuente": "anthropic-research-engineer-knowledge-team?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Research Engineer, Knowledge Team",
+      "empresa": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-knowledge-team?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "publicadoEn": 1796495635000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "All Other Remote"
+      ]
+    },
+    {
+      "idFuente": "databricks-sr-forward-deployed-engineer-fde-digital-native-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Sr. Forward Deployed Engineer (FDE) - Digital Native Business",
+      "empresa": "Databricks",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer-fde-digital-native-business?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495587000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "databricks-sr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Sr. Forward Deployed Engineer",
+      "empresa": "Databricks",
+      "url": "https://weworkremotely.com/remote-jobs/databricks-sr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495587000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Site Reliability Engineer (DevOps)",
+      "empresa": "Jibble Group",
+      "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "publicadoEn": 1796484004000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "DevOps and Sysadmin"
+      ]
+    },
+    {
+      "idFuente": "1138580",
       "fuente": "remoteok",
-      "titulo": "Technical Consultant Business Central Mid Market",
-      "empresa": "Ramp",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-      "publicadoEn": 1796342416000,
-      "salarioTexto": "$151,000 - $231,000",
-      "ubicacion": null,
-      "etiquetas": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "travel",
-        "accounting",
-        "finance",
-        "microsoft",
-        "exec",
-        "ops",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ]
-    },
-    {
-      "idFuente": "1138529",
-      "fuente": "remoteok",
-      "titulo": "Technical Consultant S 4HANA Enterprise",
-      "empresa": "Ramp",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "publicadoEn": 1796342409000,
-      "salarioTexto": "$217,000 - $220,000",
-      "ubicacion": null,
-      "etiquetas": [
-        "consulting",
-        "design",
-        "saas",
-        "embedded",
-        "sys admin",
-        "technical",
-        "customer support",
-        "testing",
-        "dev",
-        "travel",
-        "accounting",
-        "finance",
-        "exec",
-        "legal",
-        "medical",
-        "recruiter",
-        "engineer",
-        "full time",
-        "digital nomad"
-      ]
-    },
-    {
-      "idFuente": "zscaler-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Information Security Engineer",
-      "empresa": "Zscaler",
-      "url": "https://weworkremotely.com/remote-jobs/zscaler-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450531000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "DevOps and Sysadmin"
-      ]
-    },
-    {
-      "idFuente": "keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Sales Engineer, Managed Service Providers (MSP/MSSP)",
-      "empresa": "Keeper Security",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-managed-service-providers-msp-mssp?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450470000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "DevOps and Sysadmin"
-      ]
-    },
-    {
-      "idFuente": "sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Junior Software Engineer (Turkey)",
-      "empresa": "Sezzle",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450462000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "DevOps and Sysadmin"
-      ]
-    },
-    {
-      "idFuente": "keeper-security-sales-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Sales Engineer (EMEA)",
-      "empresa": "Keeper Security",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450462000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "DevOps and Sysadmin"
-      ]
-    },
-    {
-      "idFuente": "sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Junior Software Engineer (Mexico)",
-      "empresa": "Sezzle",
-      "url": "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450462000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "DevOps and Sysadmin"
-      ]
-    },
-    {
-      "idFuente": "149988",
-      "fuente": "jobicy",
-      "titulo": "Software Engineer - Data Infrastructure - Kafka",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/149988-software-engineer-data-infrastructure-kafka",
-      "publicadoEn": 1796439981000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "150052",
-      "fuente": "jobicy",
-      "titulo": "1775 RPG/AS400 & JD Edwards EnterpriseOne Developer",
-      "empresa": "Softgic",
-      "url": "https://jobicy.com/jobs/150052-1775-rpg-as400-jd-edwards-enterpriseone-developer",
-      "publicadoEn": 1796439967000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "Software Engineering",
-        "Midweight"
-      ]
-    },
-    {
-      "idFuente": "1138555",
-      "fuente": "remoteok",
-      "titulo": "Enterprise Account Executive",
-      "empresa": "Socket",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-socket-1138555",
-      "publicadoEn": 1796370008000,
-      "salarioTexto": "$300,000 - $300,000",
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1138554",
-      "fuente": "remoteok",
-      "titulo": "Commercial Account Executive",
-      "empresa": "Socket",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-socket-1138554",
-      "publicadoEn": 1796368810000,
+      "titulo": "Membership Content Producer",
+      "empresa": "Healthy Gamer",
+      "url": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+      "publicadoEn": 1796398808000,
       "salarioTexto": null,
       "ubicacion": "US Only",
       "etiquetas": [
-        "sales"
+        "programming"
       ]
     },
     {
-      "idFuente": "1138553",
+      "idFuente": "1138577",
       "fuente": "remoteok",
-      "titulo": "Business Development Representative",
-      "empresa": "Oscilar",
-      "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
-      "publicadoEn": 1796367605000,
-      "salarioTexto": "$49,000 - $64,500",
+      "titulo": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
+      "empresa": "Ruvixx",
+      "url": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577",
+      "publicadoEn": 1796395204000,
+      "salarioTexto": null,
       "ubicacion": "Latin America",
       "etiquetas": [
-        "sales"
+        "marketing"
       ]
     },
     {
-      "idFuente": "1138552",
+      "idFuente": "1138574",
       "fuente": "remoteok",
-      "titulo": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
-      "empresa": "Hopper",
-      "url": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552",
-      "publicadoEn": 1796366405000,
-      "salarioTexto": "$120,000 - $170,000",
+      "titulo": "Senior Staff Engineer",
+      "empresa": "Nagarro",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+      "publicadoEn": 1796391604000,
+      "salarioTexto": null,
       "ubicacion": "Canada Only",
       "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1138551",
-      "fuente": "remoteok",
-      "titulo": "Cloud Alliances Director",
-      "empresa": "Docker",
-      "url": "https://remoteOK.com/remote-jobs/remote-cloud-alliances-director-docker-1138551",
-      "publicadoEn": 1796365204000,
-      "salarioTexto": "$188,300 - $269,000",
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1138550",
-      "fuente": "remoteok",
-      "titulo": "Strategic Account Executive - ANZ",
-      "empresa": "ClickHouse",
-      "url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-anz-clickhouse-1138550",
-      "publicadoEn": 1796364009000,
-      "salarioTexto": null,
-      "ubicacion": "Oceania",
-      "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1138549",
-      "fuente": "remoteok",
-      "titulo": "Staff Engineer, Mobile",
-      "empresa": "Healthie",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-      "publicadoEn": 1796362810000,
-      "salarioTexto": null,
-      "ubicacion": "Worldwide",
-      "etiquetas": [
         "programming"
       ]
     },
     {
-      "idFuente": "1138547",
+      "idFuente": "1138573",
       "fuente": "remoteok",
-      "titulo": "Senior Data Scientist, Platform",
-      "empresa": "Coinbase",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
-      "publicadoEn": 1796360410000,
+      "titulo": "Technical Product Manager",
+      "empresa": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+      "publicadoEn": 1796390405000,
       "salarioTexto": null,
       "ubicacion": "US Only",
       "etiquetas": [
@@ -5263,25 +5107,90 @@
       ]
     },
     {
-      "idFuente": "1138545",
+      "idFuente": "1138572",
       "fuente": "remoteok",
-      "titulo": "Member & Provider Care Specialist",
-      "empresa": "Oscar Health",
-      "url": "https://remoteOK.com/remote-jobs/remote-member-provider-care-specialist-oscar-health-1138545",
-      "publicadoEn": 1796358010000,
+      "titulo": "Senior HR Business Partner",
+      "empresa": "Lyra Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-hr-business-partner-lyra-health-1138572",
+      "publicadoEn": 1796389204000,
       "salarioTexto": null,
-      "ubicacion": "Worldwide",
+      "ubicacion": "UK Only",
       "etiquetas": [
-        "programming"
+        "other"
       ]
     },
     {
-      "idFuente": "1138542",
+      "idFuente": "1138571",
       "fuente": "remoteok",
-      "titulo": "Senior Enterprise Account Executive II",
-      "empresa": "Salsify",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542",
-      "publicadoEn": 1796354412000,
+      "titulo": "Sr. Strategic Account Manager - Intelligent Labels (RFID) NA",
+      "empresa": "Avery Dennison",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-strategic-account-manager-intelligent-labels-rfid-na-avery-dennison-1138571",
+      "publicadoEn": 1796388004000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "sales"
+      ]
+    },
+    {
+      "idFuente": "1138569",
+      "fuente": "remoteok",
+      "titulo": "Product Designer - Remote",
+      "empresa": "TermGrid",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+      "publicadoEn": 1796385624000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "design"
+      ]
+    },
+    {
+      "idFuente": "1138568",
+      "fuente": "remoteok",
+      "titulo": "Growth Marketing Director",
+      "empresa": "Miratech",
+      "url": "https://remoteOK.com/remote-jobs/remote-growth-marketing-director-miratech-1138568",
+      "publicadoEn": 1796384427000,
+      "salarioTexto": null,
+      "ubicacion": "UK Only",
+      "etiquetas": [
+        "marketing"
+      ]
+    },
+    {
+      "idFuente": "1138566",
+      "fuente": "remoteok",
+      "titulo": "Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA)",
+      "empresa": "Experian",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566",
+      "publicadoEn": 1796382005000,
+      "salarioTexto": "$90,000 - $150,000",
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "sales"
+      ]
+    },
+    {
+      "idFuente": "1138565",
+      "fuente": "remoteok",
+      "titulo": "Associate Product Manager, Media Solutions",
+      "empresa": "Avery Dennison",
+      "url": "https://remoteOK.com/remote-jobs/remote-associate-product-manager-media-solutions-avery-dennison-1138565",
+      "publicadoEn": 1796380804000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "marketing"
+      ]
+    },
+    {
+      "idFuente": "1138564",
+      "fuente": "remoteok",
+      "titulo": "Client Development Manager",
+      "empresa": "Sibylline Ltd",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-development-manager-sibylline-ltd-1138564",
+      "publicadoEn": 1796379604000,
       "salarioTexto": null,
       "ubicacion": "UK Only",
       "etiquetas": [
@@ -5289,51 +5198,51 @@
       ]
     },
     {
-      "idFuente": "1138536",
+      "idFuente": "1138563",
       "fuente": "remoteok",
-      "titulo": "Sr. Manager, Strategic Program and Project Management",
-      "empresa": "Coalfire",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
-      "publicadoEn": 1796347203000,
-      "salarioTexto": "$104,000 - $173,000",
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "devops"
-      ]
-    },
-    {
-      "idFuente": "1138535",
-      "fuente": "remoteok",
-      "titulo": "Mango Live - English Language Coach - Contract (Part-time)",
-      "empresa": "Mango Languages",
-      "url": "https://remoteOK.com/remote-jobs/remote-mango-live-english-language-coach-contract-part-time-mango-languages-1138535",
-      "publicadoEn": 1796346008000,
+      "titulo": "Product Manager, Media Solutions",
+      "empresa": "Avery Dennison",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-manager-media-solutions-avery-dennison-1138563",
+      "publicadoEn": 1796378404000,
       "salarioTexto": null,
       "ubicacion": "US Only",
       "etiquetas": [
-        "other"
+        "marketing"
       ]
     },
     {
-      "idFuente": "1138534",
+      "idFuente": "1138562",
       "fuente": "remoteok",
-      "titulo": "Master Class - Business Consultant - Life Sciences Consulting",
-      "empresa": "Veeva Systems",
-      "url": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
-      "publicadoEn": 1796344804000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
+      "titulo": "Senior Technical Account Manager - Travel Supply",
+      "empresa": "Hopper",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-account-manager-travel-supply-hopper-1138562",
+      "publicadoEn": 1796377203000,
+      "salarioTexto": "$95,000 - $130,000",
+      "ubicacion": "UK Only",
       "etiquetas": [
-        "other"
+        "programming"
       ]
     },
     {
-      "idFuente": "1138533",
+      "idFuente": "1138561",
       "fuente": "remoteok",
-      "titulo": "Senior Backend Engineer, Core Engagement",
-      "empresa": "Raya",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
-      "publicadoEn": 1796343603000,
+      "titulo": "Junior Performance Marketer (Remote - Ukraine)",
+      "empresa": "EverAI",
+      "url": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "publicadoEn": 1796376005000,
+      "salarioTexto": "$37,000 - $47,000",
+      "ubicacion": "Europe",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1138560",
+      "fuente": "remoteok",
+      "titulo": "Device Fingerprint - Researcher",
+      "empresa": "Sardine",
+      "url": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560",
+      "publicadoEn": 1796374804000,
       "salarioTexto": null,
       "ubicacion": "US Only",
       "etiquetas": [
@@ -5341,71 +5250,90 @@
       ]
     },
     {
-      "idFuente": "1138532",
+      "idFuente": "1138559",
       "fuente": "remoteok",
-      "titulo": "Infrastructure Engineer",
-      "empresa": "Maximum Technologies, Inc.",
-      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-      "publicadoEn": 1796342430000,
+      "titulo": "Principal Software Engineer, Runtime (Seattle Preferred)",
+      "empresa": "Docker",
+      "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+      "publicadoEn": 1796373603000,
       "salarioTexto": null,
-      "ubicacion": "Toronto",
+      "ubicacion": "US Only",
       "etiquetas": [
-        "redis",
-        "grafana",
-        "sys admin",
-        "infosec",
-        "python",
-        "customer support",
-        "dev",
-        "testing",
-        "marketing",
-        "exec",
-        "devops",
-        "finance",
-        "cloud",
-        "postgres",
-        "typescript",
-        "ops",
-        "golang",
-        "medical",
-        "engineer",
-        "linux",
-        "digital nomad"
+        "programming"
       ]
     },
     {
-      "idFuente": "1138528",
+      "idFuente": "1138557",
       "fuente": "remoteok",
-      "titulo": "Director, Outbound Operations & Growth Development",
-      "empresa": "Foodsmart",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-      "publicadoEn": 1796342407000,
-      "salarioTexto": "$120,000 - $145,000",
+      "titulo": "Public Sector Account Executive",
+      "empresa": "ClickHouse",
+      "url": "https://remoteOK.com/remote-jobs/remote-public-sector-account-executive-clickhouse-1138557",
+      "publicadoEn": 1796372403000,
+      "salarioTexto": "$300,000 - $340,000",
       "ubicacion": "US Only",
+      "etiquetas": [
+        "sales"
+      ]
+    },
+    {
+      "idFuente": "1138556",
+      "fuente": "remoteok",
+      "titulo": "Software Engineer, Developer Relations",
+      "empresa": "Vultr",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+      "publicadoEn": 1796371206000,
+      "salarioTexto": null,
+      "ubicacion": "Asia",
       "etiquetas": [
         "marketing"
       ]
     },
     {
-      "idFuente": "twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "idFuente": "spiralyze-recruitment-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Principal Engineer, Cloud Security",
-      "empresa": "Twilio",
-      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-engineer-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450669000,
+      "titulo": "Recruitment Associate",
+      "empresa": "Spiralyze",
+      "url": "https://weworkremotely.com/remote-jobs/spiralyze-recruitment-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796498404000,
       "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
+      "ubicacion": "Asia Only",
       "etiquetas": [
-        "DevOps and Sysadmin"
+        "Sales and Marketing"
       ]
     },
     {
-      "idFuente": "dropbox-finsys-record-to-report-functional-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "idFuente": "spiralyze-junior-talent-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Finsys Record to Report Functional Lead",
-      "empresa": "Dropbox",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-finsys-record-to-report-functional-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "publicadoEn": 1796450661000,
+      "titulo": "Junior Talent Specialist",
+      "empresa": "Spiralyze",
+      "url": "https://weworkremotely.com/remote-jobs/spiralyze-junior-talent-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796497207000,
+      "salarioTexto": null,
+      "ubicacion": "Asia Only",
+      "etiquetas": [
+        "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "spiralyze-digital-recruitment-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Digital Recruitment Associate",
+      "empresa": "Spiralyze",
+      "url": "https://weworkremotely.com/remote-jobs/spiralyze-digital-recruitment-associate?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796496006000,
+      "salarioTexto": null,
+      "ubicacion": "Asia Only",
+      "etiquetas": [
+        "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "zscaler-principal-product-specialist-web-security-sse-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Principal Product Specialist-Web Security / SSE / Zero Trust",
+      "empresa": "Zscaler",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-specialist-web-security-sse-zero-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495712000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
@@ -5413,38 +5341,38 @@
       ]
     },
     {
-      "idFuente": "airbnb-senior-staff-data-scientist-community-engagement-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "idFuente": "zscaler-principal-product-specialist-ai-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Senior Staff Data Scientist - Community Engagement (Inference)",
-      "empresa": "Airbnb",
-      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-data-scientist-community-engagement-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450661000,
+      "titulo": "Principal Product Specialist - AI Security",
+      "empresa": "Zscaler",
+      "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-specialist-ai-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495703000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
-        "Full-Stack Programming"
+        "Product"
       ]
     },
     {
-      "idFuente": "affirm-gtm-enablement-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "idFuente": "grafana-labs-principal-technical-marketing-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "fuente": "weworkremotely",
-      "titulo": "GTM Enablement Lead",
-      "empresa": "Affirm",
-      "url": "https://weworkremotely.com/remote-jobs/affirm-gtm-enablement-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450661000,
+      "titulo": "Principal Technical Marketing Engineer  | UK | Remote",
+      "empresa": "Grafana Labs",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495695000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
-        "Full-Stack Programming"
+        "Product"
       ]
     },
     {
-      "idFuente": "reddit-senior-client-account-manager-app-dev-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "idFuente": "ping-identity-strategic-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Senior Client Account Manager App Dev, APAC",
-      "empresa": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-client-account-manager-app-dev-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "publicadoEn": 1796450644000,
+      "titulo": "Strategic Account Executive",
+      "empresa": "Ping Identity",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-strategic-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796495691000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
@@ -5452,25 +5380,12 @@
       ]
     },
     {
-      "idFuente": "mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "idFuente": "ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Senior Product Manager - Business Lending",
-      "empresa": "Mercury",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "publicadoEn": 1796450642000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Product"
-      ]
-    },
-    {
-      "idFuente": "reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Senior Backend Engineer, IAM",
-      "empresa": "Reddit",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-backend-engineer-iam?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1796450642000,
+      "titulo": "Staff Software Engineer, Machine Learning",
+      "empresa": "Ping Identity",
+      "url": "https://weworkremotely.com/remote-jobs/ping-identity-staff-software-engineer-machine-learning?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "publicadoEn": 1796495691000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
@@ -5478,25 +5393,116 @@
       ]
     },
     {
-      "idFuente": "mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "idFuente": "grafana-labs-principal-technical-marketing-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Senior Product Design Manager - Business Banking & Investments",
-      "empresa": "Mercury",
-      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-design-manager-business-banking-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "publicadoEn": 1796450636000,
+      "titulo": "Principal Technical Marketing Engineer  | Sweden | Remote",
+      "empresa": "Grafana Labs",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495691000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
-        "Design"
+        "Product"
       ]
     },
     {
-      "idFuente": "carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "idFuente": "tailscale-manager-customer-experience-operations-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "fuente": "weworkremotely",
-      "titulo": "IT Support Specialist",
-      "empresa": "Carrot",
-      "url": "https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "publicadoEn": 1796450629000,
+      "titulo": "Manager, Customer Experience Operations",
+      "empresa": "Tailscale",
+      "url": "https://weworkremotely.com/remote-jobs/tailscale-manager-customer-experience-operations-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796495669000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "stripe-marketing-operations-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Marketing Operations Program Manager",
+      "empresa": "Stripe",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495653000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "stripe-marketing-operations-manager-amer-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Marketing Operations Manager, AMER Events",
+      "empresa": "Stripe",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-operations-manager-amer-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "publicadoEn": 1796495653000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Management and Finance"
+      ]
+    },
+    {
+      "idFuente": "asana-head-of-global-campaigns?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Head of Global Campaigns",
+      "empresa": "Asana",
+      "url": "https://weworkremotely.com/remote-jobs/asana-head-of-global-campaigns?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796495653000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "asana-enterprise-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Enterprise Account Executive",
+      "empresa": "Asana",
+      "url": "https://weworkremotely.com/remote-jobs/asana-enterprise-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796495641000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "samsara-director-mid-market-sales-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Director, Mid-Market Sales - Canada",
+      "empresa": "Samsara",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-director-mid-market-sales-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "publicadoEn": 1796495637000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "All Other Remote"
+      ]
+    },
+    {
+      "idFuente": "dropbox-research-operations-lead-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Research Operations Lead",
+      "empresa": "Dropbox",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-research-operations-lead-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495635000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Product"
+      ]
+    },
+    {
+      "idFuente": "samsara-director-gtm-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Director, GTM AI Engineering",
+      "empresa": "Samsara",
+      "url": "https://weworkremotely.com/remote-jobs/samsara-director-gtm-ai-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "publicadoEn": 1796495635000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
@@ -5504,51 +5510,12 @@
       ]
     },
     {
-      "idFuente": "tines-strategic-account-executive-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "idFuente": "anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Strategic Account Executive - Chicago",
-      "empresa": "Tines",
-      "url": "https://weworkremotely.com/remote-jobs/tines-strategic-account-executive-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "publicadoEn": 1796450598000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Sales and Marketing"
-      ]
-    },
-    {
-      "idFuente": "cribl-regional-sales-manager-nyc-enterprise?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Regional Sales Manager, NYC (Enterprise)",
-      "empresa": "Cribl",
-      "url": "https://weworkremotely.com/remote-jobs/cribl-regional-sales-manager-nyc-enterprise?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "publicadoEn": 1796450598000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Sales and Marketing"
-      ]
-    },
-    {
-      "idFuente": "cribl-regional-marketing-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Regional Marketing Manager",
-      "empresa": "Cribl",
-      "url": "https://weworkremotely.com/remote-jobs/cribl-regional-marketing-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "publicadoEn": 1796450592000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Sales and Marketing"
-      ]
-    },
-    {
-      "idFuente": "coinbase-product-manager-ii-advanced-trading?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Product Manager II, Advanced Trading",
-      "empresa": "Coinbase",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-advanced-trading?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "publicadoEn": 1796450592000,
+      "titulo": "Product Manager, Public Sector",
+      "empresa": "Anthropic",
+      "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495634000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
@@ -5556,90 +5523,12 @@
       ]
     },
     {
-      "idFuente": "glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "idFuente": "instacart-retail-partner-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Forward Deployed Product Manager, Healthcare",
-      "empresa": "Glean",
-      "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "publicadoEn": 1796450581000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Product"
-      ]
-    },
-    {
-      "idFuente": "coinbase-counsel-institutional?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Counsel, Institutional",
-      "empresa": "Coinbase",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-counsel-institutional?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "publicadoEn": 1796450581000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Product"
-      ]
-    },
-    {
-      "idFuente": "glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Forward Deployed Product Manager, Financial Services",
-      "empresa": "Glean",
-      "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "publicadoEn": 1796450576000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Product"
-      ]
-    },
-    {
-      "idFuente": "instacart-retail-partner-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Retail Partner Lead",
+      "titulo": "Retail Partner Manager",
       "empresa": "Instacart",
-      "url": "https://weworkremotely.com/remote-jobs/instacart-retail-partner-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450576000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "doximity-internal-auditor?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Internal Auditor",
-      "empresa": "Doximity",
-      "url": "https://weworkremotely.com/remote-jobs/doximity-internal-auditor?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "publicadoEn": 1796450572000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "All Other Remote"
-      ]
-    },
-    {
-      "idFuente": "instacart-program-manager-escalation-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Program Manager, Escalation Management",
-      "empresa": "Instacart",
-      "url": "https://weworkremotely.com/remote-jobs/instacart-program-manager-escalation-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450572000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "gusto-inc-content-strategy-leader?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Content Strategy Leader",
-      "empresa": "Gusto, Inc.",
-      "url": "https://weworkremotely.com/remote-jobs/gusto-inc-content-strategy-leader?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "publicadoEn": 1796450561000,
+      "url": "https://weworkremotely.com/remote-jobs/instacart-retail-partner-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796495634000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
@@ -5647,68 +5536,120 @@
       ]
     },
     {
-      "idFuente": "lattice-senior-grc-customer-trust-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "idFuente": "mercury-senior-product-marketing-manager-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
       "fuente": "weworkremotely",
-      "titulo": "Senior GRC & Customer Trust Engineer",
-      "empresa": "Lattice",
-      "url": "https://weworkremotely.com/remote-jobs/lattice-senior-grc-customer-trust-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450561000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Sr. Staff Software Engineer, AI Platform",
-      "empresa": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450554000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "talkspace-west-east-bdr?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "West/East BDR",
-      "empresa": "Talkspace",
-      "url": "https://weworkremotely.com/remote-jobs/talkspace-west-east-bdr?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "publicadoEn": 1796450554000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "All Other Remote"
-      ]
-    },
-    {
-      "idFuente": "pinterest-compliance-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Compliance Lead",
-      "empresa": "Pinterest",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-compliance-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1796450545000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "rubrik-job-board-account-executive-transformation-specialist-gso-product-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Account Executive Transformation Specialist, GSO Product Enablement",
-      "empresa": "Rubrik Job Board",
-      "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-transformation-specialist-gso-product-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "publicadoEn": 1796450545000,
+      "titulo": "Senior Product Marketing Manager - Lending",
+      "empresa": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-marketing-manager-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1796495634000,
       "salarioTexto": null,
       "ubicacion": "Anywhere in the World",
       "etiquetas": [
         "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Senior Product Manager - Fraud",
+      "empresa": "Mercury",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495634000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Product"
+      ]
+    },
+    {
+      "idFuente": "glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Forward Deployed Product Manager, Manufacturing",
+      "empresa": "Glean",
+      "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495618000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Product"
+      ]
+    },
+    {
+      "idFuente": "glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Forward Deployed Product Manager, Life Sciences",
+      "empresa": "Glean",
+      "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "publicadoEn": 1796495618000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Product"
+      ]
+    },
+    {
+      "idFuente": "pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Sr. Staff Software Engineer, Notifications & Growth Platform",
+      "empresa": "Pinterest",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-notifications-growth-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495602000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Director of Engineering, Database Excellence",
+      "empresa": "GitLab",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-director-of-engineering-database-excellence?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495601000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Sr. Staff Software Engineer, Data Product Platform",
+      "empresa": "Pinterest",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-software-engineer-data-product-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495601000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Senior Data Scientist, Ads",
+      "empresa": "Reddit",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-data-scientist-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495552000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "twilio-principal-machine-learning-engineer-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Principal, Machine Learning Engineer (L5)",
+      "empresa": "Twilio",
+      "url": "https://weworkremotely.com/remote-jobs/twilio-principal-machine-learning-engineer-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1796495535000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Full-Stack Programming"
       ]
     }
   ],
@@ -5749,13 +5690,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 16919,
-      "remotive": 2373,
-      "weworkremotely": 16003,
-      "himalayas": 3420,
-      "jobicy": 8100
+      "remoteok": 17018,
+      "remotive": 2388,
+      "weworkremotely": 16103,
+      "himalayas": 3440,
+      "jobicy": 8150
     },
-    "duplicadosDescartados": 39260,
-    "ultimaEjecucion": "2026-12-05T07:42:52.482Z"
+    "duplicadosDescartados": 39452,
+    "ultimaEjecucion": "2026-12-05T20:27:40.250Z"
   }
 }
