@@ -1,41 +1,5 @@
 {
   "hashesNotificados": [
-    "unisys::automation engineer patching",
-    "fullsteam::onboarding specialist",
-    "rtx::manager corporate contracts operations",
-    "loancare::senior counsel litigation",
-    "ajaib::senior web engineer ii platform",
-    "reedsy::community intern reedsy learning",
-    "orkes::solutions architect",
-    "reedsy::quality assurance engineer remote europe",
-    "orkes::enterprise account executive",
-    "reedsy::community growth manager",
-    "ashby::mid market implementation specialist emea german speaking",
-    "tremendous::senior customer success manager international",
-    "elevenlabs::full stack engineer elevenapi",
-    "filigran::senior software engineer ai native engineering xtm foundation",
-    "orkes::site reliability engineer",
-    "cantina labs::research scientist real time video generation",
-    "cantina labs::machine learning engineer voice conversion",
-    "cantina labs::machine learning engineer ops",
-    "cantina labs::machine learning engineer tts",
-    "cantina labs::machine learning engineer core evaluations",
-    "xbow::software engineer console",
-    "buoyant::senior software engineer kubernetes control plane",
-    "knack::cloud engineer",
-    "wipfli::commercial operations manager",
-    "caci international inc::business systems analyst momentum financials environment specialist",
-    "thehivecareers::director of pmo insurance investments",
-    "impact care::customer success project manager",
-    "peraton::senior ansible automation engineer",
-    "go intellects inc::16yrs senior react js developer remote in person interview",
-    "dozuki::enterprise inside sales account executive",
-    "job duck::v108 bilingual pre suit case manager",
-    "rgh global limited::client success manager",
-    "davies north america::senior claim representative claim counsel",
-    "gamivision::user acquisition expert",
-    "crash champions::hris system analyst",
-    "humana::epic technology leadership",
     "micro1::sr full stack software engineer",
     "magicschool::director information technology security k12 edtech",
     "global payments::associate field sales representative spokane wa",
@@ -4999,9 +4963,578 @@
     "canonical::legal counsel regulatory compliance product and privacy",
     "canonical::channel partner sales executive uki",
     "okx::affiliate business development manager mena",
-    "cresta::enterprise account executive emea"
+    "cresta::enterprise account executive emea",
+    "zoom::enterprise account executive",
+    "crowdstrike::sr corporate account executive remote nzd",
+    "crowdstrike::full stack engineer iii infrastructure team remote",
+    "motorola solutions::senior full stack software engineer c net and angular",
+    "zoom::strategist customer advocacy programs",
+    "browserstack::sde customer engineering automation testing selenium pre sales post sales",
+    "tether operations limited::developer relations manager wdk",
+    "cdw::senior engineer managed services mainframe z os isv",
+    "indus travels::business development manager",
+    "syneos health::site contracts specialist i ii sponsor dedicated",
+    "the nielsen company::it support specialist ii",
+    "crowdstrike::director corporate development m a integration operations remote",
+    "eversana::vp product design ai agency",
+    "docker::director trust safety",
+    "chameleon integrated services::military planning expert protection",
+    "the faculty::native english online teacher",
+    "parsons corporation::svp business development infrastructure solutions",
+    "university of miami::patient benefits advisor 2 h remote",
+    "mckesson::lead organizational change management sap s 4 hana transformation",
+    "yes llc::vice president account management",
+    "gm financial::bodily injury sr adjuster general motors insurance",
+    "trimble::business analyst managed services",
+    "beigene::associate medical director biotech unit",
+    "oneok::data engineer iv",
+    "biola university::teaching assistant mamhm",
+    "unisys::sr principal client executive",
+    "conmed::it deployment lead",
+    "magnit::head of operations excellence",
+    "northrop grumman::principal sr principal pwb design engineer",
+    "northrop grumman::sr principal data analytics reporting",
+    "northrop grumman::principal sr principal career enablement lead",
+    "moneygram::foreign exchange specialist",
+    "wellhub::partner marketing manager",
+    "dandy::payroll administrator part time uk",
+    "databento::technical support engineer l1 frontline support europe",
+    "gt::senior platform engineer azure nda 2 3 months contract"
   ],
   "ultimasOfertas": [
+    {
+      "idFuente": "1139241",
+      "fuente": "remoteok",
+      "titulo": "Enterprise Account Executive",
+      "empresa": "Zoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+      "publicadoEn": 1797607208000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "sales"
+      ]
+    },
+    {
+      "idFuente": "1139238",
+      "fuente": "remoteok",
+      "titulo": "Sr. Corporate Account Executive (Remote, NZD)",
+      "empresa": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+      "publicadoEn": 1797603608000,
+      "salarioTexto": null,
+      "ubicacion": "Oceania",
+      "etiquetas": [
+        "sales"
+      ]
+    },
+    {
+      "idFuente": "1139237",
+      "fuente": "remoteok",
+      "titulo": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "empresa": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+      "publicadoEn": 1797602412000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139236",
+      "fuente": "remoteok",
+      "titulo": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "empresa": "Motorola Solutions",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "publicadoEn": 1797601209000,
+      "salarioTexto": null,
+      "ubicacion": "Latin America",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139235",
+      "fuente": "remoteok",
+      "titulo": "Strategist, Customer Advocacy Programs",
+      "empresa": "Zoom",
+      "url": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+      "publicadoEn": 1797600008000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139234",
+      "fuente": "remoteok",
+      "titulo": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "empresa": "BrowserStack",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+      "publicadoEn": 1797598808000,
+      "salarioTexto": null,
+      "ubicacion": "Asia",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139233",
+      "fuente": "remoteok",
+      "titulo": "Developer Relations Manager - WDK",
+      "empresa": "Tether Operations Limited",
+      "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+      "publicadoEn": 1797597607000,
+      "salarioTexto": null,
+      "ubicacion": "UK Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139232",
+      "fuente": "remoteok",
+      "titulo": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+      "empresa": "CDW",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+      "publicadoEn": 1797596407000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "indus-travels-business-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Business Development Manager",
+      "empresa": "Indus Travels",
+      "url": "https://weworkremotely.com/remote-jobs/indus-travels-business-development-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "publicadoEn": 1795106911000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Sales and Marketing"
+      ]
+    },
+    {
+      "idFuente": "syneos-health-site-contracts-specialist-i-ii-sponsor-dedicated?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Site Contracts Specialist I/ II - Sponsor dedicated",
+      "empresa": "Syneos Health",
+      "url": "https://weworkremotely.com/remote-jobs/syneos-health-site-contracts-specialist-i-ii-sponsor-dedicated?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "publicadoEn": 1797692419000,
+      "salarioTexto": null,
+      "ubicacion": "Oceania Only",
+      "etiquetas": [
+        "Customer Support"
+      ]
+    },
+    {
+      "idFuente": "the-nielsen-company-it-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "IT Support Specialist II",
+      "empresa": "The Nielsen Company",
+      "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-it-support-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "publicadoEn": 1797690007000,
+      "salarioTexto": null,
+      "ubicacion": "USA Only",
+      "etiquetas": [
+        "DevOps and Sysadmin"
+      ]
+    },
+    {
+      "idFuente": "crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Director, Corporate Development: M&A Integration & Operations (Remote)",
+      "empresa": "CrowdStrike",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "publicadoEn": 1797687607000,
+      "salarioTexto": null,
+      "ubicacion": "USA Only",
+      "etiquetas": [
+        "DevOps and Sysadmin"
+      ]
+    },
+    {
+      "idFuente": "eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "VP, Product Design – AI Agency",
+      "empresa": "EVERSANA",
+      "url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "publicadoEn": 1797684007000,
+      "salarioTexto": null,
+      "ubicacion": "USA Only",
+      "etiquetas": [
+        "Full-Stack Programming"
+      ]
+    },
+    {
+      "idFuente": "docker-director-trust-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Director, Trust & Safety",
+      "empresa": "Docker",
+      "url": "https://weworkremotely.com/remote-jobs/docker-director-trust-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "publicadoEn": 1797681609000,
+      "salarioTexto": null,
+      "ubicacion": "Canada Only",
+      "etiquetas": [
+        "DevOps and Sysadmin"
+      ]
+    },
+    {
+      "idFuente": "chameleon-integrated-services/military-planning-expert-protection",
+      "fuente": "himalayas",
+      "titulo": "Military Planning Expert - Protection",
+      "empresa": "Chameleon Integrated Services",
+      "url": "https://himalayas.app/companies/chameleon-integrated-services/jobs/military-planning-expert-protection?utm_source=api",
+      "publicadoEn": 1797691967000,
+      "salarioTexto": "USD 10,000 - 10,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Military-Planning",
+        "Defense-Planning",
+        "Military-Operations-Expert",
+        "National-Security-Analyst"
+      ]
+    },
+    {
+      "idFuente": "thefaculty-global/native-english-online-teacher-5330764224",
+      "fuente": "himalayas",
+      "titulo": "Native English Online Teacher",
+      "empresa": "The Faculty",
+      "url": "https://himalayas.app/companies/thefaculty-global/jobs/native-english-online-teacher-5330764224?utm_source=api",
+      "publicadoEn": 1797691960000,
+      "salarioTexto": "USD 16.5 - 16.5",
+      "ubicacion": "Portugal",
+      "etiquetas": [
+        "Online-English-Teacher",
+        "English-Teacher",
+        "Online-Tutor",
+        "ESL-Teacher",
+        "Language-Instructor"
+      ]
+    },
+    {
+      "idFuente": "parsons-corporation/svp-business-development-infrastructure-solutions",
+      "fuente": "himalayas",
+      "titulo": "SVP, Business Development- Infrastructure Solutions",
+      "empresa": "Parsons Corporation",
+      "url": "https://himalayas.app/companies/parsons-corporation/jobs/svp-business-development-infrastructure-solutions?utm_source=api",
+      "publicadoEn": 1797691952000,
+      "salarioTexto": "USD 245,000 - 455,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Business-Development-Director",
+        "Federal-Business-Development-Director",
+        "Head-Of-Infrastructure-Business-Development",
+        "Capture-Director"
+      ]
+    },
+    {
+      "idFuente": "university-of-miami/patient-benefits-advisor-2-h-remote",
+      "fuente": "himalayas",
+      "titulo": "Patient Benefits Advisor 2 (H)- Remote",
+      "empresa": "University of Miami",
+      "url": "https://himalayas.app/companies/university-of-miami/jobs/patient-benefits-advisor-2-h-remote?utm_source=api",
+      "publicadoEn": 1797691943000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Patient-Benefits-Advisor",
+        "Insurance-Verification-Specialist",
+        "Patient-Financial-Services-Associate",
+        "Revenue-Cycle-Specialist",
+        "Health-Benefits-Consultant"
+      ]
+    },
+    {
+      "idFuente": "mckesson/lead-organizational-change-management-sap-s-4-hana-transformation",
+      "fuente": "himalayas",
+      "titulo": "Lead, Organizational Change Management –  SAP S/4 HANA Transformation",
+      "empresa": "McKesson",
+      "url": "https://himalayas.app/companies/mckesson/jobs/lead-organizational-change-management-sap-s-4-hana-transformation?utm_source=api",
+      "publicadoEn": 1797691943000,
+      "salarioTexto": "USD 143,300 - 238,900",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Change-Management-Lead",
+        "Change-Management-Consultant",
+        "Change-Management-Director",
+        "ERP-Consultant",
+        "Business-Transformation-Consultant"
+      ]
+    },
+    {
+      "idFuente": "yes-llc/vice-president-account-management",
+      "fuente": "himalayas",
+      "titulo": "Vice President, Account Management",
+      "empresa": "YES, LLC",
+      "url": "https://himalayas.app/companies/yes-llc/jobs/vice-president-account-management?utm_source=api",
+      "publicadoEn": 1797691943000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Vice-President-Account-Management",
+        "Account-Management-Director",
+        "Client-Services-Director",
+        "Integrated-Marketing-Director",
+        "Agency-Account-Director"
+      ]
+    },
+    {
+      "idFuente": "gm-financial/bodily-injury-sr-adjuster-general-motors-insurance",
+      "fuente": "himalayas",
+      "titulo": "Bodily Injury Sr Adjuster - General Motors Insurance",
+      "empresa": "GM Financial",
+      "url": "https://himalayas.app/companies/gm-financial/jobs/bodily-injury-sr-adjuster-general-motors-insurance?utm_source=api",
+      "publicadoEn": 1797691929000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Claims-Adjuster",
+        "Insurance-Claims-Adjuster",
+        "Bodily-Injury-Claims-Adjuster",
+        "Auto-Claims-Adjuster"
+      ]
+    },
+    {
+      "idFuente": "trimble/business-analyst-managed-services",
+      "fuente": "himalayas",
+      "titulo": "Business Analyst - Managed Services",
+      "empresa": "Trimble",
+      "url": "https://himalayas.app/companies/trimble/jobs/business-analyst-managed-services?utm_source=api",
+      "publicadoEn": 1797691929000,
+      "salarioTexto": "USD 74,000 - 101,800",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Business-Analyst",
+        "Implementation-Consultant",
+        "SaaS-Business-Analyst",
+        "Construction-Technology-Consultant",
+        "Software-Support-Specialist"
+      ]
+    },
+    {
+      "idFuente": "beonemedicines/associate-medical-director-biotech-unit",
+      "fuente": "himalayas",
+      "titulo": "Associate Medical Director, Biotech Unit",
+      "empresa": "BeiGene",
+      "url": "https://himalayas.app/companies/beonemedicines/jobs/associate-medical-director-biotech-unit?utm_source=api",
+      "publicadoEn": 1797691905000,
+      "salarioTexto": "USD 208,200 - 258,200",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Associate-Medical-Director",
+        "Medical-Director",
+        "Clinical-Development-Director",
+        "Associate-Director-of-Clinical-Development"
+      ]
+    },
+    {
+      "idFuente": "oneok/data-engineer-iv",
+      "fuente": "himalayas",
+      "titulo": "Data Engineer IV",
+      "empresa": "ONEOK",
+      "url": "https://himalayas.app/companies/oneok/jobs/data-engineer-iv?utm_source=api",
+      "publicadoEn": 1797691905000,
+      "salarioTexto": "USD 122,000 - 184,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Data-Engineer",
+        "Cloud-Data-Engineer",
+        "Analytics-Engineer"
+      ]
+    },
+    {
+      "idFuente": "biola-university/teaching-assistant-mamhm",
+      "fuente": "himalayas",
+      "titulo": "Teaching Assistant - MAMHM",
+      "empresa": "Biola University",
+      "url": "https://himalayas.app/companies/biola-university/jobs/teaching-assistant-mamhm?utm_source=api",
+      "publicadoEn": 1797691892000,
+      "salarioTexto": "USD 18.57 - 19",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Teaching-Assistant",
+        "Graduate-Assistant-Teaching-Assistant",
+        "Online-Teaching-Assistant"
+      ]
+    },
+    {
+      "idFuente": "unisys/sr-principal-client-executive",
+      "fuente": "himalayas",
+      "titulo": "Sr Principal, Client Executive",
+      "empresa": "Unisys",
+      "url": "https://himalayas.app/companies/unisys/jobs/sr-principal-client-executive?utm_source=api",
+      "publicadoEn": 1797691870000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Client-Executive",
+        "Account-Executive",
+        "Client-Services-Director",
+        "Sales-Director"
+      ]
+    },
+    {
+      "idFuente": "conmed/it-deployment-lead",
+      "fuente": "himalayas",
+      "titulo": "IT Deployment Lead",
+      "empresa": "CONMED",
+      "url": "https://himalayas.app/companies/conmed/jobs/it-deployment-lead?utm_source=api",
+      "publicadoEn": 1797691868000,
+      "salarioTexto": "USD 87,600 - 135,800",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Deployment-Lead",
+        "Technical-Adoption-Specialist",
+        "Change-Communications-Manager",
+        "IT-Training-Manager",
+        "Change-Management-Consultant"
+      ]
+    },
+    {
+      "idFuente": "magnit/head-of-operations-excellence",
+      "fuente": "himalayas",
+      "titulo": "Head of Operations Excellence",
+      "empresa": "Magnit",
+      "url": "https://himalayas.app/companies/magnit/jobs/head-of-operations-excellence?utm_source=api",
+      "publicadoEn": 1797691855000,
+      "salarioTexto": "USD 200,000 - 250,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Head-of-Operations",
+        "Director-of-Operations",
+        "Operational-Excellence-Director",
+        "Business-Operations-Director",
+        "Business-Intelligence-Director"
+      ]
+    },
+    {
+      "idFuente": "ngc/principal-sr-principal-pwb-design-engineer",
+      "fuente": "himalayas",
+      "titulo": "Principal/Sr. Principal PWB Design Engineer",
+      "empresa": "Northrop Grumman",
+      "url": "https://himalayas.app/companies/ngc/jobs/principal-sr-principal-pwb-design-engineer?utm_source=api",
+      "publicadoEn": 1797691836000,
+      "salarioTexto": "USD 98,900 - 185,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "PCB-Design-Engineer",
+        "Hardware-Design-Engineer",
+        "Electrical-Design-Engineer",
+        "PCB-Engineer"
+      ]
+    },
+    {
+      "idFuente": "ngc/sr-principal-data-analytics-reporting",
+      "fuente": "himalayas",
+      "titulo": "Sr. Principal Data Analytics & Reporting",
+      "empresa": "Northrop Grumman",
+      "url": "https://himalayas.app/companies/ngc/jobs/sr-principal-data-analytics-reporting?utm_source=api",
+      "publicadoEn": 1797691819000,
+      "salarioTexto": "USD 110,500 - 166,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Data-Analyst",
+        "Manufacturing-Data-Analyst",
+        "Reporting-Analyst",
+        "Business-Intelligence-Analyst",
+        "Planning-Analyst"
+      ]
+    },
+    {
+      "idFuente": "ngc/principal-sr-principal-career-enablement-lead",
+      "fuente": "himalayas",
+      "titulo": "Principal / Sr. Principal Career Enablement Lead",
+      "empresa": "Northrop Grumman",
+      "url": "https://himalayas.app/companies/ngc/jobs/principal-sr-principal-career-enablement-lead?utm_source=api",
+      "publicadoEn": 1797691795000,
+      "salarioTexto": "USD 88,500 - 166,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Career-Development",
+        "Talent-Management-Manager",
+        "People-Technology-Lead",
+        "Learning-And-Development-Lead",
+        "Organizational-Development-Consultant"
+      ]
+    },
+    {
+      "idFuente": "moneygram/foreign-exchange-specialist",
+      "fuente": "himalayas",
+      "titulo": "Foreign Exchange Specialist",
+      "empresa": "MoneyGram",
+      "url": "https://himalayas.app/companies/moneygram/jobs/foreign-exchange-specialist?utm_source=api",
+      "publicadoEn": 1797691795000,
+      "salarioTexto": null,
+      "ubicacion": "India",
+      "etiquetas": [
+        "Exchange-Specialist",
+        "Forex-Trader",
+        "Financial-Market-Analyst",
+        "Pricing-Analyst"
+      ]
+    },
+    {
+      "idFuente": "170023",
+      "fuente": "jobicy",
+      "titulo": "Partner Marketing Manager",
+      "empresa": "Wellhub",
+      "url": "https://jobicy.com/jobs/170023-partner-marketing-manager-3",
+      "publicadoEn": 1797682831000,
+      "salarioTexto": null,
+      "ubicacion": "Spain",
+      "etiquetas": [
+        "Marketing & Sales",
+        "Director"
+      ]
+    },
+    {
+      "idFuente": "170014",
+      "fuente": "jobicy",
+      "titulo": "Payroll Administrator, Part-Time (UK)",
+      "empresa": "Dandy",
+      "url": "https://jobicy.com/jobs/170014-payroll-administrator-part-time-uk",
+      "publicadoEn": 1797682764000,
+      "salarioTexto": "GBP 30,000",
+      "ubicacion": "Spain, UK",
+      "etiquetas": [
+        "Finance & Accounting",
+        "Senior"
+      ]
+    },
+    {
+      "idFuente": "170001",
+      "fuente": "jobicy",
+      "titulo": "Technical Support Engineer (L1/Frontline Support), Europe",
+      "empresa": "Databento",
+      "url": "https://jobicy.com/jobs/170001-technical-support-engineer-l1-frontline-support-europe",
+      "publicadoEn": 1797682651000,
+      "salarioTexto": "USD 65,000 - 150,000",
+      "ubicacion": "EMEA",
+      "etiquetas": [
+        "Technical Support",
+        "Senior"
+      ]
+    },
+    {
+      "idFuente": "169979",
+      "fuente": "jobicy",
+      "titulo": "Senior Platform Engineer (Azure) | NDA (2-3 months contract)",
+      "empresa": "GT",
+      "url": "https://jobicy.com/jobs/169979-senior-platform-engineer-azure-nda-2-3-months-contract",
+      "publicadoEn": 1797680647000,
+      "salarioTexto": null,
+      "ubicacion": "Europe",
+      "etiquetas": [
+        "DevOps & Infrastructure",
+        "Director"
+      ]
+    },
     {
       "idFuente": "everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "fuente": "weworkremotely",
@@ -5209,564 +5742,6 @@
         "Data-Analyst",
         "Analytics-Consultant"
       ]
-    },
-    {
-      "idFuente": "micro1/medical-writer-pharmaceutical",
-      "fuente": "himalayas",
-      "titulo": "Medical Writer (Pharmaceutical)",
-      "empresa": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/medical-writer-pharmaceutical?utm_source=api",
-      "publicadoEn": 1797675620000,
-      "salarioTexto": "USD 30 - 60",
-      "ubicacion": "",
-      "etiquetas": [
-        "Pharmaceutical-Medical-Writer",
-        "Medical-Writer",
-        "Pharmaceutical-Scientific-Writer",
-        "Medical-Affairs-Writer",
-        "Regulatory-Medical-Writer",
-        "Medical-Writing-Specialist",
-        "Clinical-Medical-Writer",
-        "Scientific-Writer"
-      ]
-    },
-    {
-      "idFuente": "micro1/at-home-video-recorder-378643264",
-      "fuente": "himalayas",
-      "titulo": "At-Home Video Recorder",
-      "empresa": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/at-home-video-recorder-378643264?utm_source=api",
-      "publicadoEn": 1797672024000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Remote-Video-Recorder",
-        "Video-Recording",
-        "Audio-Video-Recording",
-        "Home-Studio-Recording"
-      ]
-    },
-    {
-      "idFuente": "jorie-ai/rcm-account-manager",
-      "fuente": "himalayas",
-      "titulo": "RCM Account Manager",
-      "empresa": "Jorie AI",
-      "url": "https://himalayas.app/companies/jorie-ai/jobs/rcm-account-manager?utm_source=api",
-      "publicadoEn": 1797671780000,
-      "salarioTexto": "USD 100,000 - 110,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "RCM-Account-Manager",
-        "Client-Account-Manager",
-        "Revenue-Cycle-Manager",
-        "Revenue-Cycle-Operations-Manager",
-        "Account-Manager"
-      ]
-    },
-    {
-      "idFuente": "fisher-agencies-american-income/entry-level-leadership-552809317",
-      "fuente": "himalayas",
-      "titulo": "Entry Level Leadership",
-      "empresa": "Fisher Agencies American Income",
-      "url": "https://himalayas.app/companies/fisher-agencies-american-income/jobs/entry-level-leadership-552809317?utm_source=api",
-      "publicadoEn": 1797670020000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Insurance",
-        "Management"
-      ]
-    },
-    {
-      "idFuente": "fisher-agencies-american-income/insurance-sales-representative-5282507417",
-      "fuente": "himalayas",
-      "titulo": "Insurance Sales Representative",
-      "empresa": "Fisher Agencies American Income",
-      "url": "https://himalayas.app/companies/fisher-agencies-american-income/jobs/insurance-sales-representative-5282507417?utm_source=api",
-      "publicadoEn": 1797669949000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Insurance-Sales-Representative",
-        "Insurance-Sales-Agent",
-        "Insurance-Agent",
-        "Sales"
-      ]
-    },
-    {
-      "idFuente": "salesfive-consulting-gmbh/salesforce-consultant-agentforce-m-f-x",
-      "fuente": "himalayas",
-      "titulo": "Salesforce Consultant Agentforce (m/f/x)",
-      "empresa": "Salesfive Consulting GmbH",
-      "url": "https://himalayas.app/companies/salesfive-consulting-gmbh/jobs/salesforce-consultant-agentforce-m-f-x?utm_source=api",
-      "publicadoEn": 1797669680000,
-      "salarioTexto": null,
-      "ubicacion": "Germany, United Kingdom",
-      "etiquetas": [
-        "CRM-Consultant",
-        "Service-Cloud-Consultant",
-        "Technical-Consultant",
-        "Salesforce-Consultant"
-      ]
-    },
-    {
-      "idFuente": "k2-space/principal-asic-physical-design-engineer-495461644",
-      "fuente": "himalayas",
-      "titulo": "Principal ASIC Physical Design Engineer",
-      "empresa": "K2 Space",
-      "url": "https://himalayas.app/companies/k2-space/jobs/principal-asic-physical-design-engineer-495461644?utm_source=api",
-      "publicadoEn": 1797669555000,
-      "salarioTexto": "USD 190,000 - 280,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "ASIC-Physical-Design-Engineer",
-        "Physical-Design-Engineer",
-        "ASIC-Design-Engineer",
-        "Silicon-Design-Engineer",
-        "RTL-To-GDSII-Flow-Engineer"
-      ]
-    },
-    {
-      "idFuente": "magazine-luiza/engenheiro-a-de-dados-senior-ai-genai",
-      "fuente": "himalayas",
-      "titulo": "Engenheiro(a) de Dados Sênior - AI & GenAI",
-      "empresa": "Magazine Luiza",
-      "url": "https://himalayas.app/companies/magazine-luiza/jobs/engenheiro-a-de-dados-senior-ai-genai?utm_source=api",
-      "publicadoEn": 1797668901000,
-      "salarioTexto": null,
-      "ubicacion": "Brazil",
-      "etiquetas": [
-        "Data-Engineer",
-        "AI-Engineer",
-        "Machine-Learning-Engineer",
-        "Generative-AI-Engineer"
-      ]
-    },
-    {
-      "idFuente": "mercor/clinical-nurse-fully-remote-upto-100-hr-5521180262",
-      "fuente": "himalayas",
-      "titulo": "Clinical Nurse - Fully Remote | Upto $100/hr",
-      "empresa": "Mercor",
-      "url": "https://himalayas.app/companies/mercor/jobs/clinical-nurse-fully-remote-upto-100-hr-5521180262?utm_source=api",
-      "publicadoEn": 1797668834000,
-      "salarioTexto": null,
-      "ubicacion": "Canada, United Kingdom, United States",
-      "etiquetas": [
-        "RN-Healthcare",
-        "Registered-Nurse",
-        "Clinical-Nurse",
-        "Nurse-Consultant",
-        "Healthcare-Consultant",
-        "Nurse",
-        "Healthcare-Nurse",
-        "Clinical-Nursing"
-      ]
-    },
-    {
-      "idFuente": "mercor/fundraising-specialist-fully-remote-upto-120-hr-1661791416",
-      "fuente": "himalayas",
-      "titulo": "Fundraising Specialist - Fully Remote | Upto $120/hr",
-      "empresa": "Mercor",
-      "url": "https://himalayas.app/companies/mercor/jobs/fundraising-specialist-fully-remote-upto-120-hr-1661791416?utm_source=api",
-      "publicadoEn": 1797668834000,
-      "salarioTexto": "USD 80 - 120",
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "etiquetas": [
-        "Fundraising-Specialist",
-        "Pitchbook-Analyst",
-        "Senior-Investor-Relations-Specialist",
-        "Document-Review-Specialist",
-        "Financial-Evaluator"
-      ]
-    },
-    {
-      "idFuente": "mercor/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869",
-      "fuente": "himalayas",
-      "titulo": "Healthcare Operations Specialist - Fully Remote | Upto $120/hr",
-      "empresa": "Mercor",
-      "url": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869?utm_source=api",
-      "publicadoEn": 1797668833000,
-      "salarioTexto": null,
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "etiquetas": [
-        "AI-Evaluator",
-        "Healthcare-AI-Specialist",
-        "Healthcare-Quality-Assurance",
-        "AI-Annotator",
-        "Healthcare-Operations-Specialist",
-        "Healthcare-Operations-Analyst",
-        "Operations-Specialist",
-        "AI-Training"
-      ]
-    },
-    {
-      "idFuente": "seidor/business-analyst",
-      "fuente": "himalayas",
-      "titulo": "Business Analyst",
-      "empresa": "SEIDOR",
-      "url": "https://himalayas.app/companies/seidor/jobs/business-analyst?utm_source=api",
-      "publicadoEn": 1797668787000,
-      "salarioTexto": null,
-      "ubicacion": "France",
-      "etiquetas": [
-        "Business-Analyst",
-        "Requirements-Analyst",
-        "Business-Systems-Analyst",
-        "Process-Analyst"
-      ]
-    },
-    {
-      "idFuente": "memorialcare/op-ancillary-physician-coder",
-      "fuente": "himalayas",
-      "titulo": "OP Ancillary/Physician Coder",
-      "empresa": "MemorialCare",
-      "url": "https://himalayas.app/companies/memorialcare/jobs/op-ancillary-physician-coder?utm_source=api",
-      "publicadoEn": 1797668709000,
-      "salarioTexto": "USD 33.16 - 48.08",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Medical-Coder",
-        "Health-Information-Coder",
-        "Medical-Billing-Specialist",
-        "Coding-Compliance-Specialist"
-      ]
-    },
-    {
-      "idFuente": "hugo-schenk-ug-haftungsbeschrankt/recruiter-m-f-d-nearshore-contracting-100-remote-within-the-eu",
-      "fuente": "himalayas",
-      "titulo": "Recruiter (m/f/d) - Nearshore & Contracting - 100% Remote within the EU",
-      "empresa": "Hugo Schenk UG (haftungsbeschränkt)",
-      "url": "https://himalayas.app/companies/hugo-schenk-ug-haftungsbeschrankt/jobs/recruiter-m-f-d-nearshore-contracting-100-remote-within-the-eu?utm_source=api",
-      "publicadoEn": 1797668191000,
-      "salarioTexto": "USD 40,000 - 40,000",
-      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-      "etiquetas": [
-        "Recruiter",
-        "Talent-Acquisition-Specialist",
-        "Sourcing-Specialist",
-        "Recruitment-Consultant"
-      ]
-    },
-    {
-      "idFuente": "involves/customer-success-specialist-key-accounts",
-      "fuente": "himalayas",
-      "titulo": "Customer Success Specialist – Key Accounts",
-      "empresa": "Involves",
-      "url": "https://himalayas.app/companies/involves/jobs/customer-success-specialist-key-accounts?utm_source=api",
-      "publicadoEn": 1797666648000,
-      "salarioTexto": null,
-      "ubicacion": "Brazil",
-      "etiquetas": [
-        "Customer-Success-Specialist",
-        "Customer-Success-Manager",
-        "Strategic-Account-Manager",
-        "Key-Account-Manager",
-        "Customer-Success-Consultant"
-      ]
-    },
-    {
-      "idFuente": "seidor/devops-expert",
-      "fuente": "himalayas",
-      "titulo": "DevOps Expert",
-      "empresa": "SEIDOR",
-      "url": "https://himalayas.app/companies/seidor/jobs/devops-expert?utm_source=api",
-      "publicadoEn": 1797666438000,
-      "salarioTexto": null,
-      "ubicacion": "France",
-      "etiquetas": [
-        "DevOps-Engineer",
-        "Cloud-Engineer",
-        "Site-Reliability-Engineer",
-        "Platform-Engineer",
-        "Infrastructure-Engineer"
-      ]
-    },
-    {
-      "idFuente": "lrqa/trainer-and-consultant-birmingham-gb",
-      "fuente": "himalayas",
-      "titulo": "Trainer and Consultant (Birmingham, GB)",
-      "empresa": "LRQA",
-      "url": "https://himalayas.app/companies/lrqa/jobs/trainer-and-consultant-birmingham-gb?utm_source=api",
-      "publicadoEn": 1797666222000,
-      "salarioTexto": null,
-      "ubicacion": "United Kingdom",
-      "etiquetas": [
-        "Training-Consultant",
-        "Trainer",
-        "Technical-Consultant",
-        "Compliance-Consultant"
-      ]
-    },
-    {
-      "idFuente": "zigabyte/level-3-expert-functional-analyst",
-      "fuente": "himalayas",
-      "titulo": "Level 3 Expert Functional Analyst",
-      "empresa": "Zigabyte",
-      "url": "https://himalayas.app/companies/zigabyte/jobs/level-3-expert-functional-analyst?utm_source=api",
-      "publicadoEn": 1797665844000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Functional-Analyst",
-        "Application-Support-Analyst",
-        "Technical-Support-Specialist",
-        "Systems-Engineer",
-        "Business-Systems-Analyst"
-      ]
-    },
-    {
-      "idFuente": "semantix/consultor-a-sap-drc-reporting-statutory-reporting",
-      "fuente": "himalayas",
-      "titulo": "Consultor(a) SAP DRC Reporting (Statutory Reporting)",
-      "empresa": "Semantix",
-      "url": "https://himalayas.app/companies/semantix/jobs/consultor-a-sap-drc-reporting-statutory-reporting?utm_source=api",
-      "publicadoEn": 1797665828000,
-      "salarioTexto": null,
-      "ubicacion": "Brazil",
-      "etiquetas": [
-        "SAP-Consultant",
-        "Sap-Functional-Consultant",
-        "SAP-DRC-Consultant",
-        "SAP-FI-Tax-Consultant",
-        "SAP-Statutory-Reporting-Consultant"
-      ]
-    },
-    {
-      "idFuente": "155762",
-      "fuente": "jobicy",
-      "titulo": "International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter",
-      "empresa": "Language Services Associates",
-      "url": "https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter",
-      "publicadoEn": 1797648503000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "Education & E-learning",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "155730",
-      "fuente": "jobicy",
-      "titulo": "Senior Software Engineer, Data Pipeline",
-      "empresa": "Bloomreach",
-      "url": "https://jobicy.com/jobs/155730-senior-software-engineer-data-pipeline",
-      "publicadoEn": 1797648484000,
-      "salarioTexto": "CZK 1,296,000 - 1,620,000",
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Software Engineering",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "155706",
-      "fuente": "jobicy",
-      "titulo": "Enterprise Customer Success Manager (French speaker)",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/155706-enterprise-customer-success-manager-french-speaker",
-      "publicadoEn": 1797648477000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA",
-      "etiquetas": [
-        "Customer Support & Success",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "155703",
-      "fuente": "jobicy",
-      "titulo": "Enterprise Customer Success Manager",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/155703-enterprise-customer-success-manager-9",
-      "publicadoEn": 1797648476000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "Customer Support & Success",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "155625",
-      "fuente": "jobicy",
-      "titulo": "Expert Tribal Art",
-      "empresa": "Catawiki",
-      "url": "https://jobicy.com/jobs/155625-expert-tribal-art",
-      "publicadoEn": 1797648443000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Product & Operations",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "155621",
-      "fuente": "jobicy",
-      "titulo": "Expert Model Trains",
-      "empresa": "Catawiki",
-      "url": "https://jobicy.com/jobs/155621-expert-model-trains",
-      "publicadoEn": 1797648441000,
-      "salarioTexto": null,
-      "ubicacion": "Belgium, France, Germany, Italy, Netherlands, Portugal, Spain, UK",
-      "etiquetas": [
-        "Product & Operations",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "153453",
-      "fuente": "jobicy",
-      "titulo": "Product Lead - Infrastructure",
-      "empresa": "Supabase",
-      "url": "https://jobicy.com/jobs/153453-product-lead-infrastructure",
-      "publicadoEn": 1797648432000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "Product & Operations",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "146038",
-      "fuente": "jobicy",
-      "titulo": "Technical & Reporting Accountant",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/146038-technical-reporting-accountant",
-      "publicadoEn": 1797648422000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA, UK",
-      "etiquetas": [
-        "Finance & Accounting",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "153447",
-      "fuente": "jobicy",
-      "titulo": "Mantle Squad - Global",
-      "empresa": "Windranger Labs",
-      "url": "https://jobicy.com/jobs/153447-mantle-squad-global",
-      "publicadoEn": 1797648415000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "Marketing & Sales",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "146234",
-      "fuente": "jobicy",
-      "titulo": "Legal Counsel - Regulatory Compliance, Product and Privacy",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/146234-legal-counsel-regulatory-compliance-product-and-privacy",
-      "publicadoEn": 1797648406000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA, LATAM, Canada, UK, USA",
-      "etiquetas": [
-        "Legal & Compliance",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "146233",
-      "fuente": "jobicy",
-      "titulo": "Channel Partner Sales Executive, UKI",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/146233-channel-partner-sales-executive-uki",
-      "publicadoEn": 1797648405000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA",
-      "etiquetas": [
-        "Sales",
-        "Director"
-      ]
-    },
-    {
-      "idFuente": "146041",
-      "fuente": "jobicy",
-      "titulo": "Affiliate Business Development Manager - MENA",
-      "empresa": "OKX",
-      "url": "https://jobicy.com/jobs/146041-affiliate-business-development-manager-mena",
-      "publicadoEn": 1797648403000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA",
-      "etiquetas": [
-        "Business Development",
-        "Midweight"
-      ]
-    },
-    {
-      "idFuente": "150869",
-      "fuente": "jobicy",
-      "titulo": "Enterprise Account Executive, EMEA",
-      "empresa": "Cresta",
-      "url": "https://jobicy.com/jobs/150869-enterprise-account-executive-emea",
-      "publicadoEn": 1797648391000,
-      "salarioTexto": null,
-      "ubicacion": "EMEA, UK",
-      "etiquetas": [
-        "Sales",
-        "Director"
-      ]
-    },
-    {
-      "idFuente": "bitrise/growth-marketing-manager-platform-developer-tools",
-      "fuente": "himalayas",
-      "titulo": "Growth Marketing Manager, Platform (Developer Tools)",
-      "empresa": "Bitrise",
-      "url": "https://himalayas.app/companies/bitrise/jobs/growth-marketing-manager-platform-developer-tools?utm_source=api",
-      "publicadoEn": 1797653565000,
-      "salarioTexto": null,
-      "ubicacion": "",
-      "etiquetas": [
-        "Growth-Marketing-Manager",
-        "Product-Marketing-Manager",
-        "Developer-Marketing-Manager",
-        "Marketing-Manager"
-      ]
-    },
-    {
-      "idFuente": "1139157",
-      "fuente": "remoteok",
-      "titulo": "Senior Manager, AI-Enabled Operations",
-      "empresa": "Tilt",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "publicadoEn": 1797570007000,
-      "salarioTexto": "$160,000 - $190,000",
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "programming"
-      ]
-    },
-    {
-      "idFuente": "1139156",
-      "fuente": "remoteok",
-      "titulo": "Solutions Architect - United Kingdom",
-      "empresa": "ClickHouse",
-      "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
-      "publicadoEn": 1797568806000,
-      "salarioTexto": null,
-      "ubicacion": "UK Only",
-      "etiquetas": [
-        "customer support"
-      ]
-    },
-    {
-      "idFuente": "1139144",
-      "fuente": "remoteok",
-      "titulo": "Commercial Solutions Architect - United Kingdom",
-      "empresa": "ClickHouse",
-      "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
-      "publicadoEn": 1797567606000,
-      "salarioTexto": null,
-      "ubicacion": "UK Only",
-      "etiquetas": [
-        "customer support"
-      ]
     }
   ],
   "idsGuardadosEnGestor": [
@@ -5806,13 +5781,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 19412,
-      "remotive": 2696,
-      "weworkremotely": 18503,
-      "himalayas": 3920,
-      "jobicy": 9350
+      "remoteok": 19511,
+      "remotive": 2709,
+      "weworkremotely": 18603,
+      "himalayas": 3940,
+      "jobicy": 9400
     },
-    "duplicadosDescartados": 44673,
-    "ultimaEjecucion": "2026-12-19T12:00:19.910Z"
+    "duplicadosDescartados": 44919,
+    "ultimaEjecucion": "2026-12-19T17:01:16.860Z"
   }
 }
