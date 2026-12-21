@@ -1,40 +1,5 @@
 {
   "hashesNotificados": [
-    "wanzek::wireline business development director",
-    "wow remote teams::recruiter",
-    "rippling::global payroll operations specialist uae",
-    "montreal tecnologia e inovacao::cientista de dados senior",
-    "wanzek::estimator ii",
-    "baylor genetics::senior director pipeline strategy heor",
-    "emory healthcare::remote inpatient drg coding auditor",
-    "description ciklum::senior account director",
-    "starian::pessoa product manager pl segmento juridico remoto 2993",
-    "mag aerospace::senior network engineer",
-    "grupo boticario::product manager especialista i tech colaborador",
-    "cifor icraf::consultancy technical writer and editor consultant",
-    "stefanini::analista de processos projetos e documentacao de ti",
-    "leega consultoria::engenheiro de dados e plataforma de agentes senior gcp",
-    "crum forster::customer service representative",
-    "asaas::ai product manager gen ai produtos core",
-    "codilime::senior devops engineer",
-    "canonical::regional bdr team manager",
-    "supabase::finops data engineer",
-    "canonical::partner sales manager ihv alliances",
-    "supabase::product manager auth",
-    "canonical::partner sales director ihv alliances",
-    "supabase::senior accountant",
-    "flex::senior engineering manager consumer new verticals",
-    "canonical::manager of enterprise open source sales team",
-    "supabase::head of ecosystem",
-    "canonical::linux cryptography and security engineer",
-    "canonical::junior ubuntu software engineer",
-    "canonical::graduate software engineer open source and linux canonical ubuntu",
-    "canonical::engineering manager app stores",
-    "canonical::channel partner sales executive",
-    "fever::senior backend engineer",
-    "fever::lead ai engineer",
-    "fever::client director sponsorship sales",
-    "actian::director of platform engineering gn data intelligence platform",
     "d2b::senior performance marketing manager dayshift remote",
     "right hook digital::senior creative strategist ecommerce",
     "gt independence::director contact center operations",
@@ -4999,9 +4964,561 @@
     "ehvert engineering inc::plumbing design engineer serbia",
     "payit::associate cloud engineer",
     "upfluence::enterprise account executive",
-    "firstprinciples::senior engineering manager"
+    "firstprinciples::senior engineering manager",
+    "thomson reuters::senior specialist legal editor capital markets corporate governance startups",
+    "thomson reuters::senior specialist legal editor corp m a private equity",
+    "thomson reuters::assistant general counsel",
+    "nvidia::senior full stack software engineer storage management platform dgx cloud",
+    "nvidia::senior technical project manager datacenter",
+    "crowdstrike::regional sales manager public sector qld remote aus",
+    "eversana::director strategic planning",
+    "reddit::backend engineer iii user safety",
+    "feedzai::engineering manager performance reliability",
+    "airtable::deal desk senior manager",
+    "gitlab::senior engineering manager gitlab delivery",
+    "gitlab::staff backend engineer python ai platform evaluations",
+    "hob by horse gmbh::fullstack shopify developer w m d",
+    "atreides::ai agentic platform engineer",
+    "vodafone::vodafonethree business development manager",
+    "software mind::bfs senior software engineer python react",
+    "care continuity::vice president of sales",
+    "sutherland::customer care representative",
+    "akamai technologies::senior product architect cloud networking remote",
+    "ascendis pharma::senior manager statistical programming job id 2068r",
+    "mindrift::record pov videos with your phone",
+    "adfix::lead media buyer meta senior",
+    "maxaccelerate::eam pre sales director maximo ifs hexagon",
+    "justice in motion::legal director",
+    "cisco::event marketing program lead",
+    "palmetto gba::auditor ii medicare cost reporting",
+    "prognos::director business development life sciences data ai",
+    "source::seo lead",
+    "masterbrand::sr manager marketing",
+    "exclusively remote::audit associate",
+    "miratech::director miracloud service delivery",
+    "revenuecat::head of sales",
+    "superside::account director",
+    "mural::engineering manager compose",
+    "superside::conceptual copywriter"
   ],
   "ultimasOfertas": [
+    {
+      "idFuente": "1139310",
+      "fuente": "remoteok",
+      "titulo": "Senior Specialist Legal Editor,  Capital Markets & Corporate Governance (Startups)",
+      "empresa": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-capital-markets-corporate-governance-startups-thomson-reuters-1139310",
+      "publicadoEn": 1797744008000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "other"
+      ]
+    },
+    {
+      "idFuente": "1139309",
+      "fuente": "remoteok",
+      "titulo": "Senior Specialist Legal Editor, Corp & M&A (Private Equity)",
+      "empresa": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-specialist-legal-editor-corp-ma-private-equity-thomson-reuters-1139309",
+      "publicadoEn": 1797742809000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "other"
+      ]
+    },
+    {
+      "idFuente": "1139308",
+      "fuente": "remoteok",
+      "titulo": "Assistant General Counsel",
+      "empresa": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
+      "publicadoEn": 1797741607000,
+      "salarioTexto": null,
+      "ubicacion": "Europe",
+      "etiquetas": [
+        "devops"
+      ]
+    },
+    {
+      "idFuente": "1139306",
+      "fuente": "remoteok",
+      "titulo": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+      "empresa": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+      "publicadoEn": 1797739208000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139305",
+      "fuente": "remoteok",
+      "titulo": "Senior Technical Project Manager, Datacenter",
+      "empresa": "NVIDIA",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-project-manager-datacenter-nvidia-1139305",
+      "publicadoEn": 1797738007000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139303",
+      "fuente": "remoteok",
+      "titulo": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+      "empresa": "CrowdStrike",
+      "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+      "publicadoEn": 1797735608000,
+      "salarioTexto": null,
+      "ubicacion": "Oceania",
+      "etiquetas": [
+        "sales"
+      ]
+    },
+    {
+      "idFuente": "1139300",
+      "fuente": "remoteok",
+      "titulo": "Director, Strategic Planning",
+      "empresa": "EVERSANA",
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategic-planning-eversana-1139300",
+      "publicadoEn": 1797732008000,
+      "salarioTexto": "$122,570 - $170,000",
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "exec"
+      ]
+    },
+    {
+      "idFuente": "1139298",
+      "fuente": "remoteok",
+      "titulo": "Backend Engineer III, User Safety",
+      "empresa": "Reddit",
+      "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
+      "publicadoEn": 1797729607000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139297",
+      "fuente": "remoteok",
+      "titulo": "Engineering Manager - Performance & Reliability",
+      "empresa": "Feedzai",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+      "publicadoEn": 1797728412000,
+      "salarioTexto": null,
+      "ubicacion": "UK Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139296",
+      "fuente": "remoteok",
+      "titulo": "Deal Desk Senior Manager",
+      "empresa": "Airtable",
+      "url": "https://remoteOK.com/remote-jobs/remote-deal-desk-senior-manager-airtable-1139296",
+      "publicadoEn": 1797727207000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139295",
+      "fuente": "remoteok",
+      "titulo": "Senior Engineering Manager, GitLab Delivery",
+      "empresa": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+      "publicadoEn": 1797726006000,
+      "salarioTexto": null,
+      "ubicacion": "North America",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "1139294",
+      "fuente": "remoteok",
+      "titulo": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "empresa": "GitLab",
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
+      "publicadoEn": 1797724808000,
+      "salarioTexto": null,
+      "ubicacion": "North America",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "hob-by-horse-gmbh/fullstack-shopify-developer-w-m-d",
+      "fuente": "himalayas",
+      "titulo": "Fullstack Shopify Developer (w/m/d)",
+      "empresa": "Hob by Horse GmbH",
+      "url": "https://himalayas.app/companies/hob-by-horse-gmbh/jobs/fullstack-shopify-developer-w-m-d?utm_source=api",
+      "publicadoEn": 1797829585000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "Full-Stack-Developer",
+        "Shopify-Developer",
+        "Front-End-Developer",
+        "Web-Developer"
+      ]
+    },
+    {
+      "idFuente": "atreides/ai-agentic-platform-engineer",
+      "fuente": "himalayas",
+      "titulo": "AI & Agentic Platform Engineer",
+      "empresa": "Atreides",
+      "url": "https://himalayas.app/companies/atreides/jobs/ai-agentic-platform-engineer?utm_source=api",
+      "publicadoEn": 1797829386000,
+      "salarioTexto": null,
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "AI-Platform-Engineer",
+        "Machine-Learning-Platform-Engineer",
+        "AI-Engineer",
+        "Agentic-AI-Engineer",
+        "Generative-AI-Engineer"
+      ]
+    },
+    {
+      "idFuente": "vodafone/vodafonethree-business-development-manager",
+      "fuente": "himalayas",
+      "titulo": "VodafoneThree - Business Development Manager",
+      "empresa": "Vodafone",
+      "url": "https://himalayas.app/companies/vodafone/jobs/vodafonethree-business-development-manager?utm_source=api",
+      "publicadoEn": 1797829339000,
+      "salarioTexto": null,
+      "ubicacion": "United Kingdom",
+      "etiquetas": [
+        "Business-Development-Manager",
+        "Account-Executive",
+        "Sales-Manager"
+      ]
+    },
+    {
+      "idFuente": "software-mind/bfs-senior-software-engineer-python-react",
+      "fuente": "himalayas",
+      "titulo": "[BFS] Senior Software Engineer (Python+React)",
+      "empresa": "Software Mind",
+      "url": "https://himalayas.app/companies/software-mind/jobs/bfs-senior-software-engineer-python-react?utm_source=api",
+      "publicadoEn": 1797829339000,
+      "salarioTexto": null,
+      "ubicacion": "Poland",
+      "etiquetas": [
+        "Software-Engineer",
+        "Backend-Engineer",
+        "Full-Stack-Engineer",
+        "Python-Developer"
+      ]
+    },
+    {
+      "idFuente": "care-continuity/vice-president-of-sales",
+      "fuente": "himalayas",
+      "titulo": "Vice President of Sales",
+      "empresa": "Care Continuity",
+      "url": "https://himalayas.app/companies/care-continuity/jobs/vice-president-of-sales?utm_source=api",
+      "publicadoEn": 1797829316000,
+      "salarioTexto": "USD 110,000 - 160,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Vice-President-Of-Sales",
+        "Sales-Director",
+        "Healthcare-Sales-Executive",
+        "Enterprise-Sales-Executive"
+      ]
+    },
+    {
+      "idFuente": "sutherland/customer-care-representative-8839380849",
+      "fuente": "himalayas",
+      "titulo": "Customer Care Representative",
+      "empresa": "Sutherland",
+      "url": "https://himalayas.app/companies/sutherland/jobs/customer-care-representative-8839380849?utm_source=api",
+      "publicadoEn": 1797829242000,
+      "salarioTexto": null,
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "Customer-Service",
+        "Call-Center-Representative",
+        "Customer-Support-Specialist"
+      ]
+    },
+    {
+      "idFuente": "akamai-technologies/senior-product-architect-cloud-networking-remote",
+      "fuente": "himalayas",
+      "titulo": "Senior Product Architect (Cloud Networking) - Remote",
+      "empresa": "Akamai Technologies",
+      "url": "https://himalayas.app/companies/akamai-technologies/jobs/senior-product-architect-cloud-networking-remote?utm_source=api",
+      "publicadoEn": 1797829133000,
+      "salarioTexto": null,
+      "ubicacion": "Poland",
+      "etiquetas": [
+        "Product-Architect",
+        "Cloud-Architect",
+        "Network-Architect",
+        "Solutions-Architect",
+        "Technical-Product-Architect"
+      ]
+    },
+    {
+      "idFuente": "ascendis-pharma/senior-manager-statistical-programming-job-id-2068r",
+      "fuente": "himalayas",
+      "titulo": "Senior Manager, Statistical Programming - Job ID: 2068R",
+      "empresa": "Ascendis Pharma",
+      "url": "https://himalayas.app/companies/ascendis-pharma/jobs/senior-manager-statistical-programming-job-id-2068r?utm_source=api",
+      "publicadoEn": 1797829107000,
+      "salarioTexto": "USD 170,000 - 180,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Statistical-Programming-Manager",
+        "Manager-Statistical-Programming",
+        "Statistical-Programmer",
+        "Clinical-Programming-Manager",
+        "Biometrics-Manager"
+      ]
+    },
+    {
+      "idFuente": "mindrift/record-pov-videos-with-your-phone-4798989035",
+      "fuente": "himalayas",
+      "titulo": "Record POV Videos with Your Phone",
+      "empresa": "Mindrift",
+      "url": "https://himalayas.app/companies/mindrift/jobs/record-pov-videos-with-your-phone-4798989035?utm_source=api",
+      "publicadoEn": 1797829031000,
+      "salarioTexto": "USD 5 - 5",
+      "ubicacion": "Dominican Republic",
+      "etiquetas": [
+        "Video-Creator",
+        "AI-Training-Data-Contributor",
+        "Freelance-Content-Creator",
+        "Data-Annotator"
+      ]
+    },
+    {
+      "idFuente": "adfix/lead-media-buyer-meta-senior",
+      "fuente": "himalayas",
+      "titulo": "Lead Media Buyer, Meta (Senior)",
+      "empresa": "Adfix",
+      "url": "https://himalayas.app/companies/adfix/jobs/lead-media-buyer-meta-senior?utm_source=api",
+      "publicadoEn": 1797829010000,
+      "salarioTexto": null,
+      "ubicacion": "Romania",
+      "etiquetas": [
+        "Media-Buyer",
+        "Performance-Marketing-Manager",
+        "Paid-Social-Media-Specialist"
+      ]
+    },
+    {
+      "idFuente": "maxaccelerate/eam-pre-sales-director-maximo-ifs-hexagon-6816557798",
+      "fuente": "himalayas",
+      "titulo": "EAM Pre-sales Director (Maximo, IFS, Hexagon)",
+      "empresa": "MaxAccelerate",
+      "url": "https://himalayas.app/companies/maxaccelerate/jobs/eam-pre-sales-director-maximo-ifs-hexagon-6816557798?utm_source=api",
+      "publicadoEn": 1797828983000,
+      "salarioTexto": null,
+      "ubicacion": "United Arab Emirates",
+      "etiquetas": [
+        "Pre-Sales-Director",
+        "Solutions-Director",
+        "Bid-Director",
+        "Enterprise-Software-Pre-Sales-Consultant",
+        "EAM-Solutions-Consultant"
+      ]
+    },
+    {
+      "idFuente": "justice-in-motion/legal-director",
+      "fuente": "himalayas",
+      "titulo": "Legal Director",
+      "empresa": "Justice in Motion",
+      "url": "https://himalayas.app/companies/justice-in-motion/jobs/legal-director?utm_source=api",
+      "publicadoEn": 1797828856000,
+      "salarioTexto": "USD 128,000 - 155,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Legal-Director",
+        "Managing-Attorney",
+        "Immigration-Director",
+        "Human-Rights-Legal-Director"
+      ]
+    },
+    {
+      "idFuente": "cisco/event-marketing-program-lead",
+      "fuente": "himalayas",
+      "titulo": "Event Marketing Program Lead",
+      "empresa": "Cisco",
+      "url": "https://himalayas.app/companies/cisco/jobs/event-marketing-program-lead?utm_source=api",
+      "publicadoEn": 1797828789000,
+      "salarioTexto": "USD 145,200 - 184,100",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Event-Marketing-Program-Lead",
+        "Event-Marketing-Manager",
+        "Event-Program-Manager",
+        "Tradeshow-Marketing-Manager",
+        "Field-Marketing-Manager"
+      ]
+    },
+    {
+      "idFuente": "palmetto-gba/auditor-ii-medicare-cost-reporting",
+      "fuente": "himalayas",
+      "titulo": "Auditor II (Medicare Cost Reporting)",
+      "empresa": "Palmetto GBA",
+      "url": "https://himalayas.app/companies/palmetto-gba/jobs/auditor-ii-medicare-cost-reporting?utm_source=api",
+      "publicadoEn": 1797828557000,
+      "salarioTexto": "USD 49,447 - 94,737",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Internal-Auditor",
+        "Compliance-Auditor",
+        "Financial-Auditor",
+        "Medicare-Cost-Report-Auditor"
+      ]
+    },
+    {
+      "idFuente": "prognos/director-business-development-life-sciences-data-ai",
+      "fuente": "himalayas",
+      "titulo": "Director, Business Development – Life Sciences (Data & AI)",
+      "empresa": "Prognos",
+      "url": "https://himalayas.app/companies/prognos/jobs/director-business-development-life-sciences-data-ai?utm_source=api",
+      "publicadoEn": 1797828541000,
+      "salarioTexto": "USD 150,000 - 180,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Director-of-Business-Development",
+        "Business-Development-Director",
+        "Sales-Director",
+        "Enterprise-Sales-Director"
+      ]
+    },
+    {
+      "idFuente": "source-ai/seo-lead-7030235631",
+      "fuente": "himalayas",
+      "titulo": "SEO Lead",
+      "empresa": "Source",
+      "url": "https://himalayas.app/companies/source-ai/jobs/seo-lead-7030235631?utm_source=api",
+      "publicadoEn": 1797828519000,
+      "salarioTexto": "USD 21,000 - 25,000",
+      "ubicacion": "Poland",
+      "etiquetas": [
+        "SEO-Lead",
+        "SEO-Specialist",
+        "SEO-Manager"
+      ]
+    },
+    {
+      "idFuente": "masterbrand/sr-manager-marketing",
+      "fuente": "himalayas",
+      "titulo": "Sr. Manager, Marketing",
+      "empresa": "MasterBrand",
+      "url": "https://himalayas.app/companies/masterbrand/jobs/sr-manager-marketing?utm_source=api",
+      "publicadoEn": 1797828462000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Marketing-Manager",
+        "Channel-Marketing-Manager",
+        "Trade-Marketing-Manager",
+        "Brand-Marketing-Manager"
+      ]
+    },
+    {
+      "idFuente": "exclusively-remote/audit-associate",
+      "fuente": "himalayas",
+      "titulo": "Audit Associate",
+      "empresa": "Exclusively Remote",
+      "url": "https://himalayas.app/companies/exclusively-remote/jobs/audit-associate?utm_source=api",
+      "publicadoEn": 1797828372000,
+      "salarioTexto": null,
+      "ubicacion": "South Africa",
+      "etiquetas": [
+        "Audit-Associate",
+        "Auditor",
+        "External-Auditor",
+        "Assurance-Associate"
+      ]
+    },
+    {
+      "idFuente": "miratech/director-miracloud-service-delivery",
+      "fuente": "himalayas",
+      "titulo": "Director, Miracloud Service Delivery",
+      "empresa": "Miratech",
+      "url": "https://himalayas.app/companies/miratech/jobs/director-miracloud-service-delivery?utm_source=api",
+      "publicadoEn": 1797828267000,
+      "salarioTexto": null,
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "Service-Delivery-Director",
+        "Implementation-Program-Director",
+        "Program-Delivery-Director",
+        "IT-Services-Director"
+      ]
+    },
+    {
+      "idFuente": "156020",
+      "fuente": "jobicy",
+      "titulo": "Head of Sales",
+      "empresa": "RevenueCat",
+      "url": "https://jobicy.com/jobs/156020-head-of-sales-2",
+      "publicadoEn": 1797815271000,
+      "salarioTexto": "USD 363,000",
+      "ubicacion": "EMEA, LATAM, Canada, USA",
+      "etiquetas": [
+        "Sales",
+        "Director"
+      ]
+    },
+    {
+      "idFuente": "151032",
+      "fuente": "jobicy",
+      "titulo": "Account Director",
+      "empresa": "Superside",
+      "url": "https://jobicy.com/jobs/151032-account-director",
+      "publicadoEn": 1797815266000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere",
+      "etiquetas": [
+        "Customer Support & Success",
+        "Director"
+      ]
+    },
+    {
+      "idFuente": "155959",
+      "fuente": "jobicy",
+      "titulo": "Engineering Manager, Compose",
+      "empresa": "Mural",
+      "url": "https://jobicy.com/jobs/155959-engineering-manager-compose",
+      "publicadoEn": 1797815238000,
+      "salarioTexto": "USD 176,645 - 252,350",
+      "ubicacion": "Spain, UK, USA",
+      "etiquetas": [
+        "Software Engineering",
+        "Senior"
+      ]
+    },
+    {
+      "idFuente": "153612",
+      "fuente": "jobicy",
+      "titulo": "Conceptual Copywriter",
+      "empresa": "Superside",
+      "url": "https://jobicy.com/jobs/153612-conceptual-copywriter",
+      "publicadoEn": 1797815236000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere",
+      "etiquetas": [
+        "Content & Editorial",
+        "Senior"
+      ]
+    },
     {
       "idFuente": "2091171",
       "fuente": "remotive",
@@ -5247,557 +5764,6 @@
         "IT-Operations-Manager",
         "AI-Governance-Manager"
       ]
-    },
-    {
-      "idFuente": "humanit-digital-consulting/pmo-lead-digital-transformation-portugal-full-remote",
-      "fuente": "himalayas",
-      "titulo": "PMO Lead – Digital Transformation | Portugal Full Remote",
-      "empresa": "HumanIT Digital Consulting",
-      "url": "https://himalayas.app/companies/humanit-digital-consulting/jobs/pmo-lead-digital-transformation-portugal-full-remote?utm_source=api",
-      "publicadoEn": 1797800084000,
-      "salarioTexto": "USD 2,100 - 2,550",
-      "ubicacion": "Portugal",
-      "etiquetas": [
-        "PMO-Lead",
-        "Digital-Transformation-Program-Manager",
-        "IT-Program-Manager",
-        "Project-Management-Office-Manager"
-      ]
-    },
-    {
-      "idFuente": "herodevs-inc/emea-commercial-account-executive-spain",
-      "fuente": "himalayas",
-      "titulo": "EMEA Commercial Account Executive - Spain",
-      "empresa": "HeroDevs, Inc.",
-      "url": "https://himalayas.app/companies/herodevs-inc/jobs/emea-commercial-account-executive-spain?utm_source=api",
-      "publicadoEn": 1797800064000,
-      "salarioTexto": null,
-      "ubicacion": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-      "etiquetas": [
-        "Commercial-Account-Executive",
-        "Account-Executive",
-        "Sales"
-      ]
-    },
-    {
-      "idFuente": "ehvert-engineering-inc/plumbing-design-engineer-serbia",
-      "fuente": "himalayas",
-      "titulo": "Plumbing Design Engineer (Serbia)",
-      "empresa": "Ehvert Engineering Inc.",
-      "url": "https://himalayas.app/companies/ehvert-engineering-inc/jobs/plumbing-design-engineer-serbia?utm_source=api",
-      "publicadoEn": 1797800042000,
-      "salarioTexto": null,
-      "ubicacion": "Serbia",
-      "etiquetas": [
-        "Plumbing-Design-Engineering",
-        "Plumbing-Engineer",
-        "Mechanical-Engineer",
-        "BIM-Engineer",
-        "Design-Engineer"
-      ]
-    },
-    {
-      "idFuente": "payit/associate-cloud-engineer",
-      "fuente": "himalayas",
-      "titulo": "Associate Cloud Engineer",
-      "empresa": "PayIt",
-      "url": "https://himalayas.app/companies/payit/jobs/associate-cloud-engineer?utm_source=api",
-      "publicadoEn": 1797800042000,
-      "salarioTexto": "USD 60,000 - 80,000",
-      "ubicacion": "Canada, United States",
-      "etiquetas": [
-        "Cloud-Engineer",
-        "Platform-Engineer",
-        "DevOps-Engineer",
-        "Infrastructure-Engineer",
-        "Site-Reliability-Engineer"
-      ]
-    },
-    {
-      "idFuente": "upfluence/enterprise-account-executive",
-      "fuente": "himalayas",
-      "titulo": "Enterprise Account Executive",
-      "empresa": "Upfluence",
-      "url": "https://himalayas.app/companies/upfluence/jobs/enterprise-account-executive?utm_source=api",
-      "publicadoEn": 1797800001000,
-      "salarioTexto": "USD 45,000 - 45,000",
-      "ubicacion": "Spain",
-      "etiquetas": [
-        "Enterprise-Account-Executive",
-        "Account-Executive",
-        "Sales-Executive"
-      ]
-    },
-    {
-      "idFuente": "170195",
-      "fuente": "jobicy",
-      "titulo": "Senior Engineering Manager",
-      "empresa": "FirstPrinciples",
-      "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
-      "publicadoEn": 1797778790000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "Software Engineering",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "170160",
-      "fuente": "jobicy",
-      "titulo": "Full-Stack Engineer - Creative Agents",
-      "empresa": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/170160-full-stack-engineer-creative-agents-2",
-      "publicadoEn": 1797758338000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "170151",
-      "fuente": "jobicy",
-      "titulo": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-      "empresa": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
-      "publicadoEn": 1797758248000,
-      "salarioTexto": null,
-      "ubicacion": "Europe, USA",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "170131",
-      "fuente": "jobicy",
-      "titulo": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-      "empresa": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
-      "publicadoEn": 1797758082000,
-      "salarioTexto": null,
-      "ubicacion": "Europe, USA",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "1139293",
-      "fuente": "remoteok",
-      "titulo": "Global Business Process Outsourcing (BPO) Program Manager",
-      "empresa": "Zoom",
-      "url": "https://remoteOK.com/remote-jobs/remote-global-business-process-outsourcing-bpo-program-manager-zoom-1139293",
-      "publicadoEn": 1797694807000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "programming"
-      ]
-    },
-    {
-      "idFuente": "1139291",
-      "fuente": "remoteok",
-      "titulo": "Senior Retail and CPG Account Manager",
-      "empresa": "NVIDIA",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
-      "publicadoEn": 1797692408000,
-      "salarioTexto": null,
-      "ubicacion": "UK Only",
-      "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1139288",
-      "fuente": "remoteok",
-      "titulo": "Senior Manager, Global Trade Compliance Advanced Technologies",
-      "empresa": "NVIDIA",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-global-trade-compliance-advanced-technologies-nvidia-1139288",
-      "publicadoEn": 1797688810000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "product"
-      ]
-    },
-    {
-      "idFuente": "1139285",
-      "fuente": "remoteok",
-      "titulo": "RVP of Enterprise Sales",
-      "empresa": "SailPoint",
-      "url": "https://remoteOK.com/remote-jobs/remote-rvp-of-enterprise-sales-sailpoint-1139285",
-      "publicadoEn": 1797685207000,
-      "salarioTexto": null,
-      "ubicacion": "Canada Only",
-      "etiquetas": [
-        "product"
-      ]
-    },
-    {
-      "idFuente": "1139284",
-      "fuente": "remoteok",
-      "titulo": "Pre-Sales Legal Engineer - GLLF",
-      "empresa": "Thomson Reuters",
-      "url": "https://remoteOK.com/remote-jobs/remote-pre-sales-legal-engineer-gllf-thomson-reuters-1139284",
-      "publicadoEn": 1797684007000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "product"
-      ]
-    },
-    {
-      "idFuente": "1139283",
-      "fuente": "remoteok",
-      "titulo": "People & Organisation Development (POD)  Lead",
-      "empresa": "Unisys",
-      "url": "https://remoteOK.com/remote-jobs/remote-people-organisation-development-pod-lead-unisys-1139283",
-      "publicadoEn": 1797682808000,
-      "salarioTexto": null,
-      "ubicacion": "UK Only",
-      "etiquetas": [
-        "product"
-      ]
-    },
-    {
-      "idFuente": "garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Motion Designer",
-      "empresa": "garden3d",
-      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "publicadoEn": 1797783838000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere in the World",
-      "etiquetas": [
-        "Design"
-      ]
-    },
-    {
-      "idFuente": "general-dynamics-information-technology/azure-cloud-developer-principal",
-      "fuente": "himalayas",
-      "titulo": "Azure Cloud Developer Principal",
-      "empresa": "General Dynamics Information Technology",
-      "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/azure-cloud-developer-principal?utm_source=api",
-      "publicadoEn": 1797779029000,
-      "salarioTexto": "USD 127,500 - 172,500",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Cloud-Developer",
-        "Azure-Cloud-Development",
-        "Cloud-Engineer",
-        "DevOps-Engineer",
-        "Software-Engineer"
-      ]
-    },
-    {
-      "idFuente": "xsolis-inc/client-relationship-executive",
-      "fuente": "himalayas",
-      "titulo": "Client Relationship Executive",
-      "empresa": "XSOLIS, Inc.",
-      "url": "https://himalayas.app/companies/xsolis-inc/jobs/client-relationship-executive?utm_source=api",
-      "publicadoEn": 1797779005000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Account-Executive",
-        "Client-Relationship-Executive",
-        "Client-Relationship-Manager",
-        "Account-Manager",
-        "Healthcare-Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "productive-playhouse/irish-gaeilge-language-project-contributor",
-      "fuente": "himalayas",
-      "titulo": "Irish (Gaeilge) Language Project Contributor",
-      "empresa": "Productive Playhouse",
-      "url": "https://himalayas.app/companies/productive-playhouse/jobs/irish-gaeilge-language-project-contributor?utm_source=api",
-      "publicadoEn": 1797778961000,
-      "salarioTexto": null,
-      "ubicacion": "Ireland",
-      "etiquetas": [
-        "Translator",
-        "Transcriber",
-        "Linguist",
-        "Language-Specialist",
-        "Language-Project-Contributor"
-      ]
-    },
-    {
-      "idFuente": "productive-playhouse/bilingual-project-contributor-azerbaijani-english",
-      "fuente": "himalayas",
-      "titulo": "Bilingual Project Contributor (Azerbaijani / English)",
-      "empresa": "Productive Playhouse",
-      "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-azerbaijani-english?utm_source=api",
-      "publicadoEn": 1797778912000,
-      "salarioTexto": null,
-      "ubicacion": "Azerbaijan",
-      "etiquetas": [
-        "Translator",
-        "Localization-Specialist",
-        "Linguist",
-        "Language-Specialist",
-        "Transcriptionist"
-      ]
-    },
-    {
-      "idFuente": "micro1/cleared-recruiter",
-      "fuente": "himalayas",
-      "titulo": "Cleared Recruiter",
-      "empresa": "micro1",
-      "url": "https://himalayas.app/companies/micro1/jobs/cleared-recruiter?utm_source=api",
-      "publicadoEn": 1797778803000,
-      "salarioTexto": "USD 35 - 65",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Cleared-Recruiting",
-        "Security-Cleared-Recruiting",
-        "Recruiter",
-        "Defense-Recruiter",
-        "Security-Recruiter",
-        "Security-Clearance-Staffing",
-        "Federal-Recruiter",
-        "Government-Contracting-Recruiter",
-        "Technical-Recruiter",
-        "Recruitment-Specialist"
-      ]
-    },
-    {
-      "idFuente": "fisher-agencies-american-income/remote-entry-level-benefits-specialist-7898954470",
-      "fuente": "himalayas",
-      "titulo": "REMOTE Entry Level Benefits Specialist",
-      "empresa": "Fisher Agencies American Income",
-      "url": "https://himalayas.app/companies/fisher-agencies-american-income/jobs/remote-entry-level-benefits-specialist-7898954470?utm_source=api",
-      "publicadoEn": 1797778795000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Benefits-Specialist",
-        "Insurance-Sales-Agent",
-        "Benefits-Coordinator",
-        "Insurance-Agent",
-        "Enrollment-Specialist"
-      ]
-    },
-    {
-      "idFuente": "productive-playhouse/burmese-language-project-contributor",
-      "fuente": "himalayas",
-      "titulo": "Burmese Language Project Contributor",
-      "empresa": "Productive Playhouse",
-      "url": "https://himalayas.app/companies/productive-playhouse/jobs/burmese-language-project-contributor?utm_source=api",
-      "publicadoEn": 1797778693000,
-      "salarioTexto": null,
-      "ubicacion": "Myanmar",
-      "etiquetas": [
-        "Translator",
-        "Transcriptionist",
-        "Language-Specialist",
-        "Linguist"
-      ]
-    },
-    {
-      "idFuente": "iren/director-of-network-security",
-      "fuente": "himalayas",
-      "titulo": "Director of Network Security",
-      "empresa": "IREN",
-      "url": "https://himalayas.app/companies/iren/jobs/director-of-network-security?utm_source=api",
-      "publicadoEn": 1797778693000,
-      "salarioTexto": null,
-      "ubicacion": "Australia",
-      "etiquetas": [
-        "Director-Of-Network-Security",
-        "Network-Security-Director",
-        "Security-Engineering-Director",
-        "Network-Security-Engineer",
-        "Network-Engineer"
-      ]
-    },
-    {
-      "idFuente": "algolia/vp-performance-marketing",
-      "fuente": "himalayas",
-      "titulo": "VP, Performance Marketing",
-      "empresa": "Algolia",
-      "url": "https://himalayas.app/companies/algolia/jobs/vp-performance-marketing?utm_source=api",
-      "publicadoEn": 1797778615000,
-      "salarioTexto": "USD 224,000 - 276,800",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "VP-Of-Performance-Marketing",
-        "Performance-Marketing-Director",
-        "Growth-Marketing-Director",
-        "Demand-Generation-Director",
-        "Marketing-Operations-Director"
-      ]
-    },
-    {
-      "idFuente": "dragonfli-group/senior-identity-and-cloud-security-engineer",
-      "fuente": "himalayas",
-      "titulo": "Senior Identity and Cloud Security Engineer",
-      "empresa": "Dragonfli Group",
-      "url": "https://himalayas.app/companies/dragonfli-group/jobs/senior-identity-and-cloud-security-engineer?utm_source=api",
-      "publicadoEn": 1797778597000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Identity-Security-Engineer",
-        "Cloud-Security-Engineer",
-        "Cybersecurity-Engineer",
-        "IAM-Engineer",
-        "Security-Consultant"
-      ]
-    },
-    {
-      "idFuente": "biogen/intern-real-world-data-analytics",
-      "fuente": "himalayas",
-      "titulo": "Intern, Real World Data Analytics",
-      "empresa": "Biogen",
-      "url": "https://himalayas.app/companies/biogen/jobs/intern-real-world-data-analytics?utm_source=api",
-      "publicadoEn": 1797778533000,
-      "salarioTexto": "USD 23 - 33",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Data-Analytics-Intern",
-        "Real-World-Data-Analytics-Intern",
-        "Data-Science",
-        "Health-Data-Analyst",
-        "Biostatistics"
-      ]
-    },
-    {
-      "idFuente": "productive-playhouse/bilingual-project-contributor-umbundu-english",
-      "fuente": "himalayas",
-      "titulo": "Bilingual Project Contributor (Umbundu / English)",
-      "empresa": "Productive Playhouse",
-      "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-umbundu-english?utm_source=api",
-      "publicadoEn": 1797778533000,
-      "salarioTexto": null,
-      "ubicacion": "Angola",
-      "etiquetas": [
-        "Translator",
-        "Localization-Specialist",
-        "Linguist",
-        "Transcriptionist",
-        "Language-Specialist"
-      ]
-    },
-    {
-      "idFuente": "staffvirtual/business-analyst-ii-project-based",
-      "fuente": "himalayas",
-      "titulo": "Business Analyst II (Project-based)",
-      "empresa": "STAFFVIRTUAL",
-      "url": "https://himalayas.app/companies/staffvirtual/jobs/business-analyst-ii-project-based?utm_source=api",
-      "publicadoEn": 1797778514000,
-      "salarioTexto": null,
-      "ubicacion": "Philippines",
-      "etiquetas": [
-        "Business-Analyst",
-        "Technical-Business-Analyst",
-        "Systems-Analyst",
-        "Software-Business-Analyst"
-      ]
-    },
-    {
-      "idFuente": "prointegrate/english-literature-education-specialist",
-      "fuente": "himalayas",
-      "titulo": "English & Literature Education Specialist",
-      "empresa": "Prointegrate",
-      "url": "https://himalayas.app/companies/prointegrate/jobs/english-literature-education-specialist?utm_source=api",
-      "publicadoEn": 1797778478000,
-      "salarioTexto": "USD 80 - 130",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Education-and-English-Instruction-Specialist",
-        "English-Teacher",
-        "Literature-Teacher",
-        "Writing-Instructor",
-        "Curriculum-Developer"
-      ]
-    },
-    {
-      "idFuente": "climate-first-bank/loan-officer-assistant",
-      "fuente": "himalayas",
-      "titulo": "Loan Officer Assistant",
-      "empresa": "Climate First Bank",
-      "url": "https://himalayas.app/companies/climate-first-bank/jobs/loan-officer-assistant?utm_source=api",
-      "publicadoEn": 1797778477000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Residential-Lending-Assistant",
-        "Loan-Assistant",
-        "Mortgage-Loan-Assistant",
-        "Loan-Processing-Assistant",
-        "Loan-Officer-Assistant"
-      ]
-    },
-    {
-      "idFuente": "choate-agency/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863",
-      "fuente": "himalayas",
-      "titulo": "Part-Time Sales Executive — Remote | Warm Leads| Weekly Pay | U.S. Only",
-      "empresa": "Choate Agency",
-      "url": "https://himalayas.app/companies/choate-agency/jobs/part-time-sales-executive-remote-warm-leads-weekly-pay-u-s-only-6344083863?utm_source=api",
-      "publicadoEn": 1797778448000,
-      "salarioTexto": "USD 75,000 - 225,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Sales-Executive",
-        "Sales",
-        "Insurance-Sales-Agent",
-        "Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "civicplus/partner-manager",
-      "fuente": "himalayas",
-      "titulo": "Partner Manager",
-      "empresa": "CivicPlus",
-      "url": "https://himalayas.app/companies/civicplus/jobs/partner-manager?utm_source=api",
-      "publicadoEn": 1797778421000,
-      "salarioTexto": "USD 119,100 - 181,100",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Partner-Manager",
-        "Channel-Manager",
-        "Partnerships-Manager",
-        "Alliances-Manager",
-        "Business-Development-Manager"
-      ]
-    },
-    {
-      "idFuente": "paralucent/senior-qa-automation-engineer-rpa-application-testing-pl9149",
-      "fuente": "himalayas",
-      "titulo": "Senior QA Automation Engineer – RPA & Application Testing (PL9149)",
-      "empresa": "Paralucent",
-      "url": "https://himalayas.app/companies/paralucent/jobs/senior-qa-automation-engineer-rpa-application-testing-pl9149?utm_source=api",
-      "publicadoEn": 1797778374000,
-      "salarioTexto": null,
-      "ubicacion": "India",
-      "etiquetas": [
-        "QA-Automation-Engineer",
-        "Automation-Testing",
-        "RPA-Test-Engineer",
-        "Software-Quality-Assurance-Engineer",
-        "RPA-Automation-Engineer"
-      ]
-    },
-    {
-      "idFuente": "emporix/account-executive-f-m-x",
-      "fuente": "himalayas",
-      "titulo": "Account Executive (f/m/x)",
-      "empresa": "Emporix",
-      "url": "https://himalayas.app/companies/emporix/jobs/account-executive-f-m-x?utm_source=api",
-      "publicadoEn": 1797778336000,
-      "salarioTexto": null,
-      "ubicacion": "Germany",
-      "etiquetas": [
-        "Account-Executive",
-        "Sales-Executive",
-        "Saas-Account-Executive",
-        "Commercial-Sales-Representative"
-      ]
     }
   ],
   "idsGuardadosEnGestor": [
@@ -5837,13 +5803,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 20006,
-      "remotive": 2777,
-      "weworkremotely": 19103,
-      "himalayas": 4040,
-      "jobicy": 9650
+      "remoteok": 20105,
+      "remotive": 2791,
+      "weworkremotely": 19203,
+      "himalayas": 4060,
+      "jobicy": 9700
     },
-    "duplicadosDescartados": 46188,
-    "ultimaEjecucion": "2026-12-20T21:34:29.937Z"
+    "duplicadosDescartados": 46436,
+    "ultimaEjecucion": "2026-12-21T05:36:42.254Z"
   }
 }
