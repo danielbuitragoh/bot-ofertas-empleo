@@ -1,28 +1,5 @@
 {
   "hashesNotificados": [
-    "kruger nearshore llc rekluti::desarrollador full stack",
-    "harbor::consultant implementation engineer",
-    "engine::marketing operations specialist",
-    "highlevel::lead product designer",
-    "freedompay::strategic account executive lodging",
-    "pivotal health::senior software engineer case execution",
-    "fin::senior manager solutions engineering",
-    "tines::enterprise account executive tola",
-    "launchdarkly::mid market account executive",
-    "dropbox::apj communications lead",
-    "fin::senior forward deployed data scientist",
-    "tebra::senior sales training and enablement manager",
-    "tines::customer success manager ii emea",
-    "launchdarkly::enterprise acquisition account executive",
-    "cribl::facility security officer",
-    "sumo logic::presales solutions engineer",
-    "tebra::senior product manager",
-    "beyondtrust::inside solutions engineer",
-    "cribl::director of security research cribl detect",
-    "sumo logic::account executive iii",
-    "storyblok::technical support engineer ii costa rica colombia mexico",
-    "fivetran::manager security engineer operations",
-    "beyondtrust::front end engineer ux ui",
     "squarespace::senior security engineer",
     "samsara::account executive mid market southeast",
     "postscript::senior fullstack engineer customer context",
@@ -4999,9 +4976,485 @@
     "sinch::revenue operations manager iii",
     "lonza::sr manager process engineering",
     "huntress::community field strategist ireland",
-    "nivoda::junior financial controller"
+    "nivoda::junior financial controller",
+    "the door talent::tecnico a de seleccion regimen autonomo 100 remoto",
+    "aptive::servicenow technical project manager",
+    "topdog law llc::accountant",
+    "highscale::audiovisual producer",
+    "spyrosoft ltd::functional analyst financial markets fx",
+    "spyrosoft ltd::appian process transformation m e domain",
+    "spyrosoft ltd::ai consultant senior ro",
+    "fortive::technical project program management finops",
+    "kldiscovery::data privacy manager",
+    "california fair plan association::claims examiner ii",
+    "tamatem::freelance marketing artists video ad producers motion graphics designers vi",
+    "rti international::senior program manager medical product development",
+    "kalkomey enterprises::customer experience agent tier 1",
+    "texas public policy foundation::director of national development",
+    "aerospike::senior account manager digital natives high growth enterprise uk emea",
+    "trader interactive::salesforce administrator",
+    "consulting1x1 gmbh::data architect datenarchitekt",
+    "gateway ventures inc::senior engineer 5541",
+    "american income life insurance company::client support specialist work from home",
+    "ecpi university::online psychology adjunct faculty",
+    "nebius::senior hypervisor engineer",
+    "cresta::strategic account executive iberia",
+    "cresta::emea marketing manager"
   ],
   "ultimasOfertas": [
+    {
+      "idFuente": "the-door-talent/tecnico-a-de-seleccion-regimen-autonomo-100-remoto",
+      "fuente": "himalayas",
+      "titulo": "Técnico/a de Selección (régimen autónomo) – 100% Remoto",
+      "empresa": "The Door Talent",
+      "url": "https://himalayas.app/companies/the-door-talent/jobs/tecnico-a-de-seleccion-regimen-autonomo-100-remoto?utm_source=api",
+      "publicadoEn": 1798402256000,
+      "salarioTexto": "USD 2,000 - 6,000",
+      "ubicacion": "Spain",
+      "etiquetas": [
+        "Recruiter",
+        "Talent-Acquisition-Specialist",
+        "Headhunter",
+        "Recruitment-Consultant",
+        "Business-Development-Specialist"
+      ]
+    },
+    {
+      "idFuente": "aptive/servicenow-technical-project-manager",
+      "fuente": "himalayas",
+      "titulo": "ServiceNow Technical Project Manager",
+      "empresa": "Aptive",
+      "url": "https://himalayas.app/companies/aptive/jobs/servicenow-technical-project-manager?utm_source=api",
+      "publicadoEn": 1798399884000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Technical-Project-Manager",
+        "ServiceNow-Project-Manager",
+        "Project-Manager",
+        "Technical-Program-Manager",
+        "Business-Analyst"
+      ]
+    },
+    {
+      "idFuente": "topdog-law-llc/accountant",
+      "fuente": "himalayas",
+      "titulo": "Accountant",
+      "empresa": "TopDog Law LLC",
+      "url": "https://himalayas.app/companies/topdog-law-llc/jobs/accountant?utm_source=api",
+      "publicadoEn": 1798399884000,
+      "salarioTexto": "USD 90,000 - 110,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Accountant",
+        "Financial-Accountant",
+        "Trust-Accountant",
+        "Accounting",
+        "Tax-Accountant",
+        "CPA-Accountant",
+        "Audit-Accountant",
+        "Corporate-Accountant",
+        "Public-Accountant",
+        "Finance"
+      ]
+    },
+    {
+      "idFuente": "highscale/audiovisual-producer-6742003923",
+      "fuente": "himalayas",
+      "titulo": "Audiovisual Producer",
+      "empresa": "HIGHSCALE",
+      "url": "https://himalayas.app/companies/highscale/jobs/audiovisual-producer-6742003923?utm_source=api",
+      "publicadoEn": 1798399884000,
+      "salarioTexto": null,
+      "ubicacion": "Argentina",
+      "etiquetas": [
+        "Audiovisual-production",
+        "Video-Editor",
+        "Post-Production-Producer",
+        "Motion-Graphics-Designer",
+        "Sound-Designer",
+        "Video-Producer",
+        "Multimedia-Producer",
+        "Audio-Video-Production",
+        "Multimedia-Producing",
+        "Creative-Video-Producer",
+        "Visual-production",
+        "Visual-Media-Production"
+      ]
+    },
+    {
+      "idFuente": "spyrosoft-ltd/functional-analyst-financial-markets-fx",
+      "fuente": "himalayas",
+      "titulo": "Functional Analyst - Financial Markets FX",
+      "empresa": "Spyrosoft Ltd",
+      "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/functional-analyst-financial-markets-fx?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "Poland",
+      "etiquetas": [
+        "Functional-Analyst",
+        "Business-Analyst",
+        "Financial-Market-Analyst",
+        "FX-Analyst",
+        "Systems-Analyst",
+        "Financial-Systems-Functional-Analyst",
+        "Functional-Business-Analyst",
+        "Functional-Application-Analyst",
+        "IT-Functional-Analyst"
+      ]
+    },
+    {
+      "idFuente": "spyrosoft-ltd/appian-process-transformation-m-e-domain",
+      "fuente": "himalayas",
+      "titulo": "Appian Process Transformation (M&E Domain)",
+      "empresa": "Spyrosoft Ltd",
+      "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/appian-process-transformation-m-e-domain?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "Poland",
+      "etiquetas": [
+        "Process-Transformation-Consultant",
+        "Business-Process-Analyst",
+        "BPM-Consultant",
+        "Appian-Consultant",
+        "Consultant",
+        "Appian-Development",
+        "Appian",
+        "Appian-Developer",
+        "Appian-Architect",
+        "Appian-Architecture"
+      ]
+    },
+    {
+      "idFuente": "spyrosoft-ltd/ai-consultant-senior-ro",
+      "fuente": "himalayas",
+      "titulo": "AI Consultant (Senior) - RO",
+      "empresa": "Spyrosoft Ltd",
+      "url": "https://himalayas.app/companies/spyrosoft-ltd/jobs/ai-consultant-senior-ro?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "Romania",
+      "etiquetas": [
+        "AI-Consultant",
+        "AI-ML-Consulting",
+        "Data-Consultant",
+        "Technology-Consultant",
+        "AI-Engineer-Senior-Consultant",
+        "Senior-Data-And-AI-Consultant",
+        "Data-and-AI-Senior-Consultant",
+        "Senior-AI-ML-Professional",
+        "AI-Technical-Consultant",
+        "AI-Specialist",
+        "AI-Architect"
+      ]
+    },
+    {
+      "idFuente": "fortive/technical-project-program-management-finops",
+      "fuente": "himalayas",
+      "titulo": "Technical Project/Program Management- Finops",
+      "empresa": "Fortive",
+      "url": "https://himalayas.app/companies/fortive/jobs/technical-project-program-management-finops?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "India",
+      "etiquetas": [
+        "FinOps-Analyst",
+        "Cloud-Cost-Analyst",
+        "Financial-Analyst",
+        "Cost-Control-Analyst",
+        "Technology-Procurement-Analyst",
+        "FinOps-Program-Management",
+        "Technical-Project-Program-Management",
+        "Technical-Program-Management",
+        "Cloud-FinOps-Program-Manager",
+        "Technical-Program-Manager",
+        "Technical-Project-Management"
+      ]
+    },
+    {
+      "idFuente": "kldiscovery/data-privacy-manager",
+      "fuente": "himalayas",
+      "titulo": "Data Privacy Manager",
+      "empresa": "KLDiscovery",
+      "url": "https://himalayas.app/companies/kldiscovery/jobs/data-privacy-manager?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "United Kingdom",
+      "etiquetas": [
+        "Data-Privacy-Manager",
+        "Privacy-Manager",
+        "Data-Protection-Officer",
+        "Privacy-Counsel",
+        "Compliance-Manager",
+        "Data-Protection-Manager",
+        "Privacy-Compliance-Manager",
+        "Privacy-Governance-Manager",
+        "Privacy-Operations-Manager"
+      ]
+    },
+    {
+      "idFuente": "california-fair-plan-association/claims-examiner-ii",
+      "fuente": "himalayas",
+      "titulo": "Claims Examiner II",
+      "empresa": "California FAIR Plan Association",
+      "url": "https://himalayas.app/companies/california-fair-plan-association/jobs/claims-examiner-ii?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": "USD 41.03 - 46.15",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Claims-Examiner",
+        "Insurance-Claims-Examiner",
+        "Property-Claims-Examiner",
+        "General-Liability-Claims-Examiner"
+      ]
+    },
+    {
+      "idFuente": "tamatem/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi",
+      "fuente": "himalayas",
+      "titulo": "Freelance Marketing Artists: Video Ad Producers, Motion Graphics Designers,,Vi",
+      "empresa": "Tamatem",
+      "url": "https://himalayas.app/companies/tamatem/jobs/freelance-marketing-artists-video-ad-producers-motion-graphics-designers-vi?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "Jordan",
+      "etiquetas": [
+        "Video-Ad-Designer",
+        "Motion-Graphics-Designer",
+        "Marketing-Artist",
+        "Video-Producer",
+        "Marketing-Video-Artist",
+        "Video-Marketing-Designer",
+        "Marketing-Motion-Designer",
+        "Freelance-Video-Producer",
+        "Video-Marketing-Artist"
+      ]
+    },
+    {
+      "idFuente": "rti-international/senior-program-manager-medical-product-development",
+      "fuente": "himalayas",
+      "titulo": "Senior Program Manager, Medical Product Development",
+      "empresa": "RTI International",
+      "url": "https://himalayas.app/companies/rti-international/jobs/senior-program-manager-medical-product-development?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": "USD 160,000 - 215,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Program-Manager",
+        "Medical-Product-Development-Program-Manager",
+        "Product-Program-Manager",
+        "Medical-Device-Development-Manager",
+        "Medical-Device-Project-Manager",
+        "Healthcare-Program-Manager",
+        "Product-Development-Manager"
+      ]
+    },
+    {
+      "idFuente": "kalkomey-enterprises/customer-experience-agent-tier-1-7134839588",
+      "fuente": "himalayas",
+      "titulo": "Customer Experience Agent — Tier 1",
+      "empresa": "Kalkomey Enterprises",
+      "url": "https://himalayas.app/companies/kalkomey-enterprises/jobs/customer-experience-agent-tier-1-7134839588?utm_source=api",
+      "publicadoEn": 1798399883000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Customer-Experience-Agent",
+        "Customer-Support-Agent",
+        "Customer-Service",
+        "Call-Center-Representative",
+        "Customer-Experience-Representative",
+        "Customer-Experience-Associate",
+        "Customer-Experience-Advisor",
+        "Customer-Care-Agent",
+        "Customer-Experience"
+      ]
+    },
+    {
+      "idFuente": "texas-public-policy-foundation/director-of-national-development",
+      "fuente": "himalayas",
+      "titulo": "Director of National Development",
+      "empresa": "Texas Public Policy Foundation",
+      "url": "https://himalayas.app/companies/texas-public-policy-foundation/jobs/director-of-national-development?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "National-Director",
+        "Fundraising-Director",
+        "Development-Director",
+        "Major-Gifts-Director",
+        "Director-Of-Development",
+        "Senior-Director-Development"
+      ]
+    },
+    {
+      "idFuente": "aerospike/senior-account-manager-digital-natives-high-growth-enterprise-uk-emea",
+      "fuente": "himalayas",
+      "titulo": "Senior Account Manager, Digital Natives & High-Growth Enterprise (UK & EMEA)",
+      "empresa": "Aerospike",
+      "url": "https://himalayas.app/companies/aerospike/jobs/senior-account-manager-digital-natives-high-growth-enterprise-uk-emea?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
+      "etiquetas": [
+        "Account-Manager",
+        "Enterprise-Account-Manager",
+        "Territory-Account-Manager",
+        "Sales-Account-Manager",
+        "Account-Manager-EMEA",
+        "Digital-Account-Manager"
+      ]
+    },
+    {
+      "idFuente": "trader-interactive/salesforce-administrator",
+      "fuente": "himalayas",
+      "titulo": "Salesforce Administrator",
+      "empresa": "Trader Interactive",
+      "url": "https://himalayas.app/companies/trader-interactive/jobs/salesforce-administrator?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Salesforce-Administrator",
+        "Salesforce-Platform-Administrator",
+        "CRM-Administrator",
+        "Salesforce-Administration",
+        "Salesforce-Support-Administrator",
+        "Salesforce-Certified-Administrator",
+        "Salesforce-Technical-Administrator",
+        "Salesforce-CRM-Administration"
+      ]
+    },
+    {
+      "idFuente": "consulting1x1-gmbh/data-architect-datenarchitekt",
+      "fuente": "himalayas",
+      "titulo": "Data Architect (Datenarchitekt)",
+      "empresa": "consulting1x1 GmbH",
+      "url": "https://himalayas.app/companies/consulting1x1-gmbh/jobs/data-architect-datenarchitekt?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "Data-Architect",
+        "Enterprise-Data-Architect",
+        "Data-Model-Architect",
+        "Data-Engineer",
+        "IT-Data-Architect",
+        "Data-Analytics-Architect",
+        "Cloud-Data-Architect",
+        "Data-Systems-Architect",
+        "Data-Infrastructure-Architect"
+      ]
+    },
+    {
+      "idFuente": "gateway-ventures-inc/senior-engineer-5541",
+      "fuente": "himalayas",
+      "titulo": "Senior Engineer (5541)",
+      "empresa": "Gateway Ventures, Inc.",
+      "url": "https://himalayas.app/companies/gateway-ventures-inc/jobs/senior-engineer-5541?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Quality-Assurance",
+        "Quality-Engineering",
+        "Logistics-Engineer",
+        "Engineering",
+        "Project-Engineer",
+        "Technical-Engineer",
+        "Quality-Engineer",
+        "Engineer",
+        "Staff-Engineer",
+        "Lead-Engineer",
+        "Lead-Engineering",
+        "Principal-Engineer"
+      ]
+    },
+    {
+      "idFuente": "american-income-life-insurance-company/client-support-specialist-work-from-home-1179000274",
+      "fuente": "himalayas",
+      "titulo": "Client Support Specialist (Work From Home)",
+      "empresa": "American Income Life Insurance Company",
+      "url": "https://himalayas.app/companies/american-income-life-insurance-company/jobs/client-support-specialist-work-from-home-1179000274?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Customer-Support-Specialist",
+        "Customer-Service",
+        "Member-Services",
+        "Client-Success",
+        "Client-Support-Representative",
+        "Client-Support-Associate",
+        "Client-Support-Agent",
+        "Customer-Support"
+      ]
+    },
+    {
+      "idFuente": "ecpi-university/online-psychology-adjunct-faculty",
+      "fuente": "himalayas",
+      "titulo": "Online Psychology Adjunct Faculty",
+      "empresa": "ECPI University",
+      "url": "https://himalayas.app/companies/ecpi-university/jobs/online-psychology-adjunct-faculty?utm_source=api",
+      "publicadoEn": 1798399882000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Adjunct-Faculty",
+        "Online-Teaching",
+        "Psychology-Education",
+        "Higher-Education",
+        "E-Learning",
+        "Adjunct-Psychology-Faculty",
+        "Online-Adjunct-Faculty",
+        "Online-Adjunct-Professor",
+        "Online-Psychology-Instructor",
+        "Online-Education-Faculty",
+        "Psychology-Faculty"
+      ]
+    },
+    {
+      "idFuente": "172172",
+      "fuente": "jobicy",
+      "titulo": "Senior Hypervisor Engineer",
+      "empresa": "Nebius",
+      "url": "https://jobicy.com/jobs/172172-senior-hypervisor-engineer-3",
+      "publicadoEn": 1798378649000,
+      "salarioTexto": null,
+      "ubicacion": "Europe",
+      "etiquetas": [
+        "Software Engineering",
+        "Senior"
+      ]
+    },
+    {
+      "idFuente": "172143",
+      "fuente": "jobicy",
+      "titulo": "Strategic Account Executive, Iberia",
+      "empresa": "Cresta",
+      "url": "https://jobicy.com/jobs/172143-strategic-account-executive-iberia-2",
+      "publicadoEn": 1798368169000,
+      "salarioTexto": "EUR 110,000 - 135,000",
+      "ubicacion": "Spain",
+      "etiquetas": [
+        "Sales",
+        "Director"
+      ]
+    },
+    {
+      "idFuente": "172142",
+      "fuente": "jobicy",
+      "titulo": "EMEA Marketing Manager",
+      "empresa": "Cresta",
+      "url": "https://jobicy.com/jobs/172142-emea-marketing-manager-2",
+      "publicadoEn": 1798368147000,
+      "salarioTexto": null,
+      "ubicacion": "Spain, UK",
+      "etiquetas": [
+        "Marketing & Sales",
+        "Director"
+      ]
+    },
     {
       "idFuente": "teamcivx-design-coordinator-temporary-seasonal-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "fuente": "weworkremotely",
@@ -5443,352 +5896,6 @@
       "etiquetas": [
         "devops"
       ]
-    },
-    {
-      "idFuente": "1139533",
-      "fuente": "remoteok",
-      "titulo": "Senior Marketing Orchestration Manager",
-      "empresa": "Ping Identity",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-marketing-orchestration-manager-ping-identity-1139533",
-      "publicadoEn": 1798245620000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "devops"
-      ]
-    },
-    {
-      "idFuente": "1139531",
-      "fuente": "remoteok",
-      "titulo": "Staff Machine Learning Scientist (R14406)",
-      "empresa": "Oportun",
-      "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
-      "publicadoEn": 1798243221000,
-      "salarioTexto": null,
-      "ubicacion": "Worldwide",
-      "etiquetas": [
-        "product"
-      ]
-    },
-    {
-      "idFuente": "partner-service-sac/solo-tramitador-de-portabilidad-concretar-la-venta-remoto-turno-tarde-full-y",
-      "fuente": "himalayas",
-      "titulo": "Solo Tramitador de portabilidad / Concretar la venta remoto / turno tarde full y",
-      "empresa": "Partner Service SAC",
-      "url": "https://himalayas.app/companies/partner-service-sac/jobs/solo-tramitador-de-portabilidad-concretar-la-venta-remoto-turno-tarde-full-y?utm_source=api",
-      "publicadoEn": 1798347885000,
-      "salarioTexto": "USD 800 - 1,230",
-      "ubicacion": "Peru",
-      "etiquetas": [
-        "Sales",
-        "Telesales-Representative",
-        "Sales-Agent"
-      ]
-    },
-    {
-      "idFuente": "clear-demand/machine-learning-engineer-i",
-      "fuente": "himalayas",
-      "titulo": "Machine Learning Engineer I",
-      "empresa": "Clear Demand",
-      "url": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-i?utm_source=api",
-      "publicadoEn": 1798347492000,
-      "salarioTexto": null,
-      "ubicacion": "India",
-      "etiquetas": [
-        "Machine-Learning-Engineer",
-        "Data-Engineer",
-        "Data-ML-Engineer",
-        "Analytics-Engineer",
-        "Data-Science-Engineer"
-      ]
-    },
-    {
-      "idFuente": "leidos/operations-subject-matter-expert-senior",
-      "fuente": "himalayas",
-      "titulo": "Operations Subject Matter Expert (Senior)",
-      "empresa": "Leidos",
-      "url": "https://himalayas.app/companies/leidos/jobs/operations-subject-matter-expert-senior?utm_source=api",
-      "publicadoEn": 1798347273000,
-      "salarioTexto": "USD 89,700 - 162,150",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Operations-Expert",
-        "IT-Operations-Specialist",
-        "Systems-Integration-Specialist",
-        "Technical-Operations-Engineer"
-      ]
-    },
-    {
-      "idFuente": "eisneramper/telecom-tax-staff-ii",
-      "fuente": "himalayas",
-      "titulo": "Telecom Tax Staff II",
-      "empresa": "EisnerAmper",
-      "url": "https://himalayas.app/companies/eisneramper/jobs/telecom-tax-staff-ii?utm_source=api",
-      "publicadoEn": 1798347083000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Tax-Staff",
-        "Tax-Associate",
-        "Tax-Compliance-Specialist",
-        "Telecom-Tax-Specialist",
-        "Tax-Preparer"
-      ]
-    },
-    {
-      "idFuente": "checkmarx/regional-sales-director-europe-medee-3201696699",
-      "fuente": "himalayas",
-      "titulo": "Regional Sales Director, Europe MEDEE",
-      "empresa": "Checkmarx",
-      "url": "https://himalayas.app/companies/checkmarx/jobs/regional-sales-director-europe-medee-3201696699?utm_source=api",
-      "publicadoEn": 1798347060000,
-      "salarioTexto": null,
-      "ubicacion": "Spain",
-      "etiquetas": [
-        "Regional-Sales-Director",
-        "Sales-Director",
-        "Enterprise-Sales-Director",
-        "SaaS-Sales-Director"
-      ]
-    },
-    {
-      "idFuente": "freightos/senior-sales-manager-amea-226393142",
-      "fuente": "himalayas",
-      "titulo": "Senior Sales Manager AMEA",
-      "empresa": "Freightos",
-      "url": "https://himalayas.app/companies/freightos/jobs/senior-sales-manager-amea-226393142?utm_source=api",
-      "publicadoEn": 1798347036000,
-      "salarioTexto": null,
-      "ubicacion": "Hong Kong",
-      "etiquetas": [
-        "Sales-Manager",
-        "Regional-Sales-Manager",
-        "Enterprise-Sales-Manager",
-        "Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "logistica-s-a/monitora-o-monitor-de-camaras",
-      "fuente": "himalayas",
-      "titulo": "Monitora o Monitor de Cámaras",
-      "empresa": "Logística S.A.",
-      "url": "https://himalayas.app/companies/logistica-s-a/jobs/monitora-o-monitor-de-camaras?utm_source=api",
-      "publicadoEn": 1798346614000,
-      "salarioTexto": null,
-      "ubicacion": "Chile",
-      "etiquetas": [
-        "Monitor-de-cámaras",
-        "Video-Surveillance-Operator",
-        "Operador-De-Segurança"
-      ]
-    },
-    {
-      "idFuente": "exadel/senior-full-stack-software-engineer-react-node-js-typescript",
-      "fuente": "himalayas",
-      "titulo": "Senior Full-Stack Software Engineer (React, Node.js, TypeScript)",
-      "empresa": "Exadel",
-      "url": "https://himalayas.app/companies/exadel/jobs/senior-full-stack-software-engineer-react-node-js-typescript?utm_source=api",
-      "publicadoEn": 1798345499000,
-      "salarioTexto": null,
-      "ubicacion": "Brazil",
-      "etiquetas": [
-        "Full-Stack-Engineer",
-        "Software-Engineer",
-        "Front-End-Developer",
-        "Backend-Engineer",
-        "AI-Product-Engineer"
-      ]
-    },
-    {
-      "idFuente": "kimbrell-agency/work-from-home-life-insurance-agent-vancouver",
-      "fuente": "himalayas",
-      "titulo": "Work From Home Life Insurance Agent - Vancouver",
-      "empresa": "Kimbrell Agency",
-      "url": "https://himalayas.app/companies/kimbrell-agency/jobs/work-from-home-life-insurance-agent-vancouver?utm_source=api",
-      "publicadoEn": 1798345448000,
-      "salarioTexto": "USD 50,000 - 100,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Life-Insurance-Agent",
-        "Insurance-Sales-Agent",
-        "Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "grupo-ceta/generalista-rrhh-guardia-tucuman",
-      "fuente": "himalayas",
-      "titulo": "Generalista RRHH guardia / Tucumán",
-      "empresa": "Grupo Ceta",
-      "url": "https://himalayas.app/companies/grupo-ceta/jobs/generalista-rrhh-guardia-tucuman?utm_source=api",
-      "publicadoEn": 1798345198000,
-      "salarioTexto": null,
-      "ubicacion": "Argentina",
-      "etiquetas": [
-        "HR-Generalist",
-        "Recruiter",
-        "Talent-Acquisition-Specialist",
-        "Human-Resources-Specialist"
-      ]
-    },
-    {
-      "idFuente": "tangem-ag/regional-growth-manger-brazil",
-      "fuente": "himalayas",
-      "titulo": "Regional Growth Manger (Brazil)",
-      "empresa": "Tangem AG",
-      "url": "https://himalayas.app/companies/tangem-ag/jobs/regional-growth-manger-brazil?utm_source=api",
-      "publicadoEn": 1798345030000,
-      "salarioTexto": null,
-      "ubicacion": "Brazil",
-      "etiquetas": [
-        "Growth-Marketing-Manager",
-        "Marketing-Manager",
-        "Business-Development-Manager",
-        "Regional-Marketing-Manager",
-        "Cryptocurrency-Marketing-Manager"
-      ]
-    },
-    {
-      "idFuente": "officespace-software/event-manager-webinars-and-conferences",
-      "fuente": "himalayas",
-      "titulo": "Event Manager, Webinars and Conferences",
-      "empresa": "OfficeSpace Software",
-      "url": "https://himalayas.app/companies/officespace-software/jobs/event-manager-webinars-and-conferences?utm_source=api",
-      "publicadoEn": 1798344567000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Event-Manager",
-        "Field-Marketing-Manager",
-        "Events-Marketing-Manager",
-        "Demand-Generation-Manager"
-      ]
-    },
-    {
-      "idFuente": "canada-soccer/football-mental-performance-lead",
-      "fuente": "himalayas",
-      "titulo": "Football - Mental Performance Lead",
-      "empresa": "Canada Soccer",
-      "url": "https://himalayas.app/companies/canada-soccer/jobs/football-mental-performance-lead?utm_source=api",
-      "publicadoEn": 1798344418000,
-      "salarioTexto": "USD 90,000 - 110,000",
-      "ubicacion": "Canada",
-      "etiquetas": [
-        "Mental-Performance-Coach",
-        "Sports-Psychologist",
-        "Performance-Coach"
-      ]
-    },
-    {
-      "idFuente": "172025",
-      "fuente": "jobicy",
-      "titulo": "Senior Data Analyst (Customer Success Operations)",
-      "empresa": "Docplanner",
-      "url": "https://jobicy.com/jobs/172025-senior-data-analyst-customer-success-operations-2",
-      "publicadoEn": 1798331890000,
-      "salarioTexto": null,
-      "ubicacion": "Spain",
-      "etiquetas": [
-        "Data Science & Analytics",
-        "Director"
-      ]
-    },
-    {
-      "idFuente": "172023",
-      "fuente": "jobicy",
-      "titulo": "Design Engineer - EU",
-      "empresa": "Ashby",
-      "url": "https://jobicy.com/jobs/172023-design-engineer-eu-2",
-      "publicadoEn": 1798331867000,
-      "salarioTexto": "EUR 119,000 - 145,000",
-      "ubicacion": "Croatia, Estonia, Germany, Ireland, Italy, Portugal, Romania, Spain, Sweden, Switzerland",
-      "etiquetas": [
-        "Web, UI & UX Design",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "172022",
-      "fuente": "jobicy",
-      "titulo": "Freelance - Data Annotation Specialist All Languages (100% Remote within Europe)",
-      "empresa": "Docplanner",
-      "url": "https://jobicy.com/jobs/172022-freelance-data-annotation-specialist-all-languages-100-remote-within-europe",
-      "publicadoEn": 1798331865000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Data Science & Analytics",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171970",
-      "fuente": "jobicy",
-      "titulo": "Technical Project Manager (Major Maintenances)",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171970-technical-project-manager-major-maintenances",
-      "publicadoEn": 1798313870000,
-      "salarioTexto": null,
-      "ubicacion": "Europe, Israel",
-      "etiquetas": [
-        "Project & Program Management",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171969",
-      "fuente": "jobicy",
-      "titulo": "Technical Project Manager (Hardware)",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171969-technical-project-manager-hardware-2",
-      "publicadoEn": 1798313854000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Project & Program Management",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171967",
-      "fuente": "jobicy",
-      "titulo": "Technical Program Manager - IP Backbone",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171967-technical-program-manager-ip-backbone-2",
-      "publicadoEn": 1798313837000,
-      "salarioTexto": "USD 180,000 - 230,000",
-      "ubicacion": "Europe, USA",
-      "etiquetas": [
-        "Project & Program Management",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "171966",
-      "fuente": "jobicy",
-      "titulo": "Technical Program Manager, Data Centers",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171966-technical-program-manager-data-centers-3",
-      "publicadoEn": 1798313835000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Project & Program Management",
-        "Senior"
-      ]
-    },
-    {
-      "idFuente": "171963",
-      "fuente": "jobicy",
-      "titulo": "Site Selection Manager, EMEA",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171963-site-selection-manager-emea",
-      "publicadoEn": 1798313812000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Product & Operations",
-        "Senior"
-      ]
     }
   ],
   "idsGuardadosEnGestor": [
@@ -5828,13 +5935,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 21902,
-      "remotive": 3008,
-      "weworkremotely": 21003,
-      "himalayas": 4420,
-      "jobicy": 10600
+      "remoteok": 22002,
+      "remotive": 3019,
+      "weworkremotely": 21103,
+      "himalayas": 4440,
+      "jobicy": 10650
     },
-    "duplicadosDescartados": 50840,
-    "ultimaEjecucion": "2026-12-27T13:12:35.485Z"
+    "duplicadosDescartados": 51098,
+    "ultimaEjecucion": "2026-12-27T22:14:44.915Z"
   }
 }
