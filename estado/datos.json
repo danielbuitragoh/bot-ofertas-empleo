@@ -1,24 +1,5 @@
 {
   "hashesNotificados": [
-    "cloudbeds::manager training and enablement",
-    "ashby::support manager emea",
-    "elevenlabs::sip expert",
-    "precision medicine group::clinical trial manager",
-    "siho insurance services::director payment integrity",
-    "prenosis::software engineer",
-    "bjak::technical product manager ai stockbroking app",
-    "magic eden::senior growth product manager ai native",
-    "ashby::people operations coordinator",
-    "bjak::frontend engineer",
-    "bjak::technical product lead ai finance app",
-    "mirantis::software engineer",
-    "copenhagen optimization::marketing student assistant",
-    "libertex group::business development manager",
-    "benzinga::ai engineer data apis",
-    "the ai whistleblower initiative::principal engineer",
-    "transportation partners amp logistics::renewables project scheduler",
-    "salesforge::senior backend engineer build ai agents",
-    "orca bio::senior specialist global qms",
     "kruger nearshore llc rekluti::desarrollador full stack",
     "harbor::consultant implementation engineer",
     "engine::marketing operations specialist",
@@ -4999,9 +4980,340 @@
     "nebius::technical program manager data centers",
     "nebius::system engineer token factory",
     "nebius::software engineer in network infrastructure",
-    "nebius::site selection manager emea"
+    "nebius::site selection manager emea",
+    "teamcivx::design coordinator temporary seasonal remote",
+    "micro1::neurologist",
+    "micro1::dermatologist",
+    "the descartes::business development representative anz au",
+    "general dynamics information technology::f 35 senior systems analyst active secret clearance",
+    "kimbrell agency::remote life insurance agent mobile",
+    "elfab limited::export account manager apac",
+    "the new republic::temporary reporter researcher",
+    "mercor::cyber security analyst upto 2150 part time",
+    "titan facility services::live chat representative",
+    "palo alto networks::regional sales manager engaged",
+    "booz allen hamilton::oil gas cybersecurity business development senior manager",
+    "rankings io::account coordinator digital marketing",
+    "mercor::finance professional fully remote upto 80 hr",
+    "gamma cargo sac::asistente de operaciones",
+    "sinch::revenue operations manager iii",
+    "lonza::sr manager process engineering",
+    "huntress::community field strategist ireland",
+    "nivoda::junior financial controller"
   ],
   "ultimasOfertas": [
+    {
+      "idFuente": "teamcivx-design-coordinator-temporary-seasonal-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Design Coordinator (Temporary / Seasonal - Remote)",
+      "empresa": "TeamCivX",
+      "url": "https://weworkremotely.com/remote-jobs/teamcivx-design-coordinator-temporary-seasonal-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "publicadoEn": 1798362029000,
+      "salarioTexto": null,
+      "ubicacion": "USA Only",
+      "etiquetas": [
+        "Design"
+      ]
+    },
+    {
+      "idFuente": "micro1/neurologist",
+      "fuente": "himalayas",
+      "titulo": "Neurologist",
+      "empresa": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/neurologist?utm_source=api",
+      "publicadoEn": 1798376403000,
+      "salarioTexto": "USD 100 - 150",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Neurologist",
+        "Neurology-Specialist",
+        "Medical-Doctor-Neurology",
+        "Neurology",
+        "Child-Neurologist",
+        "Cognitive-Neurologist",
+        "Epileptologist",
+        "Physician",
+        "Pediatrician",
+        "Psychiatrist"
+      ]
+    },
+    {
+      "idFuente": "micro1/dermatologist",
+      "fuente": "himalayas",
+      "titulo": "Dermatologist",
+      "empresa": "micro1",
+      "url": "https://himalayas.app/companies/micro1/jobs/dermatologist?utm_source=api",
+      "publicadoEn": 1798376403000,
+      "salarioTexto": "USD 100 - 150",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Dermatologist",
+        "Dermatology-Physician",
+        "Dermatology-Specialist",
+        "Dermatology",
+        "Consultant-Dermatologist",
+        "Cosmetic-Dermatology",
+        "Dermatopathologist",
+        "Medical-Director-Dermatology",
+        "Dermatology-Aesthetics",
+        "Dermatology-Medical-Advisor",
+        "Physician",
+        "Telemedicine-Physician"
+      ]
+    },
+    {
+      "idFuente": "the-descartes/business-development-representative-anz-au",
+      "fuente": "himalayas",
+      "titulo": "Business Development Representative - ANZ (AU)",
+      "empresa": "The Descartes",
+      "url": "https://himalayas.app/companies/the-descartes/jobs/business-development-representative-anz-au?utm_source=api",
+      "publicadoEn": 1798375441000,
+      "salarioTexto": "USD 60,000 - 70,000",
+      "ubicacion": "Australia, New Zealand",
+      "etiquetas": [
+        "Business-Development-Representative",
+        "Sales-Development-Representative",
+        "Business-Development-Manager",
+        "Sales"
+      ]
+    },
+    {
+      "idFuente": "general-dynamics-information-technology/f-35-senior-systems-analyst-active-secret-clearance",
+      "fuente": "himalayas",
+      "titulo": "F-35 Senior Systems Analyst | Active Secret clearance",
+      "empresa": "General Dynamics Information Technology",
+      "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/f-35-senior-systems-analyst-active-secret-clearance?utm_source=api",
+      "publicadoEn": 1798373302000,
+      "salarioTexto": "USD 126,589 - 149,500",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Systems-Analyst",
+        "Requirements-Analyst"
+      ]
+    },
+    {
+      "idFuente": "kimbrell-agency/remote-life-insurance-agent-mobile",
+      "fuente": "himalayas",
+      "titulo": "Remote Life Insurance Agent | Mobile",
+      "empresa": "Kimbrell Agency",
+      "url": "https://himalayas.app/companies/kimbrell-agency/jobs/remote-life-insurance-agent-mobile?utm_source=api",
+      "publicadoEn": 1798373207000,
+      "salarioTexto": "USD 50,000 - 100,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Life-Insurance-Agent",
+        "Insurance-Sales-Agent",
+        "Account-Executive"
+      ]
+    },
+    {
+      "idFuente": "elfab-limited/export-account-manager-apac",
+      "fuente": "himalayas",
+      "titulo": "Export Account Manager (APAC)",
+      "empresa": "Elfab Limited",
+      "url": "https://himalayas.app/companies/elfab-limited/jobs/export-account-manager-apac?utm_source=api",
+      "publicadoEn": 1798372648000,
+      "salarioTexto": null,
+      "ubicacion": "Malaysia",
+      "etiquetas": [
+        "Export-Account-Manager",
+        "International-Sales-Manager",
+        "Territory-Sales-Manager",
+        "Account-Manager",
+        "Channel-Manager"
+      ]
+    },
+    {
+      "idFuente": "the-new-republic/temporary-reporter-researcher",
+      "fuente": "himalayas",
+      "titulo": "Temporary Reporter-Researcher",
+      "empresa": "The New Republic",
+      "url": "https://himalayas.app/companies/the-new-republic/jobs/temporary-reporter-researcher?utm_source=api",
+      "publicadoEn": 1798370663000,
+      "salarioTexto": "USD 35 - 35",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Reporter-Researcher",
+        "Fact-Checking",
+        "Journalist-Research",
+        "Journalist",
+        "Editorial-Assistant"
+      ]
+    },
+    {
+      "idFuente": "mercor/cyber-security-analyst-upto-2150-part-time",
+      "fuente": "himalayas",
+      "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
+      "empresa": "Mercor",
+      "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
+      "publicadoEn": 1798370563000,
+      "salarioTexto": null,
+      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "etiquetas": [
+        "Cybersecurity-Analyst",
+        "Security-Analyst",
+        "SOC-Analyst",
+        "Cybersecurity-Specialist",
+        "Information-Security-Analyst"
+      ]
+    },
+    {
+      "idFuente": "titan-facility-services/live-chat-representative",
+      "fuente": "himalayas",
+      "titulo": "Live Chat Representative",
+      "empresa": "Titan Facility Services",
+      "url": "https://himalayas.app/companies/titan-facility-services/jobs/live-chat-representative?utm_source=api",
+      "publicadoEn": 1798370499000,
+      "salarioTexto": "USD 57,470 - 65,478",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Customer-Service",
+        "Live-Chat-Support-Agent",
+        "Chat-Support-Specialist",
+        "Call-Center-Representative"
+      ]
+    },
+    {
+      "idFuente": "palo-alto-networks/regional-sales-manager-engaged",
+      "fuente": "himalayas",
+      "titulo": "Regional Sales Manager, Engaged",
+      "empresa": "Palo Alto Networks",
+      "url": "https://himalayas.app/companies/palo-alto-networks/jobs/regional-sales-manager-engaged?utm_source=api",
+      "publicadoEn": 1798370259000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "Regional-Sales-Manager",
+        "Enterprise-Sales-Manager",
+        "Channel-Sales-Manager",
+        "Account-Executive"
+      ]
+    },
+    {
+      "idFuente": "booz-allen-hamilton/oil-gas-cybersecurity-business-development-senior-manager",
+      "fuente": "himalayas",
+      "titulo": "Oil & Gas Cybersecurity Business Development, Senior Manager",
+      "empresa": "Booz Allen Hamilton",
+      "url": "https://himalayas.app/companies/booz-allen-hamilton/jobs/oil-gas-cybersecurity-business-development-senior-manager?utm_source=api",
+      "publicadoEn": 1798370216000,
+      "salarioTexto": "USD 142,900 - 266,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Business-Development-Manager",
+        "Cybersecurity-Sales-Manager",
+        "Sales-Manager",
+        "Account-Executive"
+      ]
+    },
+    {
+      "idFuente": "rankings-io/account-coordinator-digital-marketing-392186685",
+      "fuente": "himalayas",
+      "titulo": "Account Coordinator (Digital Marketing)",
+      "empresa": "Rankings.io",
+      "url": "https://himalayas.app/companies/rankings-io/jobs/account-coordinator-digital-marketing-392186685?utm_source=api",
+      "publicadoEn": 1798370194000,
+      "salarioTexto": "USD 55,000 - 55,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Account-Coordinator",
+        "Digital-Marketing-Coordinator",
+        "Account-Manager",
+        "Marketing-Coordinator"
+      ]
+    },
+    {
+      "idFuente": "mercor/finance-professional-fully-remote-upto-80-hr",
+      "fuente": "himalayas",
+      "titulo": "Finance Professional - Fully Remote | Upto $80/hr",
+      "empresa": "Mercor",
+      "url": "https://himalayas.app/companies/mercor/jobs/finance-professional-fully-remote-upto-80-hr?utm_source=api",
+      "publicadoEn": 1798370048000,
+      "salarioTexto": "USD 80 - 80",
+      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+      "etiquetas": [
+        "Financial-Analyst",
+        "Finance-Professional",
+        "Corporate-Finance-Analyst",
+        "Investment-Banking-Analyst",
+        "Private-Equity-Analyst"
+      ]
+    },
+    {
+      "idFuente": "gamma-cargo-sac/asistente-de-operaciones",
+      "fuente": "himalayas",
+      "titulo": "Asistente de Operaciones",
+      "empresa": "Gamma Cargo SAC",
+      "url": "https://himalayas.app/companies/gamma-cargo-sac/jobs/asistente-de-operaciones?utm_source=api",
+      "publicadoEn": 1798369434000,
+      "salarioTexto": null,
+      "ubicacion": "Peru",
+      "etiquetas": [
+        "Operations-Assistant",
+        "Logistics-Assistant",
+        "Export-Operations-Assistant",
+        "Shipping"
+      ]
+    },
+    {
+      "idFuente": "sinch/revenue-operations-manager-iii",
+      "fuente": "himalayas",
+      "titulo": "Revenue Operations Manager III",
+      "empresa": "Sinch",
+      "url": "https://himalayas.app/companies/sinch/jobs/revenue-operations-manager-iii?utm_source=api",
+      "publicadoEn": 1798369098000,
+      "salarioTexto": "USD 100,000 - 120,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Revenue-Operations-Manager",
+        "Sales-Operations-Manager",
+        "Revenue-Operations-Analyst",
+        "Sales-Operations-Analyst"
+      ]
+    },
+    {
+      "idFuente": "lonza/sr-manager-process-engineering",
+      "fuente": "himalayas",
+      "titulo": "Sr. Manager Process Engineering",
+      "empresa": "Lonza",
+      "url": "https://himalayas.app/companies/lonza/jobs/sr-manager-process-engineering?utm_source=api",
+      "publicadoEn": 1798368939000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Process-Engineering-Manager",
+        "Process-Engineering-Director",
+        "Manufacturing-Engineering-Manager",
+        "Capital-Projects-Engineering-Manager"
+      ]
+    },
+    {
+      "idFuente": "172107",
+      "fuente": "jobicy",
+      "titulo": "Community Field Strategist - Ireland",
+      "empresa": "Huntress",
+      "url": "https://jobicy.com/jobs/172107-community-field-strategist-ireland-3",
+      "publicadoEn": 1798356724000,
+      "salarioTexto": "EUR 76,000 - 86,000",
+      "ubicacion": "Europe",
+      "etiquetas": [
+        "Business Development",
+        "Any"
+      ]
+    },
+    {
+      "idFuente": "172067",
+      "fuente": "jobicy",
+      "titulo": "Junior Financial Controller",
+      "empresa": "Nivoda",
+      "url": "https://jobicy.com/jobs/172067-junior-financial-controller",
+      "publicadoEn": 1798342642000,
+      "salarioTexto": null,
+      "ubicacion": "Spain, Sweden, UK",
+      "etiquetas": [
+        "Finance & Accounting",
+        "Entry-Level, Junior"
+      ]
+    },
     {
       "idFuente": "1139530",
       "fuente": "remoteok",
@@ -5477,279 +5789,6 @@
         "Product & Operations",
         "Senior"
       ]
-    },
-    {
-      "idFuente": "171913",
-      "fuente": "jobicy",
-      "titulo": "Site Reliability Engineer - GPU Cluster Qualification & Performance",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171913-site-reliability-engineer-gpu-cluster-qualification-performance",
-      "publicadoEn": 1798308071000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "DevOps & Infrastructure",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171838",
-      "fuente": "jobicy",
-      "titulo": "Alliances Field Engineer",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
-      "publicadoEn": 1798291834000,
-      "salarioTexto": null,
-      "ubicacion": "Anywhere",
-      "etiquetas": [
-        "DevOps & Infrastructure",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171832",
-      "fuente": "jobicy",
-      "titulo": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-      "empresa": "Canonical",
-      "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
-      "publicadoEn": 1798288564000,
-      "salarioTexto": null,
-      "ubicacion": "APAC, EMEA, LATAM, Canada, USA",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171816",
-      "fuente": "jobicy",
-      "titulo": "Security Solutions Engineer",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171816-security-solutions-engineer-4",
-      "publicadoEn": 1798284633000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Cybersecurity",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "1139529",
-      "fuente": "remoteok",
-      "titulo": "Program Manager, Customer Data & AI Enablement",
-      "empresa": "Thomson Reuters",
-      "url": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
-      "publicadoEn": 1798210822000,
-      "salarioTexto": null,
-      "ubicacion": "Canada Only",
-      "etiquetas": [
-        "devops"
-      ]
-    },
-    {
-      "idFuente": "1139528",
-      "fuente": "remoteok",
-      "titulo": "CDA II",
-      "empresa": "Syneos Health",
-      "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
-      "publicadoEn": 1798209621000,
-      "salarioTexto": null,
-      "ubicacion": "Asia",
-      "etiquetas": [
-        "customer support"
-      ]
-    },
-    {
-      "idFuente": "heritage-behavioral-health-center-rcm-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "RCM Specialist I",
-      "empresa": "Heritage Behavioral Health Center",
-      "url": "https://weworkremotely.com/remote-jobs/heritage-behavioral-health-center-rcm-specialist-i?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "publicadoEn": 1798290396000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "Management and Finance"
-      ]
-    },
-    {
-      "idFuente": "priority-technology-holdings-llc-sr-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Sr Underwriter",
-      "empresa": "Priority Technology Holdings, LLC",
-      "url": "https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "publicadoEn": 1798290231000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "Management and Finance"
-      ]
-    },
-    {
-      "idFuente": "focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "A725-PeopleSoft Developer (100% Remote, EST Hours) - Job ID: 7588",
-      "empresa": "Focused HR Solutions",
-      "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1798290109000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "superior-choice-credit-union-commercial-credit-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Commercial Credit Analyst",
-      "empresa": "Superior Choice Credit Union",
-      "url": "https://weworkremotely.com/remote-jobs/superior-choice-credit-union-commercial-credit-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "publicadoEn": 1798290094000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "Management and Finance"
-      ]
-    },
-    {
-      "idFuente": "focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "8-11-.NET Developer",
-      "empresa": "Focused HR Solutions",
-      "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "publicadoEn": 1798290053000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "Full-Stack Programming"
-      ]
-    },
-    {
-      "idFuente": "acrisure-mortgage-llc-mortgage-underwriter-future-opportunities?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Mortgage Underwriter - Future Opportunities",
-      "empresa": "Acrisure Mortgage LLC",
-      "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "publicadoEn": 1798290037000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "Management and Finance"
-      ]
-    },
-    {
-      "idFuente": "red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Sales Account Manager 2",
-      "empresa": "Red Hat",
-      "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "publicadoEn": 1798294822000,
-      "salarioTexto": null,
-      "ubicacion": "USA Only",
-      "etiquetas": [
-        "DevOps and Sysadmin"
-      ]
-    },
-    {
-      "idFuente": "digital-career-institute/founders-associate-m-w-d",
-      "fuente": "himalayas",
-      "titulo": "Founders Associate (m/w/d)",
-      "empresa": "Digital Career Institute",
-      "url": "https://himalayas.app/companies/digital-career-institute/jobs/founders-associate-m-w-d?utm_source=api",
-      "publicadoEn": 1798318626000,
-      "salarioTexto": "USD 48,000 - 55,000",
-      "ubicacion": "Germany",
-      "etiquetas": [
-        "Founders-Associate",
-        "Executive-Assistant-To-The-Founders",
-        "Operations-Associate",
-        "Business-Development-Associate",
-        "Strategy-Consultant"
-      ]
-    },
-    {
-      "idFuente": "digital-career-institute/sis-dozent-m-w-d-im-bereich-kita-und-schule-voll-remote",
-      "fuente": "himalayas",
-      "titulo": "SIS: Dozent (m/w/d) im Bereich Kita und Schule - voll remote",
-      "empresa": "Digital Career Institute",
-      "url": "https://himalayas.app/companies/digital-career-institute/jobs/sis-dozent-m-w-d-im-bereich-kita-und-schule-voll-remote?utm_source=api",
-      "publicadoEn": 1798318626000,
-      "salarioTexto": null,
-      "ubicacion": "Germany",
-      "etiquetas": [
-        "Dozent",
-        "Docente-Online",
-        "Lehrkraft",
-        "Weiterbildung-Dozent",
-        "Early-Childhood-Education-Instructor",
-        "Education-Instructor"
-      ]
-    },
-    {
-      "idFuente": "wintermeyer-ventures/coding-expert-ai-trainer",
-      "fuente": "himalayas",
-      "titulo": "Coding Expert, AI Trainer",
-      "empresa": "Wintermeyer Ventures",
-      "url": "https://himalayas.app/companies/wintermeyer-ventures/jobs/coding-expert-ai-trainer?utm_source=api",
-      "publicadoEn": 1798318571000,
-      "salarioTexto": "USD 38 - 65",
-      "ubicacion": "Poland",
-      "etiquetas": [
-        "Software-Engineer",
-        "AI-Coding-Agent-Trainer",
-        "Code-Reviewer",
-        "Software-Test-Engineer"
-      ]
-    },
-    {
-      "idFuente": "aretum/senior-software-qa-tester-contingent",
-      "fuente": "himalayas",
-      "titulo": "Senior Software QA Tester - Contingent",
-      "empresa": "Aretum",
-      "url": "https://himalayas.app/companies/aretum/jobs/senior-software-qa-tester-contingent?utm_source=api",
-      "publicadoEn": 1798318317000,
-      "salarioTexto": "USD 110,000 - 125,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Software-QA-Tester",
-        "QA-Engineer",
-        "Test-Engineer",
-        "Software-Quality-Engineer"
-      ]
-    },
-    {
-      "idFuente": "levelblue-llc/cybersecurity-analyst-soc",
-      "fuente": "himalayas",
-      "titulo": "Cybersecurity Analyst - SOC",
-      "empresa": "LevelBlue, LLC.",
-      "url": "https://himalayas.app/companies/levelblue-llc/jobs/cybersecurity-analyst-soc?utm_source=api",
-      "publicadoEn": 1798318208000,
-      "salarioTexto": "USD 650,000 - 925,000",
-      "ubicacion": "Philippines",
-      "etiquetas": [
-        "SOC-Analyst",
-        "Cybersecurity-Analyst",
-        "Security-Operations-Analyst",
-        "Threat-Detection-Analyst",
-        "Incident-Response-Analyst"
-      ]
-    },
-    {
-      "idFuente": "ao-central/remote-benefits-concierge-specialist",
-      "fuente": "himalayas",
-      "titulo": "Remote Benefits Concierge Specialist",
-      "empresa": "AO Central",
-      "url": "https://himalayas.app/companies/ao-central/jobs/remote-benefits-concierge-specialist?utm_source=api",
-      "publicadoEn": 1798318208000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Benefits-Specialist",
-        "Benefits-Advisor",
-        "Benefits-Enrollment-Specialist",
-        "Customer-Support-Specialist"
-      ]
     }
   ],
   "idsGuardadosEnGestor": [
@@ -5789,13 +5828,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 21802,
-      "remotive": 2997,
-      "weworkremotely": 20903,
-      "himalayas": 4400,
-      "jobicy": 10550
+      "remoteok": 21902,
+      "remotive": 3008,
+      "weworkremotely": 21003,
+      "himalayas": 4420,
+      "jobicy": 10600
     },
-    "duplicadosDescartados": 50578,
-    "ultimaEjecucion": "2026-12-27T05:42:03.947Z"
+    "duplicadosDescartados": 50840,
+    "ultimaEjecucion": "2026-12-27T13:12:35.485Z"
   }
 }
