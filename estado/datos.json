@@ -1,29 +1,5 @@
 {
   "hashesNotificados": [
-    "squarespace::senior security engineer",
-    "samsara::account executive mid market southeast",
-    "postscript::senior fullstack engineer customer context",
-    "storyblok::senior product architect",
-    "forter::senior solutions consultant",
-    "samsara::account executive mid market dach",
-    "postscript::head of growth",
-    "mercury::engineering manager bank accounts",
-    "twilio::architect",
-    "modern health::don t see what you re looking for",
-    "twilio::americas sales business partner manager",
-    "mercury::customer support specialist risk",
-    "modern health::don t see what you are looking for",
-    "cadence health::bilingual spanish speaking medical assistant",
-    "pagerduty::future openings enterprise account executive",
-    "elation health::engagement advisor",
-    "pagerduty::forward deployed engineer sdev",
-    "instacart::bilingual cx specialist french",
-    "elation health::customer success manager small group",
-    "cadence health::alert lpn",
-    "instacart::applied scientist ii advertiser optimization",
-    "databricks::accounting manager accounts receivable",
-    "galileo::digital primary care physician pacific time zone evenings",
-    "galileo::per diem digital clinician md do ca license",
     "bybit::client services analyst swedish",
     "collibra::senior customer support engineer",
     "bybit::client services analyst french",
@@ -4999,9 +4975,424 @@
     "ecpi university::online psychology adjunct faculty",
     "nebius::senior hypervisor engineer",
     "cresta::strategic account executive iberia",
-    "cresta::emea marketing manager"
+    "cresta::emea marketing manager",
+    "mission inbox::content orchestrator",
+    "glean::partner manager japan",
+    "lc group::remote event operations specialist",
+    "guusto::customer support representative eastern time",
+    "consilio llc::senior bi analyst",
+    "consilio llc::legal billing specialist",
+    "nuvia mso llc brand::isr inbound sales rep",
+    "relm insurance::reserving capital analyst",
+    "guusto::senior security engineer application security",
+    "guusto::customer support representative pacific time",
+    "guusto::senior software engineer",
+    "consilio llc::senior software engineer full stack",
+    "bt group::service technical director uk wide united kingdom",
+    "bundesamt fur bauten und logistik bbl::system architekt zollikofen mobiles arbeiten ch",
+    "bundesamt fur bauten und logistik bbl::zwei nebenamtliche richter innen mit hauptsprache deutsch mobil und homeoffice",
+    "bechtle uk::it capacity manager w m d balingen de 72336",
+    "bechtle uk::it system engineer w m d remote operations center datacenter cloud essen",
+    "bechtle uk::it presales consultant w m d balingen de 72336",
+    "bechtle uk::senior sap basis administrator sap s 4 hana w m d mobiles arbeiten de",
+    "vemprait4us::analista blue team",
+    "vemprait4us::analista de seguranca da informacao trend micro",
+    "vemprait4us::analista red team",
+    "vemprait4us::estagio em seguranca da informacao grc",
+    "docplanner::senior clinical product lead 100 remote within europe"
   ],
   "ultimasOfertas": [
+    {
+      "idFuente": "1139538",
+      "fuente": "remoteok",
+      "titulo": "Content Orchestrator",
+      "empresa": "Mission Inbox",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "publicadoEn": 1798329609000,
+      "salarioTexto": "$24,000 - $24,000",
+      "ubicacion": null,
+      "etiquetas": [
+        "design",
+        "saas",
+        "customer support",
+        "marketing",
+        "speech",
+        "video",
+        "exec",
+        "content writing",
+        "sales",
+        "full time",
+        "digital nomad"
+      ]
+    },
+    {
+      "idFuente": "glean-partner-manager-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Partner Manager, Japan",
+      "empresa": "Glean",
+      "url": "https://weworkremotely.com/remote-jobs/glean-partner-manager-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "publicadoEn": 1798435221000,
+      "salarioTexto": null,
+      "ubicacion": "Asia Only",
+      "etiquetas": [
+        "Customer Support"
+      ]
+    },
+    {
+      "idFuente": "lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "Remote Event Operations Specialist",
+      "empresa": "LC GROUP",
+      "url": "https://weworkremotely.com/remote-jobs/lc-group-remote-event-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "publicadoEn": 1798418422000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Customer Support"
+      ]
+    },
+    {
+      "idFuente": "guusto/customer-support-representative-eastern-time",
+      "fuente": "himalayas",
+      "titulo": "Customer Support Representative (Eastern Time)",
+      "empresa": "Guusto",
+      "url": "https://himalayas.app/companies/guusto/jobs/customer-support-representative-eastern-time?utm_source=api",
+      "publicadoEn": 1798434442000,
+      "salarioTexto": "USD 54,000 - 64,000",
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "Customer-Support-Representative",
+        "Technical-Support-Specialist",
+        "Customer-Experience-Specialist",
+        "Customer-Support-Specialist"
+      ]
+    },
+    {
+      "idFuente": "consilio-llc/senior-bi-analyst",
+      "fuente": "himalayas",
+      "titulo": "Senior BI Analyst",
+      "empresa": "Consilio LLC",
+      "url": "https://himalayas.app/companies/consilio-llc/jobs/senior-bi-analyst?utm_source=api",
+      "publicadoEn": 1798434319000,
+      "salarioTexto": null,
+      "ubicacion": "Poland",
+      "etiquetas": [
+        "Business-Intelligence-Analyst",
+        "Data-Analyst",
+        "Reporting-Analyst",
+        "Business-intelligence-Engineer"
+      ]
+    },
+    {
+      "idFuente": "consilio-llc/legal-billing-specialist",
+      "fuente": "himalayas",
+      "titulo": "Legal Billing Specialist",
+      "empresa": "Consilio LLC",
+      "url": "https://himalayas.app/companies/consilio-llc/jobs/legal-billing-specialist?utm_source=api",
+      "publicadoEn": 1798434307000,
+      "salarioTexto": "USD 65,000 - 75,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Legal-Billing-Specialist",
+        "Legal-Bill-Review-Analyst",
+        "Legal-Operations-Specialist",
+        "Legal-Spend-Analyst",
+        "Legal-Audit-Specialist"
+      ]
+    },
+    {
+      "idFuente": "nuvia-mso-llc-brand/isr-inbound-sales-rep",
+      "fuente": "himalayas",
+      "titulo": "ISR (Inbound Sales Rep)",
+      "empresa": "Nuvia MSO, LLC Brand",
+      "url": "https://himalayas.app/companies/nuvia-mso-llc-brand/jobs/isr-inbound-sales-rep?utm_source=api",
+      "publicadoEn": 1798434292000,
+      "salarioTexto": "USD 50,000 - 200,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Inbound-Sales-Representative",
+        "Sales",
+        "Inside-Sales-Representative",
+        "Call-Center-Representative",
+        "Lead-Conversion-Specialist"
+      ]
+    },
+    {
+      "idFuente": "relm-insurance/reserving-capital-analyst",
+      "fuente": "himalayas",
+      "titulo": "Reserving & Capital Analyst",
+      "empresa": "Relm Insurance",
+      "url": "https://himalayas.app/companies/relm-insurance/jobs/reserving-capital-analyst?utm_source=api",
+      "publicadoEn": 1798434231000,
+      "salarioTexto": null,
+      "ubicacion": "Argentina",
+      "etiquetas": [
+        "Reserving-and-Capital-Analyst",
+        "Actuarial-Analyst",
+        "Insurance-Actuary",
+        "Capital-Modeling",
+        "Reserving-Analyst"
+      ]
+    },
+    {
+      "idFuente": "guusto/senior-security-engineer-application-security",
+      "fuente": "himalayas",
+      "titulo": "Senior Security Engineer (Application Security)",
+      "empresa": "Guusto",
+      "url": "https://himalayas.app/companies/guusto/jobs/senior-security-engineer-application-security?utm_source=api",
+      "publicadoEn": 1798433981000,
+      "salarioTexto": "USD 135,000 - 165,000",
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "Security-Engineer",
+        "Application-Security-Engineer",
+        "Product-Security-Engineer",
+        "Cloud-Security-Engineer"
+      ]
+    },
+    {
+      "idFuente": "guusto/customer-support-representative-pacific-time",
+      "fuente": "himalayas",
+      "titulo": "Customer Support Representative (Pacific Time)",
+      "empresa": "Guusto",
+      "url": "https://himalayas.app/companies/guusto/jobs/customer-support-representative-pacific-time?utm_source=api",
+      "publicadoEn": 1798433877000,
+      "salarioTexto": "USD 54,000 - 64,000",
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "Customer-Support-Representative",
+        "Customer-Experience-Specialist",
+        "Technical-Support-Specialist"
+      ]
+    },
+    {
+      "idFuente": "guusto/senior-software-engineer",
+      "fuente": "himalayas",
+      "titulo": "Senior Software Engineer",
+      "empresa": "Guusto",
+      "url": "https://himalayas.app/companies/guusto/jobs/senior-software-engineer?utm_source=api",
+      "publicadoEn": 1798433377000,
+      "salarioTexto": "USD 135,000 - 165,000",
+      "ubicacion": "Canada",
+      "etiquetas": [
+        "Software-Engineer",
+        "Software-Engineering-Manager",
+        "Platform-Engineer",
+        "Cloud-Engineer"
+      ]
+    },
+    {
+      "idFuente": "consilio-llc/senior-software-engineer-full-stack",
+      "fuente": "himalayas",
+      "titulo": "Senior Software Engineer (Full Stack)",
+      "empresa": "Consilio LLC",
+      "url": "https://himalayas.app/companies/consilio-llc/jobs/senior-software-engineer-full-stack?utm_source=api",
+      "publicadoEn": 1798433249000,
+      "salarioTexto": "USD 120,000 - 150,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Backend-Engineer",
+        "Frontend-Engineer",
+        "Software-Architect"
+      ]
+    },
+    {
+      "idFuente": "bt-group/service-technical-director-uk-wide-united-kingdom",
+      "fuente": "himalayas",
+      "titulo": "Service Technical Director (UK Wide, United Kingdom)",
+      "empresa": "BT Group",
+      "url": "https://himalayas.app/companies/bt-group/jobs/service-technical-director-uk-wide-united-kingdom?utm_source=api",
+      "publicadoEn": 1798433225000,
+      "salarioTexto": null,
+      "ubicacion": "United Kingdom",
+      "etiquetas": [
+        "Technical-Director",
+        "Software-Engineering-Director",
+        "Director-of-Engineering",
+        "Director-of-Architecture",
+        "Director-Of-Customer-Service-Technology"
+      ]
+    },
+    {
+      "idFuente": "bundesamt-fur-bauten-und-logistik-bbl/system-architekt-zollikofen-mobiles-arbeiten-ch",
+      "fuente": "himalayas",
+      "titulo": "System-Architekt (Zollikofen, mobiles Arbeiten, CH)",
+      "empresa": "Bundesamt für Bauten und Logistik BBL",
+      "url": "https://himalayas.app/companies/bundesamt-fur-bauten-und-logistik-bbl/jobs/system-architekt-zollikofen-mobiles-arbeiten-ch?utm_source=api",
+      "publicadoEn": 1798433224000,
+      "salarioTexto": null,
+      "ubicacion": "Switzerland",
+      "etiquetas": [
+        "System-Architect",
+        "Network-Architect",
+        "IT-Security-Architect",
+        "Network-Engineer"
+      ]
+    },
+    {
+      "idFuente": "bundesamt-fur-bauten-und-logistik-bbl/zwei-nebenamtliche-richter-innen-mit-hauptsprache-deutsch-mobil-und-homeoffice",
+      "fuente": "himalayas",
+      "titulo": "Zwei nebenamtliche Richter/innen mit Hauptsprache Deutsch (Mobil und Homeoffice,",
+      "empresa": "Bundesamt für Bauten und Logistik BBL",
+      "url": "https://himalayas.app/companies/bundesamt-fur-bauten-und-logistik-bbl/jobs/zwei-nebenamtliche-richter-innen-mit-hauptsprache-deutsch-mobil-und-homeoffice?utm_source=api",
+      "publicadoEn": 1798433224000,
+      "salarioTexto": null,
+      "ubicacion": "Switzerland",
+      "etiquetas": [
+        "Judge",
+        "Federal-Supreme-Court-Judge",
+        "Legal-Professional"
+      ]
+    },
+    {
+      "idFuente": "bechtle-uk/it-capacity-manager-w-m-d-balingen-de-72336",
+      "fuente": "himalayas",
+      "titulo": "IT Capacity Manager (w/m/d) (Balingen, DE, 72336)",
+      "empresa": "Bechtle UK",
+      "url": "https://himalayas.app/companies/bechtle-uk/jobs/it-capacity-manager-w-m-d-balingen-de-72336?utm_source=api",
+      "publicadoEn": 1798431426000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "Capacity-Manager",
+        "IT-Operations-Manager",
+        "Infrastructure-Manager",
+        "Service-Manager"
+      ]
+    },
+    {
+      "idFuente": "bechtle-uk/it-system-engineer-w-m-d-remote-operations-center-datacenter-cloud-essen",
+      "fuente": "himalayas",
+      "titulo": "IT System Engineer (w/m/d) Remote Operations Center - Datacenter & Cloud (Essen,",
+      "empresa": "Bechtle UK",
+      "url": "https://himalayas.app/companies/bechtle-uk/jobs/it-system-engineer-w-m-d-remote-operations-center-datacenter-cloud-essen?utm_source=api",
+      "publicadoEn": 1798431426000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "IT-Systems-Engineer",
+        "Systems-Engineer",
+        "Systems-Administrator",
+        "Cloud-Infrastructure-Engineer",
+        "Technical-Support-Engineer"
+      ]
+    },
+    {
+      "idFuente": "bechtle-uk/it-presales-consultant-w-m-d-balingen-de-72336",
+      "fuente": "himalayas",
+      "titulo": "IT Presales Consultant (w/m/d) (Balingen, DE, 72336)",
+      "empresa": "Bechtle UK",
+      "url": "https://himalayas.app/companies/bechtle-uk/jobs/it-presales-consultant-w-m-d-balingen-de-72336?utm_source=api",
+      "publicadoEn": 1798431425000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "IT-Presales-Consultant",
+        "Pre-Sales-Engineer",
+        "Solutions-Engineer",
+        "Technical-Consultant"
+      ]
+    },
+    {
+      "idFuente": "bechtle-uk/senior-sap-basis-administrator-sap-s-4-hana-w-m-d-mobiles-arbeiten-de",
+      "fuente": "himalayas",
+      "titulo": "​Senior SAP Basis Administrator SAP S/4 HANA (w/m/d) (Mobiles Arbeiten, DE)",
+      "empresa": "Bechtle UK",
+      "url": "https://himalayas.app/companies/bechtle-uk/jobs/senior-sap-basis-administrator-sap-s-4-hana-w-m-d-mobiles-arbeiten-de?utm_source=api",
+      "publicadoEn": 1798431425000,
+      "salarioTexto": null,
+      "ubicacion": "Germany",
+      "etiquetas": [
+        "SAP-Basis-Administrator",
+        "SAP-Basis-Consultant",
+        "SAP-System-Administration",
+        "SAP-Technical-Consultant",
+        "SAP-HANA-Administrator"
+      ]
+    },
+    {
+      "idFuente": "vemprait4us/analista-blue-team",
+      "fuente": "himalayas",
+      "titulo": "Analista Blue Team",
+      "empresa": "#VEMPRAIT4US",
+      "url": "https://himalayas.app/companies/vemprait4us/jobs/analista-blue-team?utm_source=api",
+      "publicadoEn": 1798431108000,
+      "salarioTexto": null,
+      "ubicacion": "Brazil",
+      "etiquetas": [
+        "Security-Operations-Analyst",
+        "Blue-Team-Analyst",
+        "SOC-Analyst",
+        "Cybersecurity-Analyst",
+        "Incident-Response-Analyst"
+      ]
+    },
+    {
+      "idFuente": "vemprait4us/analista-de-seguranca-da-informacao-trend-micro",
+      "fuente": "himalayas",
+      "titulo": "Analista de Segurança da Informação – Trend Micro",
+      "empresa": "#VEMPRAIT4US",
+      "url": "https://himalayas.app/companies/vemprait4us/jobs/analista-de-seguranca-da-informacao-trend-micro?utm_source=api",
+      "publicadoEn": 1798431008000,
+      "salarioTexto": null,
+      "ubicacion": "Brazil",
+      "etiquetas": [
+        "Information-Security-Analyst",
+        "SOC-Analyst",
+        "Security-Operations-Center-Analyst",
+        "Cybersecurity-Analyst",
+        "Incident-Response-Analyst"
+      ]
+    },
+    {
+      "idFuente": "vemprait4us/analista-red-team",
+      "fuente": "himalayas",
+      "titulo": "Analista Red Team",
+      "empresa": "#VEMPRAIT4US",
+      "url": "https://himalayas.app/companies/vemprait4us/jobs/analista-red-team?utm_source=api",
+      "publicadoEn": 1798430986000,
+      "salarioTexto": null,
+      "ubicacion": "Brazil",
+      "etiquetas": [
+        "Security-Analyst",
+        "Red-Team-Specialist",
+        "Penetration-Tester",
+        "Offensive-Security-Engineer",
+        "Cybersecurity-Analyst"
+      ]
+    },
+    {
+      "idFuente": "vemprait4us/estagio-em-seguranca-da-informacao-grc",
+      "fuente": "himalayas",
+      "titulo": "Estágio em Segurança da Informação – GRC",
+      "empresa": "#VEMPRAIT4US",
+      "url": "https://himalayas.app/companies/vemprait4us/jobs/estagio-em-seguranca-da-informacao-grc?utm_source=api",
+      "publicadoEn": 1798430933000,
+      "salarioTexto": null,
+      "ubicacion": "Brazil",
+      "etiquetas": [
+        "Information-Security-Intern",
+        "Cybersecurity",
+        "GRC",
+        "Compliance"
+      ]
+    },
+    {
+      "idFuente": "172338",
+      "fuente": "jobicy",
+      "titulo": "Senior Clinical Product Lead | 100% Remote within Europe",
+      "empresa": "Docplanner",
+      "url": "https://jobicy.com/jobs/172338-senior-clinical-product-lead-100-remote-within-europe-3",
+      "publicadoEn": 1798422414000,
+      "salarioTexto": null,
+      "ubicacion": "Poland, Spain, UK",
+      "etiquetas": [
+        "Product & Operations",
+        "Senior"
+      ]
+    },
     {
       "idFuente": "the-door-talent/tecnico-a-de-seleccion-regimen-autonomo-100-remoto",
       "fuente": "himalayas",
@@ -5513,389 +5904,6 @@
         "Physician",
         "Telemedicine-Physician"
       ]
-    },
-    {
-      "idFuente": "the-descartes/business-development-representative-anz-au",
-      "fuente": "himalayas",
-      "titulo": "Business Development Representative - ANZ (AU)",
-      "empresa": "The Descartes",
-      "url": "https://himalayas.app/companies/the-descartes/jobs/business-development-representative-anz-au?utm_source=api",
-      "publicadoEn": 1798375441000,
-      "salarioTexto": "USD 60,000 - 70,000",
-      "ubicacion": "Australia, New Zealand",
-      "etiquetas": [
-        "Business-Development-Representative",
-        "Sales-Development-Representative",
-        "Business-Development-Manager",
-        "Sales"
-      ]
-    },
-    {
-      "idFuente": "general-dynamics-information-technology/f-35-senior-systems-analyst-active-secret-clearance",
-      "fuente": "himalayas",
-      "titulo": "F-35 Senior Systems Analyst | Active Secret clearance",
-      "empresa": "General Dynamics Information Technology",
-      "url": "https://himalayas.app/companies/general-dynamics-information-technology/jobs/f-35-senior-systems-analyst-active-secret-clearance?utm_source=api",
-      "publicadoEn": 1798373302000,
-      "salarioTexto": "USD 126,589 - 149,500",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Systems-Analyst",
-        "Requirements-Analyst"
-      ]
-    },
-    {
-      "idFuente": "kimbrell-agency/remote-life-insurance-agent-mobile",
-      "fuente": "himalayas",
-      "titulo": "Remote Life Insurance Agent | Mobile",
-      "empresa": "Kimbrell Agency",
-      "url": "https://himalayas.app/companies/kimbrell-agency/jobs/remote-life-insurance-agent-mobile?utm_source=api",
-      "publicadoEn": 1798373207000,
-      "salarioTexto": "USD 50,000 - 100,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Life-Insurance-Agent",
-        "Insurance-Sales-Agent",
-        "Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "elfab-limited/export-account-manager-apac",
-      "fuente": "himalayas",
-      "titulo": "Export Account Manager (APAC)",
-      "empresa": "Elfab Limited",
-      "url": "https://himalayas.app/companies/elfab-limited/jobs/export-account-manager-apac?utm_source=api",
-      "publicadoEn": 1798372648000,
-      "salarioTexto": null,
-      "ubicacion": "Malaysia",
-      "etiquetas": [
-        "Export-Account-Manager",
-        "International-Sales-Manager",
-        "Territory-Sales-Manager",
-        "Account-Manager",
-        "Channel-Manager"
-      ]
-    },
-    {
-      "idFuente": "the-new-republic/temporary-reporter-researcher",
-      "fuente": "himalayas",
-      "titulo": "Temporary Reporter-Researcher",
-      "empresa": "The New Republic",
-      "url": "https://himalayas.app/companies/the-new-republic/jobs/temporary-reporter-researcher?utm_source=api",
-      "publicadoEn": 1798370663000,
-      "salarioTexto": "USD 35 - 35",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Reporter-Researcher",
-        "Fact-Checking",
-        "Journalist-Research",
-        "Journalist",
-        "Editorial-Assistant"
-      ]
-    },
-    {
-      "idFuente": "mercor/cyber-security-analyst-upto-2150-part-time",
-      "fuente": "himalayas",
-      "titulo": "Cyber Security Analyst | Upto $2150 Part-time",
-      "empresa": "Mercor",
-      "url": "https://himalayas.app/companies/mercor/jobs/cyber-security-analyst-upto-2150-part-time?utm_source=api",
-      "publicadoEn": 1798370563000,
-      "salarioTexto": null,
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "etiquetas": [
-        "Cybersecurity-Analyst",
-        "Security-Analyst",
-        "SOC-Analyst",
-        "Cybersecurity-Specialist",
-        "Information-Security-Analyst"
-      ]
-    },
-    {
-      "idFuente": "titan-facility-services/live-chat-representative",
-      "fuente": "himalayas",
-      "titulo": "Live Chat Representative",
-      "empresa": "Titan Facility Services",
-      "url": "https://himalayas.app/companies/titan-facility-services/jobs/live-chat-representative?utm_source=api",
-      "publicadoEn": 1798370499000,
-      "salarioTexto": "USD 57,470 - 65,478",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Customer-Service",
-        "Live-Chat-Support-Agent",
-        "Chat-Support-Specialist",
-        "Call-Center-Representative"
-      ]
-    },
-    {
-      "idFuente": "palo-alto-networks/regional-sales-manager-engaged",
-      "fuente": "himalayas",
-      "titulo": "Regional Sales Manager, Engaged",
-      "empresa": "Palo Alto Networks",
-      "url": "https://himalayas.app/companies/palo-alto-networks/jobs/regional-sales-manager-engaged?utm_source=api",
-      "publicadoEn": 1798370259000,
-      "salarioTexto": null,
-      "ubicacion": "Germany",
-      "etiquetas": [
-        "Regional-Sales-Manager",
-        "Enterprise-Sales-Manager",
-        "Channel-Sales-Manager",
-        "Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "booz-allen-hamilton/oil-gas-cybersecurity-business-development-senior-manager",
-      "fuente": "himalayas",
-      "titulo": "Oil & Gas Cybersecurity Business Development, Senior Manager",
-      "empresa": "Booz Allen Hamilton",
-      "url": "https://himalayas.app/companies/booz-allen-hamilton/jobs/oil-gas-cybersecurity-business-development-senior-manager?utm_source=api",
-      "publicadoEn": 1798370216000,
-      "salarioTexto": "USD 142,900 - 266,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Business-Development-Manager",
-        "Cybersecurity-Sales-Manager",
-        "Sales-Manager",
-        "Account-Executive"
-      ]
-    },
-    {
-      "idFuente": "rankings-io/account-coordinator-digital-marketing-392186685",
-      "fuente": "himalayas",
-      "titulo": "Account Coordinator (Digital Marketing)",
-      "empresa": "Rankings.io",
-      "url": "https://himalayas.app/companies/rankings-io/jobs/account-coordinator-digital-marketing-392186685?utm_source=api",
-      "publicadoEn": 1798370194000,
-      "salarioTexto": "USD 55,000 - 55,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Account-Coordinator",
-        "Digital-Marketing-Coordinator",
-        "Account-Manager",
-        "Marketing-Coordinator"
-      ]
-    },
-    {
-      "idFuente": "mercor/finance-professional-fully-remote-upto-80-hr",
-      "fuente": "himalayas",
-      "titulo": "Finance Professional - Fully Remote | Upto $80/hr",
-      "empresa": "Mercor",
-      "url": "https://himalayas.app/companies/mercor/jobs/finance-professional-fully-remote-upto-80-hr?utm_source=api",
-      "publicadoEn": 1798370048000,
-      "salarioTexto": "USD 80 - 80",
-      "ubicacion": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-      "etiquetas": [
-        "Financial-Analyst",
-        "Finance-Professional",
-        "Corporate-Finance-Analyst",
-        "Investment-Banking-Analyst",
-        "Private-Equity-Analyst"
-      ]
-    },
-    {
-      "idFuente": "gamma-cargo-sac/asistente-de-operaciones",
-      "fuente": "himalayas",
-      "titulo": "Asistente de Operaciones",
-      "empresa": "Gamma Cargo SAC",
-      "url": "https://himalayas.app/companies/gamma-cargo-sac/jobs/asistente-de-operaciones?utm_source=api",
-      "publicadoEn": 1798369434000,
-      "salarioTexto": null,
-      "ubicacion": "Peru",
-      "etiquetas": [
-        "Operations-Assistant",
-        "Logistics-Assistant",
-        "Export-Operations-Assistant",
-        "Shipping"
-      ]
-    },
-    {
-      "idFuente": "sinch/revenue-operations-manager-iii",
-      "fuente": "himalayas",
-      "titulo": "Revenue Operations Manager III",
-      "empresa": "Sinch",
-      "url": "https://himalayas.app/companies/sinch/jobs/revenue-operations-manager-iii?utm_source=api",
-      "publicadoEn": 1798369098000,
-      "salarioTexto": "USD 100,000 - 120,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Revenue-Operations-Manager",
-        "Sales-Operations-Manager",
-        "Revenue-Operations-Analyst",
-        "Sales-Operations-Analyst"
-      ]
-    },
-    {
-      "idFuente": "lonza/sr-manager-process-engineering",
-      "fuente": "himalayas",
-      "titulo": "Sr. Manager Process Engineering",
-      "empresa": "Lonza",
-      "url": "https://himalayas.app/companies/lonza/jobs/sr-manager-process-engineering?utm_source=api",
-      "publicadoEn": 1798368939000,
-      "salarioTexto": null,
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Process-Engineering-Manager",
-        "Process-Engineering-Director",
-        "Manufacturing-Engineering-Manager",
-        "Capital-Projects-Engineering-Manager"
-      ]
-    },
-    {
-      "idFuente": "172107",
-      "fuente": "jobicy",
-      "titulo": "Community Field Strategist - Ireland",
-      "empresa": "Huntress",
-      "url": "https://jobicy.com/jobs/172107-community-field-strategist-ireland-3",
-      "publicadoEn": 1798356724000,
-      "salarioTexto": "EUR 76,000 - 86,000",
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Business Development",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "172067",
-      "fuente": "jobicy",
-      "titulo": "Junior Financial Controller",
-      "empresa": "Nivoda",
-      "url": "https://jobicy.com/jobs/172067-junior-financial-controller",
-      "publicadoEn": 1798342642000,
-      "salarioTexto": null,
-      "ubicacion": "Spain, Sweden, UK",
-      "etiquetas": [
-        "Finance & Accounting",
-        "Entry-Level, Junior"
-      ]
-    },
-    {
-      "idFuente": "1139530",
-      "fuente": "remoteok",
-      "titulo": "Full Stack Software Engineer",
-      "empresa": "SkyCell AG",
-      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
-      "publicadoEn": 1798243204000,
-      "salarioTexto": null,
-      "ubicacion": null,
-      "etiquetas": [
-        "full stack",
-        "dev",
-        "design",
-        "react",
-        "front end",
-        "infosec",
-        "docker",
-        "technical",
-        "customer support",
-        "testing",
-        "marketing",
-        "quality assurance",
-        "finance",
-        "java",
-        "postgres",
-        "typescript",
-        "api",
-        "ops",
-        "sys admin",
-        "medical",
-        "engineer",
-        "backend",
-        "digital nomad"
-      ]
-    },
-    {
-      "idFuente": "172058",
-      "fuente": "jobicy",
-      "titulo": "Infrastructure Security Engineer",
-      "empresa": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/172058-infrastructure-security-engineer-2",
-      "publicadoEn": 1798339302000,
-      "salarioTexto": null,
-      "ubicacion": "Belgium, Bulgaria, Croatia, Czechia, Denmark, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Spain, Sweden, UK",
-      "etiquetas": [
-        "Cybersecurity",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "172057",
-      "fuente": "jobicy",
-      "titulo": "Full-Stack Engineer",
-      "empresa": "Elevenlabs",
-      "url": "https://jobicy.com/jobs/172057-full-stack-engineer-15",
-      "publicadoEn": 1798339300000,
-      "salarioTexto": null,
-      "ubicacion": "Bulgaria, Germany, Ireland, Netherlands, Spain, UK, USA",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171965",
-      "fuente": "jobicy",
-      "titulo": "System Engineer (Token Factory)",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171965-system-engineer-token-factory-2",
-      "publicadoEn": 1798313833000,
-      "salarioTexto": null,
-      "ubicacion": "Europe, USA",
-      "etiquetas": [
-        "Software Engineering",
-        "Any"
-      ]
-    },
-    {
-      "idFuente": "171964",
-      "fuente": "jobicy",
-      "titulo": "Software Engineer in Network Infrastructure",
-      "empresa": "Nebius",
-      "url": "https://jobicy.com/jobs/171964-software-engineer-in-network-infrastructure-3",
-      "publicadoEn": 1798313814000,
-      "salarioTexto": null,
-      "ubicacion": "Europe",
-      "etiquetas": [
-        "Software Engineering",
-        "Entry-Level, Junior"
-      ]
-    },
-    {
-      "idFuente": "1139536",
-      "fuente": "remoteok",
-      "titulo": "Director, Federal PPS & Partner Delivery (Remote)",
-      "empresa": "CrowdStrike",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-federal-pps-partner-delivery-remote-crowdstrike-1139536",
-      "publicadoEn": 1798249221000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "devops"
-      ]
-    },
-    {
-      "idFuente": "1139535",
-      "fuente": "remoteok",
-      "titulo": "Professional Services Associate Project Manager (Remote)",
-      "empresa": "CrowdStrike",
-      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-associate-project-manager-remote-crowdstrike-1139535",
-      "publicadoEn": 1798248021000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "devops"
-      ]
-    },
-    {
-      "idFuente": "1139534",
-      "fuente": "remoteok",
-      "titulo": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
-      "empresa": "CrowdStrike",
-      "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
-      "publicadoEn": 1798246822000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "devops"
-      ]
     }
   ],
   "idsGuardadosEnGestor": [
@@ -5935,13 +5943,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 22002,
-      "remotive": 3019,
-      "weworkremotely": 21103,
-      "himalayas": 4440,
-      "jobicy": 10650
+      "remoteok": 22102,
+      "remotive": 3030,
+      "weworkremotely": 21203,
+      "himalayas": 4460,
+      "jobicy": 10700
     },
-    "duplicadosDescartados": 51098,
-    "ultimaEjecucion": "2026-12-27T22:14:44.915Z"
+    "duplicadosDescartados": 51355,
+    "ultimaEjecucion": "2026-12-28T06:24:21.317Z"
   }
 }
