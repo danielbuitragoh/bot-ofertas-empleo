@@ -1,30 +1,5 @@
 {
   "hashesNotificados": [
-    "betterhelp::licensed independent clinical social worker remote",
-    "betterhelp::licensed clinical social worker remote",
-    "circleci::staff software engineer on prem",
-    "jfrog::senior technical project manager",
-    "glean::designated technical support engineer central east",
-    "jfrog::professional services devops architect",
-    "metamask::senior design engineer",
-    "metamask::risk controls manager",
-    "thesis federal llc::b2b closer booked calls only us based paid two week trial",
-    "mon chasseur immo::chasseur immobilier agent commercial h f nimes",
-    "veeva systems::data analyst opendata commercial asia pacific",
-    "gsb solutions::ai augmented fullstack remote in mexico",
-    "uprospect::head of marketing 3k 3 5k base performance bonus remote amazing e comm",
-    "centrilogic::senior sql server database administrator advisory services",
-    "alignment health::principal project manager",
-    "emerging tech::cisco secure access sse deployment engineer",
-    "gitlab::professional services technical architect west",
-    "gcore::software engineer golang",
-    "community health systems::ai engineer specialist remote",
-    "bcd travel::out of hours senior entertainment travel consultant uk london virtual europ",
-    "arkestro::senior grc engineer",
-    "talentus global::senior account executive new business",
-    "merlin digital partner::talent acquisition partner freelance remote spain",
-    "installation made easy::regional manager",
-    "hdvi::fleet underwriter",
     "the child center of ny::director internal audit",
     "t rex solutions llc::azure cloud engineer",
     "lifted an upwork company::native mandarin for ai training",
@@ -4999,9 +4974,432 @@
     "leidos::mechanical sr designer",
     "nexdom healthtech::analista de bi pleno",
     "evoila gmbh::technical pm",
-    "automotive warranty network inc::automotive ford warranty administrator"
+    "automotive warranty network inc::automotive ford warranty administrator",
+    "vetsez::applied ai solution architect remote opportunity",
+    "dr dobias healing solutions inc::e commerce operations specialist shopify ai",
+    "mutual capital group::business analyst",
+    "grace hill::account manager",
+    "talentuch::google workspace administrator based in europe only",
+    "state of arizona::senior litigation counsel",
+    "jg management systems jgms::facility condition assessor energy auditor",
+    "renaissance::customer support manager",
+    "vail resorts::sr analyst information systems remote remote us",
+    "open::customer engineer greek speaking",
+    "rise8::senior staff customer success manager veterans affairs",
+    "libra solutions::vp broker and partner channel",
+    "o9 solutions inc::senior devops engineer",
+    "mindrift::finance expert fp a controllership accounting ops ai evaluation",
+    "red hat::technical account manager openshift container platform",
+    "sainsbury s::offsite digital trading director",
+    "ochin::solutions analyst clearinghouse 3614",
+    "reviver global::arabic consecutive interpreter inexperienced",
+    "numerix::lead software developer",
+    "eurofins::it systems administrator",
+    "mdy::asesor de atencion al cliente remoto trabaja desde casa capacitaciones corta",
+    "portman dental care::data protection manager 6 month ftc",
+    "carrot::sr security operations manager",
+    "carrot::product design lead",
+    "airalo::ios developer"
   ],
   "ultimasOfertas": [
+    {
+      "idFuente": "174334",
+      "fuente": "jobicy",
+      "titulo": "iOS Developer",
+      "empresa": "Airalo",
+      "url": "https://jobicy.com/jobs/174334-ios-developer-2",
+      "publicadoEn": 1798825817000,
+      "salarioTexto": "EUR 56,800 - 85,200",
+      "ubicacion": "Spain",
+      "etiquetas": [
+        "Software Engineering",
+        "Any"
+      ]
+    },
+    {
+      "idFuente": "1139624",
+      "fuente": "remoteok",
+      "titulo": "Applied AI Solution Architect (Remote Opportunity)",
+      "empresa": "VetsEZ",
+      "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+      "publicadoEn": 1798749902000,
+      "salarioTexto": null,
+      "ubicacion": "US Only",
+      "etiquetas": [
+        "programming"
+      ]
+    },
+    {
+      "idFuente": "dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "fuente": "weworkremotely",
+      "titulo": "E-commerce & Operations Specialist (Shopify & AI)",
+      "empresa": "Dr. Dobias Healing Solutions Inc.",
+      "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "publicadoEn": 1798850399000,
+      "salarioTexto": null,
+      "ubicacion": "Anywhere in the World",
+      "etiquetas": [
+        "Management and Finance"
+      ]
+    },
+    {
+      "idFuente": "mutual-capital-group/business-analyst",
+      "fuente": "himalayas",
+      "titulo": "Business Analyst",
+      "empresa": "Mutual Capital Group",
+      "url": "https://himalayas.app/companies/mutual-capital-group/jobs/business-analyst?utm_source=api",
+      "publicadoEn": 1798866491000,
+      "salarioTexto": "USD 80,000 - 100,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Business-Analyst",
+        "Insurance-Business-Analyst",
+        "Requirements-Analyst",
+        "Product-Analyst"
+      ]
+    },
+    {
+      "idFuente": "grace-hill/account-manager",
+      "fuente": "himalayas",
+      "titulo": "Account Manager",
+      "empresa": "Grace Hill",
+      "url": "https://himalayas.app/companies/grace-hill/jobs/account-manager?utm_source=api",
+      "publicadoEn": 1798866448000,
+      "salarioTexto": "USD 140,000 - 140,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Account-Manager",
+        "Sales-Account-Manager",
+        "SaaS-Account-Manager",
+        "B2B-Account-Manager",
+        "Enterprise-Account-Manager"
+      ]
+    },
+    {
+      "idFuente": "talentuch/google-workspace-administrator-based-in-europe-only",
+      "fuente": "himalayas",
+      "titulo": "Google Workspace Administrator - based in Europe only",
+      "empresa": "Talentuch",
+      "url": "https://himalayas.app/companies/talentuch/jobs/google-workspace-administrator-based-in-europe-only?utm_source=api",
+      "publicadoEn": 1798866249000,
+      "salarioTexto": "USD 900 - 3,500",
+      "ubicacion": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+      "etiquetas": [
+        "Google-Workspace-Administrator",
+        "Cloud-Administrator",
+        "Systems-Administrator",
+        "Identity-And-Access-Management-Specialist",
+        "Security-Administrator"
+      ]
+    },
+    {
+      "idFuente": "state-of-arizona/senior-litigation-counsel",
+      "fuente": "himalayas",
+      "titulo": "SENIOR LITIGATION COUNSEL",
+      "empresa": "State of Arizona",
+      "url": "https://himalayas.app/companies/state-of-arizona/jobs/senior-litigation-counsel?utm_source=api",
+      "publicadoEn": 1798866177000,
+      "salarioTexto": "USD 133,000 - 133,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Litigation-Counsel",
+        "Attorney",
+        "Consumer-Protection-Attorney",
+        "Litigation-Associate"
+      ]
+    },
+    {
+      "idFuente": "jg-management-systems-jgms/facility-condition-assessor-energy-auditor",
+      "fuente": "himalayas",
+      "titulo": "Facility Condition Assessor - Energy Auditor",
+      "empresa": "JG Management Systems (JGMS)",
+      "url": "https://himalayas.app/companies/jg-management-systems-jgms/jobs/facility-condition-assessor-energy-auditor?utm_source=api",
+      "publicadoEn": 1798866022000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Facility-Assessor",
+        "Energy-Auditing",
+        "Energy-Engineer",
+        "Mechanical-Engineer",
+        "Commissioning-Engineer"
+      ]
+    },
+    {
+      "idFuente": "renaissance/customer-support-manager",
+      "fuente": "himalayas",
+      "titulo": "Customer Support Manager",
+      "empresa": "Renaissance",
+      "url": "https://himalayas.app/companies/renaissance/jobs/customer-support-manager?utm_source=api",
+      "publicadoEn": 1798866021000,
+      "salarioTexto": "USD 68,000 - 85,000",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Customer-Support-Manager",
+        "Support-Operations-Manager",
+        "Customer-Service-Manager",
+        "Contact-Center-Manager"
+      ]
+    },
+    {
+      "idFuente": "vailresortscareers/sr-analyst-information-systems-remote-remote-us",
+      "fuente": "himalayas",
+      "titulo": "Sr Analyst: Information Systems (Remote, Remote, US)",
+      "empresa": "Vail Resorts",
+      "url": "https://himalayas.app/companies/vailresortscareers/jobs/sr-analyst-information-systems-remote-remote-us?utm_source=api",
+      "publicadoEn": 1798865875000,
+      "salarioTexto": "USD 89,348 - 127,640",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Business-Analyst",
+        "Product-Analyst",
+        "Requirements-Analyst",
+        "Systems-Analyst"
+      ]
+    },
+    {
+      "idFuente": "open-cx/customer-engineer-greek-speaking",
+      "fuente": "himalayas",
+      "titulo": "Customer Engineer (Greek speaking)",
+      "empresa": "Open",
+      "url": "https://himalayas.app/companies/open-cx/jobs/customer-engineer-greek-speaking?utm_source=api",
+      "publicadoEn": 1798865276000,
+      "salarioTexto": null,
+      "ubicacion": "Greece",
+      "etiquetas": [
+        "Customer-Engineer",
+        "Solutions-Engineer",
+        "Customer-Support-Engineer",
+        "Technical-Account-Manager",
+        "Software-Engineer"
+      ]
+    },
+    {
+      "idFuente": "rise8/senior-staff-customer-success-manager-veterans-affairs",
+      "fuente": "himalayas",
+      "titulo": "Senior Staff Customer Success Manager - Veterans Affairs",
+      "empresa": "Rise8",
+      "url": "https://himalayas.app/companies/rise8/jobs/senior-staff-customer-success-manager-veterans-affairs?utm_source=api",
+      "publicadoEn": 1798865142000,
+      "salarioTexto": "USD 205,318 - 256,647",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Customer-Success-Manager",
+        "Program-Manager",
+        "Delivery-Manager",
+        "Client-Services-Manager",
+        "Federal-Program-Manager"
+      ]
+    },
+    {
+      "idFuente": "libra-solutions/vp-broker-and-partner-channel",
+      "fuente": "himalayas",
+      "titulo": "VP, Broker and Partner Channel",
+      "empresa": "Libra Solutions",
+      "url": "https://himalayas.app/companies/libra-solutions/jobs/vp-broker-and-partner-channel?utm_source=api",
+      "publicadoEn": 1798864911000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Vice-President-Of-Business-Development",
+        "VP-Of-Partnerships",
+        "Director-Of-Broker-Relations",
+        "Director-Of-Channel-Sales",
+        "Partner-Sales-Director"
+      ]
+    },
+    {
+      "idFuente": "o9-solutions-inc/senior-devops-engineer",
+      "fuente": "himalayas",
+      "titulo": "Senior DevOps Engineer",
+      "empresa": "o9 Solutions, Inc.",
+      "url": "https://himalayas.app/companies/o9-solutions-inc/jobs/senior-devops-engineer?utm_source=api",
+      "publicadoEn": 1798864891000,
+      "salarioTexto": null,
+      "ubicacion": "India",
+      "etiquetas": [
+        "DevOps-Engineer",
+        "Site-Reliability-Engineering",
+        "Cloud-Engineer",
+        "Platform-Engineering",
+        "Infrastructure-Engineering"
+      ]
+    },
+    {
+      "idFuente": "mindrift/finance-expert-fp-a-controllership-accounting-ops-ai-evaluation-6607348299",
+      "fuente": "himalayas",
+      "titulo": "Finance Expert (FP&A / Controllership / Accounting Ops): AI Evaluation",
+      "empresa": "Mindrift",
+      "url": "https://himalayas.app/companies/mindrift/jobs/finance-expert-fp-a-controllership-accounting-ops-ai-evaluation-6607348299?utm_source=api",
+      "publicadoEn": 1798864608000,
+      "salarioTexto": "USD 60 - 60",
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Finance-Expert",
+        "Financial-Analyst",
+        "FP&A-Analyst",
+        "Financial-Controller",
+        "Accountant"
+      ]
+    },
+    {
+      "idFuente": "red-hat/technical-account-manager-openshift-container-platform",
+      "fuente": "himalayas",
+      "titulo": "Technical Account Manager - Openshift Container Platform",
+      "empresa": "Red Hat",
+      "url": "https://himalayas.app/companies/red-hat/jobs/technical-account-manager-openshift-container-platform?utm_source=api",
+      "publicadoEn": 1798864392000,
+      "salarioTexto": null,
+      "ubicacion": "Czechia",
+      "etiquetas": [
+        "Technical-Account-Manager",
+        "Customer-Support-Engineer",
+        "Solutions-Architect",
+        "Technical-Support-Engineer",
+        "OpenShift-Engineer"
+      ]
+    },
+    {
+      "idFuente": "sainsbury-s/offsite-digital-trading-director",
+      "fuente": "himalayas",
+      "titulo": "Offsite Digital Trading Director",
+      "empresa": "Sainsbury's",
+      "url": "https://himalayas.app/companies/sainsbury-s/jobs/offsite-digital-trading-director?utm_source=api",
+      "publicadoEn": 1798864127000,
+      "salarioTexto": null,
+      "ubicacion": "United Kingdom",
+      "etiquetas": [
+        "Digital-Media-Trading-Director",
+        "Digital-Media-Director",
+        "Programmatic-Director",
+        "Director-Ad-Operations"
+      ]
+    },
+    {
+      "idFuente": "ochin/solutions-analyst-clearinghouse-3614",
+      "fuente": "himalayas",
+      "titulo": "SOLUTIONS ANALYST, CLEARINGHOUSE (3614)",
+      "empresa": "OCHIN",
+      "url": "https://himalayas.app/companies/ochin/jobs/solutions-analyst-clearinghouse-3614?utm_source=api",
+      "publicadoEn": 1798864054000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "Solutions-Analyst",
+        "Epic-Application-Analyst",
+        "Business-Systems-Analyst",
+        "Healthcare-IT-Analyst"
+      ]
+    },
+    {
+      "idFuente": "reviver-global/arabic-consecutive-interpreter-inexperienced",
+      "fuente": "himalayas",
+      "titulo": "Arabic Consecutive Interpreter -Inexperienced",
+      "empresa": "Reviver Global",
+      "url": "https://himalayas.app/companies/reviver-global/jobs/arabic-consecutive-interpreter-inexperienced?utm_source=api",
+      "publicadoEn": 1798863716000,
+      "salarioTexto": null,
+      "ubicacion": "Egypt",
+      "etiquetas": [
+        "Consecutive-Interpreter",
+        "Telephone-Interpreter",
+        "Interpreters",
+        "Arabic-Interpreter"
+      ]
+    },
+    {
+      "idFuente": "numerix/lead-software-developer",
+      "fuente": "himalayas",
+      "titulo": "Lead Software Developer",
+      "empresa": "Numerix",
+      "url": "https://himalayas.app/companies/numerix/jobs/lead-software-developer?utm_source=api",
+      "publicadoEn": 1798863551000,
+      "salarioTexto": null,
+      "ubicacion": "India",
+      "etiquetas": [
+        "Software-Developer",
+        "Data-Platform-Engineer",
+        "Cloud-Data-Engineer",
+        "Database-Architect"
+      ]
+    },
+    {
+      "idFuente": "eurofins/it-systems-administrator",
+      "fuente": "himalayas",
+      "titulo": "IT Systems Administrator",
+      "empresa": "Eurofins",
+      "url": "https://himalayas.app/companies/eurofins/jobs/it-systems-administrator?utm_source=api",
+      "publicadoEn": 1798863437000,
+      "salarioTexto": null,
+      "ubicacion": "United States",
+      "etiquetas": [
+        "IT-Systems-Administrator",
+        "Systems-Administrator",
+        "Infrastructure-Administrator",
+        "Network-Administrator",
+        "Systems-Engineer"
+      ]
+    },
+    {
+      "idFuente": "mdy/asesor-de-atencion-al-cliente-remoto-trabaja-desde-casa-capacitaciones-corta",
+      "fuente": "himalayas",
+      "titulo": "Asesor de atencion al cliente Remoto / Trabaja desde casa - Capacitaciones corta",
+      "empresa": "MDY",
+      "url": "https://himalayas.app/companies/mdy/jobs/asesor-de-atencion-al-cliente-remoto-trabaja-desde-casa-capacitaciones-corta?utm_source=api",
+      "publicadoEn": 1798863426000,
+      "salarioTexto": "USD 1,230 - 1,530",
+      "ubicacion": "Peru",
+      "etiquetas": [
+        "Customer-Service",
+        "Customer-Service-Advisor",
+        "Technical-Support-Representative",
+        "Telecommunications-Support"
+      ]
+    },
+    {
+      "idFuente": "portman-dental-care/data-protection-manager-6-month-ftc",
+      "fuente": "himalayas",
+      "titulo": "Data Protection Manager - 6 month FTC",
+      "empresa": "Portman Dental Care",
+      "url": "https://himalayas.app/companies/portman-dental-care/jobs/data-protection-manager-6-month-ftc?utm_source=api",
+      "publicadoEn": 1798863330000,
+      "salarioTexto": null,
+      "ubicacion": "United Kingdom",
+      "etiquetas": [
+        "Data-Protection-Manager",
+        "Data-Privacy-Manager",
+        "Privacy-Compliance-Manager",
+        "AI-Governance-Manager"
+      ]
+    },
+    {
+      "idFuente": "174452",
+      "fuente": "jobicy",
+      "titulo": "Sr. Security Operations Manager",
+      "empresa": "Carrot",
+      "url": "https://jobicy.com/jobs/174452-sr-security-operations-manager-2",
+      "publicadoEn": 1798848477000,
+      "salarioTexto": "USD 167,000 - 187,000",
+      "ubicacion": "Anywhere",
+      "etiquetas": [
+        "Cybersecurity",
+        "Director"
+      ]
+    },
+    {
+      "idFuente": "174448",
+      "fuente": "jobicy",
+      "titulo": "Product Design Lead",
+      "empresa": "Carrot",
+      "url": "https://jobicy.com/jobs/174448-product-design-lead-2",
+      "publicadoEn": 1798848470000,
+      "salarioTexto": "USD 145,000 - 170,000",
+      "ubicacion": "Anywhere",
+      "etiquetas": [
+        "Web, UI & UX Design",
+        "Senior"
+      ]
+    },
     {
       "idFuente": "1139622",
       "fuente": "remoteok",
@@ -5385,408 +5783,6 @@
         "Warranty-Administrator",
         "Automotive-Claims-Specialist"
       ]
-    },
-    {
-      "idFuente": "1139615",
-      "fuente": "remoteok",
-      "titulo": "Sr. Manager, Core Operations",
-      "empresa": "Samsara",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
-      "publicadoEn": 1798695129000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "exec"
-      ]
-    },
-    {
-      "idFuente": "1139614",
-      "fuente": "remoteok",
-      "titulo": "Account Executive, Commercial - Private Equity",
-      "empresa": "Zscaler",
-      "url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
-      "publicadoEn": 1798695126000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1139611",
-      "fuente": "remoteok",
-      "titulo": "Enterprise Account Director, Department of Defense",
-      "empresa": "Yubico Inc.",
-      "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-director-department-of-defense-yubico-inc-1139611",
-      "publicadoEn": 1798677002000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "devops"
-      ]
-    },
-    {
-      "idFuente": "1139610",
-      "fuente": "remoteok",
-      "titulo": "Senior Advertising Account Executive",
-      "empresa": "6sense",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
-      "publicadoEn": 1798676102000,
-      "salarioTexto": null,
-      "ubicacion": "US Only",
-      "etiquetas": [
-        "sales"
-      ]
-    },
-    {
-      "idFuente": "1139609",
-      "fuente": "remoteok",
-      "titulo": "Registered Dietitian",
-      "empresa": "Nabi",
-      "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
-      "publicadoEn": 1798675214000,
-      "salarioTexto": "$65,000 - $90,000",
-      "ubicacion": "Shreveport",
-      "etiquetas": [
-        "education",
-        "consulting",
-        "customer support",
-        "exec",
-        "medical",
-        "full time",
-        "part time"
-      ]
-    },
-    {
-      "idFuente": "resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "fuente": "weworkremotely",
-      "titulo": "Customer Care Representative",
-      "empresa": "Resolv.Global",
-      "url": "https://weworkremotely.com/remote-jobs/resolv-global-customer-care-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "publicadoEn": 1798766103000,
-      "salarioTexto": null,
-      "ubicacion": "North America Only",
-      "etiquetas": [
-        "Customer Support"
-      ]
-    },
-    {
-      "idFuente": "vorkis-knows-what-employer-wants/test-jr-qa-manager",
-      "fuente": "himalayas",
-      "titulo": "Test Jr. QA Manager",
-      "empresa": "VORKIS knows what employer wants",
-      "url": "https://himalayas.app/companies/vorkis-knows-what-employer-wants/jobs/test-jr-qa-manager?utm_source=api",
-      "publicadoEn": 1798785948000,
-      "salarioTexto": "USD 69,036 - 96,824",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "QA-Manager",
-        "Test-Manager",
-        "Software-QA-Manager"
-      ]
-    },
-    {
-      "idFuente": "loancare/mortgage-claims-supervisor-remote",
-      "fuente": "himalayas",
-      "titulo": "Mortgage Claims Supervisor - Remote",
-      "empresa": "LoanCare",
-      "url": "https://himalayas.app/companies/loancare/jobs/mortgage-claims-supervisor-remote?utm_source=api",
-      "publicadoEn": 1798785947000,
-      "salarioTexto": "USD 52,400 - 88,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Claims-Supervisor",
-        "Mortgage-Claims",
-        "Mortgage-Servicing",
-        "Mortgage-Servicing-Default",
-        "Claims-Management"
-      ]
-    },
-    {
-      "idFuente": "evolent/investigator-program-integrity",
-      "fuente": "himalayas",
-      "titulo": "Investigator, Program Integrity",
-      "empresa": "Evolent",
-      "url": "https://himalayas.app/companies/evolent/jobs/investigator-program-integrity?utm_source=api",
-      "publicadoEn": 1798785940000,
-      "salarioTexto": "USD 65,000 - 70,000",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Healthcare-Fraud-Investigator",
-        "Fraud-Investigator",
-        "Special-Investigation-Unit-Investigator",
-        "Healthcare-Compliance-Investigator"
-      ]
-    },
-    {
-      "idFuente": "gainwell-technologies/business-analyst-remote-montana-any-city-mt-us-99999",
-      "fuente": "himalayas",
-      "titulo": "Business Analyst - Remote / Montana (Any city, MT, US, 99999)",
-      "empresa": "Gainwell Technologies",
-      "url": "https://himalayas.app/companies/gainwell-technologies/jobs/business-analyst-remote-montana-any-city-mt-us-99999?utm_source=api",
-      "publicadoEn": 1798785657000,
-      "salarioTexto": "USD 51,900 - 74,200",
-      "ubicacion": "United States",
-      "etiquetas": [
-        "Business-Analyst",
-        "Requirements-Analyst",
-        "Process-Analyst"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/ai-first-ux-ui-graphic-designer-100-remote",
-      "fuente": "himalayas",
-      "titulo": "AI-First UX/UI Graphic Designer  (100% remote)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/ai-first-ux-ui-graphic-designer-100-remote?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": null,
-      "ubicacion": "Argentina",
-      "etiquetas": [
-        "Graphic-Designer",
-        "UI-UX-Designer",
-        "Visual-Designer",
-        "Product-Designer",
-        "Web-Designer"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/full-stack-developer-germany",
-      "fuente": "himalayas",
-      "titulo": "Full-Stack Developer (Germany)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-germany?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 25 - 50",
-      "ubicacion": "Germany",
-      "etiquetas": [
-        "Full-Stack-Developer",
-        "Software-Engineer",
-        "Backend-Engineer",
-        "Front-End-Developer",
-        "Technical-Writer"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/physics-expert-ai-trainer-argentina",
-      "fuente": "himalayas",
-      "titulo": "Physics Expert - AI Trainer (Argentina)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/physics-expert-ai-trainer-argentina?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Argentina",
-      "etiquetas": [
-        "Physics-Expert",
-        "AI-Training-Data-Specialist",
-        "Technical-Content-Developer",
-        "Technical-Content-Creator",
-        "AI-Training"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/quant-finance-expert-germany",
-      "fuente": "himalayas",
-      "titulo": "Quant Finance Expert (Germany)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/quant-finance-expert-germany?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 150 - 150",
-      "ubicacion": "Germany",
-      "etiquetas": [
-        "Quantitative-Finance-Expert",
-        "Quantitative-Analyst",
-        "Quantitative-Researcher",
-        "Quantitative-Trader",
-        "Financial-Engineer"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/quant-finance-expert-spain",
-      "fuente": "himalayas",
-      "titulo": "Quant Finance Expert (Spain)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/quant-finance-expert-spain?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 150 - 150",
-      "ubicacion": "Spain",
-      "etiquetas": [
-        "Quantitative-Finance-Expert",
-        "Quantitative-Analyst",
-        "Quantitative-Researcher",
-        "Financial-Modeller",
-        "Risk-Modeler"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/biology-expert-ale",
-      "fuente": "himalayas",
-      "titulo": "Biology Expert (ALE)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ale?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 30 - 80",
-      "ubicacion": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Grenada, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Serbia, Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Åland Islands",
-      "etiquetas": [
-        "Biology-Expert",
-        "Biology-Researcher",
-        "Bioinformatics-Specialist",
-        "Molecular-Biologist",
-        "Scientific-Task-Designer"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/senior-platform-engineer-human-data",
-      "fuente": "himalayas",
-      "titulo": "Senior Platform Engineer, Human Data",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/senior-platform-engineer-human-data?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": null,
-      "ubicacion": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Falkland Islands (Malvinas), Grenada, Guatemala, Guyana, Haiti, Honduras, Jamaica, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, South Georgia and the South Sandwich Islands, Suriname, Trinidad and Tobago, Turks and Caicos Islands, United States, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S.",
-      "etiquetas": [
-        "Platform-Engineering",
-        "Backend-Engineering",
-        "Fullstack-Development",
-        "DevOps-Platform",
-        "Human-Data-Engineering"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/energy-expert",
-      "fuente": "himalayas",
-      "titulo": "Energy Expert",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/energy-expert?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Argentina, Brazil, Colombia, Ecuador, Mexico, Peru",
-      "etiquetas": [
-        "Energy-Engineering",
-        "Energy-Systems",
-        "STEM-Content-Development",
-        "Technical-Assessment-Design",
-        "AI-Training-Data"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/civil-engineering-expert-7254304564",
-      "fuente": "himalayas",
-      "titulo": "Civil Engineering Expert",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/civil-engineering-expert-7254304564?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Argentina, Brazil, Colombia, Ecuador, Mexico, Peru",
-      "etiquetas": [
-        "Civil-Engineering",
-        "AI-Training-Data-Development",
-        "Technical-Content-Creation",
-        "Engineering-Assessment-Development",
-        "STEM-Education-Content"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/architectural-engineering-expert",
-      "fuente": "himalayas",
-      "titulo": "Architectural Engineering Expert",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/architectural-engineering-expert?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Argentina, Brazil, Colombia, Ecuador, Mexico, Peru",
-      "etiquetas": [
-        "Architectural-Engineering",
-        "AI-Training-Data-Development",
-        "STEM-Content",
-        "Technical-Problem-Design",
-        "Building-Systems-Engineering"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/chemistry-expert-ai-trainer-chile",
-      "fuente": "himalayas",
-      "titulo": "Chemistry Expert - AI Trainer (Chile)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-ai-trainer-chile?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Chile",
-      "etiquetas": [
-        "Chemistry-Expert",
-        "AI-Content-Development",
-        "Computational-Chemistry",
-        "STEM-Content-Writer",
-        "Technical-Writer"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/chemistry-expert-peru",
-      "fuente": "himalayas",
-      "titulo": "Chemistry Expert (Peru)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-peru?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Peru",
-      "etiquetas": [
-        "Chemistry-Expert",
-        "Computational-Chemistry",
-        "STEM-Content-Development",
-        "Technical-Writer",
-        "AI-Training-Data"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/chemistry-expert-netherlands",
-      "fuente": "himalayas",
-      "titulo": "Chemistry Expert (Netherlands)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-netherlands?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Netherlands",
-      "etiquetas": [
-        "Chemistry-Expert",
-        "Computational-Chemistry",
-        "STEM-Education",
-        "Science-Writer",
-        "AI-Training-Data-Specialist"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/chemistry-expert-denmark",
-      "fuente": "himalayas",
-      "titulo": "Chemistry Expert (Denmark)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-expert-denmark?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 40 - 40",
-      "ubicacion": "Denmark",
-      "etiquetas": [
-        "Chemistry-Expert",
-        "Computational-Chemistry",
-        "STEM-Content-Development",
-        "Scientific-Writer",
-        "AI-Training-Data-Specialist"
-      ]
-    },
-    {
-      "idFuente": "anyone-ai/chemistry-ai-training-expert-colombia",
-      "fuente": "himalayas",
-      "titulo": "Chemistry AI Training Expert (Colombia)",
-      "empresa": "Anyone AI",
-      "url": "https://himalayas.app/companies/anyone-ai/jobs/chemistry-ai-training-expert-colombia?utm_source=api",
-      "publicadoEn": 1798785603000,
-      "salarioTexto": "USD 25 - 40",
-      "ubicacion": "Colombia",
-      "etiquetas": [
-        "AI-Training-Data-Specialist",
-        "Chemistry-Content-Developer",
-        "Computational-Chemist",
-        "Technical-Curriculum-Developer",
-        "Scientific-AI-Writer"
-      ]
     }
   ],
   "idsGuardadosEnGestor": [
@@ -5826,13 +5822,13 @@
   "ultimoUpdateIdProcesado": 148864702,
   "estadisticas": {
     "porFuente": {
-      "remoteok": 23102,
-      "remotive": 3126,
-      "weworkremotely": 22203,
-      "himalayas": 4660,
-      "jobicy": 11200
+      "remoteok": 23202,
+      "remotive": 3135,
+      "weworkremotely": 22303,
+      "himalayas": 4680,
+      "jobicy": 11250
     },
-    "duplicadosDescartados": 53795,
-    "ultimaEjecucion": "2027-01-01T19:49:54.337Z"
+    "duplicadosDescartados": 54049,
+    "ultimaEjecucion": "2027-01-02T06:06:30.307Z"
   }
 }
